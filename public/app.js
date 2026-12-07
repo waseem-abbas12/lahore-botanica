@@ -55,7 +55,6 @@ async function loadSiteSettings() {
     }
   } catch (e) { /* offline / static preview: keep defaults */ }
   applySiteSettingsToDom();
-  if (typeof cart !== 'undefined' && typeof updateCartBadge === 'function') updateCartBadge();
 }
 document.addEventListener('DOMContentLoaded', loadSiteSettings);
 
@@ -394,31 +393,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initBeforeAfterSlider();
   handleRoute();
   loadPortfolioProjects();
-  updateCartBadge();
-  updateWishlistBadges();
-
-  if (document.getElementById('plants-grid')) {
-    setupGalleryTouchGestures();
-    const sp = new URLSearchParams(window.location.search);
-    const q = sp.get('q');
-    const cat = sp.get('cat');
-    const aqi = sp.get('aqi');
-    if (q) {
-      const inp = document.getElementById('hero-search-input');
-      if (inp) inp.value = q;
-      const clearBtn = document.getElementById('search-clear-btn');
-      if (clearBtn) clearBtn.classList.remove('hidden');
-    }
-    if (cat) {
-      filterByCategory(cat);
-    } else if (aqi === '1') {
-      const inp = document.getElementById('hero-search-input');
-      if (inp) inp.value = 'Air Purifier';
-      filterByCategory('indoor');
-    } else {
-      fetchPlants();
-    }
-  }
 });
 
 window.addEventListener('hashchange', handleRoute);
@@ -426,7 +400,7 @@ window.addEventListener('popstate', handleRoute);
 
 // Real URLs for the content pages
 const PAGE_URLS = {
-  shop: '/shop', 'track-order': '/track-order', 'care-guide': '/plant-care-guide',
+  'care-guide': '/plant-care-guide',
   about: '/about', cities: '/cities', services: '/services', blog: '/blog', faq: '/faq', contact: '/contact'
 };
 const IS_HOME = () => !!document.getElementById('page-landscaping');
@@ -533,15 +507,22 @@ window.matchMedia('(min-width: 1024px)').addEventListener('change', e => {
 
 function handleMenuSearch(e) {
   if (e.key === 'Enter') {
-    const query = e.target.value.trim();
+    const query = e.target.value.trim().toLowerCase();
     if (!query) return;
     toggleMobileSideMenu(false);
-    const heroInput = document.getElementById('hero-search-input');
-    if (heroInput) {
-      heroInput.value = query;
-      executeHeroSearch();
+    const cityMatch = (window.PAKISTAN_CITIES || []).find(c =>
+      c.name.toLowerCase().includes(query) || c.slug.toLowerCase().includes(query)
+    );
+    if (cityMatch) {
+      window.location.href = `/${cityMatch.slug}`;
+    } else if (query.includes('price') || query.includes('cost') || query.includes('rate') || query.includes('marla') || query.includes('kanal')) {
+      window.location.href = '/landscaping-price-pakistan';
+    } else if (query.includes('grass') || query.includes('turf') || query.includes('lawn')) {
+      window.location.href = '/lawn-grass-price-pakistan';
+    } else if (query.includes('care') || query.includes('smog') || query.includes('leaf') || query.includes('bug') || query.includes('yellow')) {
+      window.location.href = '/plant-care-guide';
     } else {
-      window.location.href = `/shop?q=${encodeURIComponent(query)}`;
+      window.location.href = '/services';
     }
   }
 }
@@ -1890,19 +1871,7 @@ function renderUserReviews() {
 
 // ==================== 5. LAHORE AQI SMOG FILTER ====================
 function filterByAQI() {
-  if (!document.getElementById('plants-grid')) {
-    window.location.href = '/shop?aqi=1';
-    return;
-  }
-  const searchInput = document.getElementById('hero-search-input');
-  if (searchInput) {
-    searchInput.value = 'Air Purifier';
-  }
-  filterByCategory('indoor');
-  const target = document.getElementById('plants-section');
-  if (target) {
-    target.scrollIntoView({ behavior: 'smooth' });
-  }
+  window.location.href = '/plant-care-guide';
 }
 
 // ==================== 6. INSTITUTIONAL FREE PLANT REQUEST & MEMBERSHIP ====================

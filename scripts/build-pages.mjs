@@ -49,7 +49,7 @@ function chromeTop(active) {
 function chromeBottom(active) {
   let b = BOTTOM;
   // home button is highlighted in index; move highlight to the active section
-  const bmap = { shop: 'bnav-shop', cities: 'bnav-cities' };
+  const bmap = { services: 'bnav-services', cities: 'bnav-cities' };
   if (active !== 'home') {
     b = b.replace('id="bnav-landscaping" class="bnav-btn flex-1 min-h-[52px] justify-center flex flex-col items-center text-forest-800 font-bold',
       'id="bnav-landscaping" class="bnav-btn flex-1 min-h-[52px] justify-center flex flex-col items-center text-charcoal-700');
@@ -303,18 +303,8 @@ for (const c of CITY_SERVICE_CITIES) for (const ss of CITY_SERVICE_SLUGS) {
   });
 }
 
-// /shop, /track-order, /plant-care-guide, /about, /cities
+// /plant-care-guide, /about, /cities
 const subHero = (html) => html.replace(/class="page-view hidden"/g, '');
-page({ url: '/shop', active: 'shop', priority: 0.9,
-  title: 'Plants Store & Nursery Catalog Pakistan | Indoor, Flowering, Palms & Fruit Plants | The Living Garden',
-  desc: 'Order climate-hardy indoor air-purifying plants, Desi Motia, Fiddle Leaf Fig, Monstera, Palms, and Fruit Trees online with Bhal mitti potting and same-day Lahore / nationwide delivery.',
-  ld: [crumbs([['Home', '/'], ['Plants Store', '/shop']])],
-  body: partial('shop') });
-page({ url: '/track-order', active: 'track-order', priority: 0.6,
-  title: 'Track Your Plant Order & Delivery | The Living Garden Pakistan',
-  desc: 'Track your live nursery plant order status by order number or mobile number across Lahore, Islamabad, Karachi, and all Pakistan.',
-  ld: [crumbs([['Home', '/'], ['Track Order', '/track-order']])],
-  body: partial('track-order') });
 page({ url: '/plant-care-guide', active: 'care-guide', priority: 0.7,
   title: 'Plant Care Guide for Lahore & Pakistan | Heat, Smog & Plant Doctor | The Living Garden',
   desc: 'Practical plant care for Pakistan\'s climate: summer heat, monsoon and winter smog. Plant doctor for yellow leaves, mealybugs and drooping, plus watering calculator.',
@@ -480,10 +470,6 @@ ${TOPICS.map(t => `- [${t.h1a} ${t.h1b}](${SITE}/${t.slug}): ${t.desc}`).join('\
 ## Guides
 ${GUIDES.map(g => `- [${g.title}](${SITE}/blog/${g.slug}): ${g.summary}`).join('\n')}
 
-## Shop & App
-- [Plants Store & Nursery Catalog](${SITE}/shop): Order climate-hardy indoor plants, flowering plants, palms, and fruit trees online.
-- [Track Order](${SITE}/track-order): Live order tracking by order reference or phone number.
-
 ## Other
 - [FAQ](${SITE}/faq)
 - [About](${SITE}/about)
@@ -514,7 +500,7 @@ for (const c of CITIES) {
       <h2 class="font-serif-luxury text-xl sm:text-3xl font-bold text-forest-900">Landscaping Services in <span class="italic font-normal text-terracotta">${esc(c.name)}</span></h2>
       <div class="flex flex-wrap justify-center gap-2 mt-5">${local.map(pill).join('')}</div>
       <div class="flex flex-wrap justify-center gap-2 mt-3">${TOPICS.filter(t => t.city === c.slug).map(t => [t.h1a.replace(/^Landscaping in$/, 'Landscaping') + ' ' + t.h1b, '/' + t.slug]).map(pill).join('')}</div>
-      <div class="flex flex-wrap justify-center gap-2 mt-3">${[['Plants Store', '/shop'], ['All Services', '/services'], ['Landscaping Price List', '/landscaping-price-pakistan'], ['Grass Price', '/lawn-grass-price-pakistan'], ['Best Lawn Grass', '/blog/best-lawn-grass-pakistan'], ['FAQ', '/faq'], ['Contact', '/contact']].map(pill).join('')}</div>
+      <div class="flex flex-wrap justify-center gap-2 mt-3">${[['Home & Showcase', '/'], ['All Services', '/services'], ['Landscaping Price List', '/landscaping-price-pakistan'], ['Grass Price', '/lawn-grass-price-pakistan'], ['Best Lawn Grass', '/blog/best-lawn-grass-pakistan'], ['FAQ', '/faq'], ['Contact', '/contact']].map(pill).join('')}</div>
     </section>
     <!-- /tlg:links -->`;
   h = h.replace(/<!-- tlg:links -->[\s\S]*?<!-- \/tlg:links -->\n?\s*/, '');
