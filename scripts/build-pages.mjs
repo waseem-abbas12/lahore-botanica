@@ -12,7 +12,7 @@ import { TOPICS } from './content/topics.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PUB = path.join(ROOT, 'public');
 const PART = path.join(ROOT, 'scripts', 'partials');
-const SITE = (process.env.SITE_URL || 'https://lahore-botanica.vercel.app').replace(/\/$/, '');
+const SITE = (process.env.SITE_URL || 'https://www.thelivinggarden.online').replace(/\/$/, '');
 const TODAY = new Date().toISOString().slice(0, 10);
 const PHONE = '+923008456789';
 const WA = '923008456789';
