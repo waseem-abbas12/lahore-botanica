@@ -38,7 +38,8 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 
 function chromeTop(active) {
-  let t = TOP;
+  let t = TOP.replace('class="nav-page-link text-forest-800 font-bold hover:text-forest-800 transition" data-page="landscaping"',
+    'class="nav-page-link hover:text-forest-800 transition" data-page="landscaping"');
   if (active) {
     t = t.replace(`class="nav-page-link hover:text-forest-800 transition" data-page="${active}"`,
       `class="nav-page-link text-forest-800 font-bold hover:text-forest-800 transition" data-page="${active}" aria-current="page"`);
@@ -48,7 +49,7 @@ function chromeTop(active) {
 function chromeBottom(active) {
   let b = BOTTOM;
   // home button is highlighted in index; move highlight to the active section
-  const bmap = { 'care-guide': 'bnav-care-guide', cities: 'bnav-cities', about: 'bnav-about' };
+  const bmap = { shop: 'bnav-shop', cities: 'bnav-cities' };
   if (active !== 'home') {
     b = b.replace('id="bnav-landscaping" class="bnav-btn flex-1 min-h-[52px] justify-center flex flex-col items-center text-forest-800 font-bold',
       'id="bnav-landscaping" class="bnav-btn flex-1 min-h-[52px] justify-center flex flex-col items-center text-charcoal-700');
@@ -302,8 +303,18 @@ for (const c of CITY_SERVICE_CITIES) for (const ss of CITY_SERVICE_SLUGS) {
   });
 }
 
-// /plant-care-guide, /about, /cities from the original page content
+// /shop, /track-order, /plant-care-guide, /about, /cities
 const subHero = (html) => html.replace(/class="page-view hidden"/g, '');
+page({ url: '/shop', active: 'shop', priority: 0.9,
+  title: 'Plants Store & Nursery Catalog Pakistan | Indoor, Flowering, Palms & Fruit Plants | The Living Garden',
+  desc: 'Order climate-hardy indoor air-purifying plants, Desi Motia, Fiddle Leaf Fig, Monstera, Palms, and Fruit Trees online with Bhal mitti potting and same-day Lahore / nationwide delivery.',
+  ld: [crumbs([['Home', '/'], ['Plants Store', '/shop']])],
+  body: partial('shop') });
+page({ url: '/track-order', active: 'track-order', priority: 0.6,
+  title: 'Track Your Plant Order & Delivery | The Living Garden Pakistan',
+  desc: 'Track your live nursery plant order status by order number or mobile number across Lahore, Islamabad, Karachi, and all Pakistan.',
+  ld: [crumbs([['Home', '/'], ['Track Order', '/track-order']])],
+  body: partial('track-order') });
 page({ url: '/plant-care-guide', active: 'care-guide', priority: 0.7,
   title: 'Plant Care Guide for Lahore & Pakistan | Heat, Smog & Plant Doctor | The Living Garden',
   desc: 'Practical plant care for Pakistan\'s climate: summer heat, monsoon and winter smog. Plant doctor for yellow leaves, mealybugs and drooping, plus watering calculator.',
@@ -322,7 +333,7 @@ page({ url: '/cities', active: 'cities', priority: 0.8,
   body: subHero(partial('cities')).replace('<!-- Dynamic city cards rendered via JavaScript -->', staticCityCards) });
 
 // /blog and /blog/<slug>
-page({ url: '/blog', priority: 0.8,
+page({ url: '/blog', active: 'blog', priority: 0.8,
   title: 'Landscaping & Garden Guides for Pakistan | The Living Garden Blog',
   desc: 'Expert guides on lawn grass, landscaping cost, lawn care calendar, heat and smog tolerant plants, rooftop waterproofing and irrigation in Pakistan.',
   ld: [crumbs([['Home', '/'], ['Guides', '/blog']]), { '@type': 'Blog', name: 'The Living Garden Guides', url: SITE + '/blog', blogPost: GUIDES.map(g => ({ '@type': 'BlogPosting', headline: g.title, url: `${SITE}/blog/${g.slug}` })) }],
@@ -361,7 +372,7 @@ for (const g of GUIDES) {
 
 // /faq
 const allFaqs = FAQ_GROUPS.flatMap(g => g.items);
-page({ url: '/faq', priority: 0.8,
+page({ url: '/faq', active: 'faq', priority: 0.8,
   title: 'Landscaping FAQ Pakistan | Cost, Grass, Rooftops & Maintenance | The Living Garden',
   desc: `Answers to ${allFaqs.length} common landscaping questions in Pakistan: cost, grass price per sq ft, best grass, rooftop seepage, irrigation, timelines and maintenance.`,
   ld: [crumbs([['Home', '/'], ['FAQ', '/faq']]), faqLd(allFaqs)],
@@ -469,6 +480,10 @@ ${TOPICS.map(t => `- [${t.h1a} ${t.h1b}](${SITE}/${t.slug}): ${t.desc}`).join('\
 ## Guides
 ${GUIDES.map(g => `- [${g.title}](${SITE}/blog/${g.slug}): ${g.summary}`).join('\n')}
 
+## Shop & App
+- [Plants Store & Nursery Catalog](${SITE}/shop): Order climate-hardy indoor plants, flowering plants, palms, and fruit trees online.
+- [Track Order](${SITE}/track-order): Live order tracking by order reference or phone number.
+
 ## Other
 - [FAQ](${SITE}/faq)
 - [About](${SITE}/about)
@@ -477,11 +492,19 @@ ${GUIDES.map(g => `- [${g.title}](${SITE}/blog/${g.slug}): ${g.summary}`).join('
 `);
 console.log(`Built ${PAGES.length + 1} pages; sitemap has ${all.length} URLs.`);
 
-// ---------- link the hand-made city pages to services and guides ----------
+// ---------- link & upgrade the hand-made city pages with full navigation, burger menu, services & guides ----------
 for (const c of CITIES) {
   const f = path.join(PUB, c.slug + '.html');
   if (!fs.existsSync(f)) continue;
   let h = fs.readFileSync(f, 'utf8').replace(/href="\/#cities"/g, 'href="/cities"').replace(/href="\/#landscaping"/g, 'href="/services"');
+  if (!h.includes('href="/tailwind.css"')) {
+    h = h.replace('<link rel="stylesheet" href="/city.css">', '<link rel="stylesheet" href="/tailwind.css">\n  <link rel="stylesheet" href="/city.css">');
+  }
+  h = h.replace('<link rel="stylesheet" href="styles.css">', '<link rel="stylesheet" href="/styles.css">');
+  h = h.replace(/<body class="[^"]*">/, '<body class="min-h-screen flex flex-col pb-[76px] lg:pb-0 bg-cream-50 text-charcoal-900 font-sans">');
+  h = h.replace(/<!-- Top Announcement Bar[\s\S]*?<main[^>]*>/, `${chromeTop('cities')}\n  <main id="main-content" class="flex-grow">`);
+  h = h.replace(/<\/main>[\s\S]*?<\/body>/, `</main>\n\n${chromeBottom('cities')}\n  <script src="/cities-data.js"></script>\n  <script src="/app.js"></script>\n</body>`);
+
   const local = CITY_SERVICE_CITIES.includes(c.slug)
     ? CITY_SERVICE_SLUGS.map(s => [`${shortName(s)} in ${c.name}`, `/${s}-${c.slug}`])
     : SERVICES.slice(0, 8).map(s => [s.name, `/services/${s.slug}`]);
@@ -491,7 +514,7 @@ for (const c of CITIES) {
       <h2 class="font-serif-luxury text-xl sm:text-3xl font-bold text-forest-900">Landscaping Services in <span class="italic font-normal text-terracotta">${esc(c.name)}</span></h2>
       <div class="flex flex-wrap justify-center gap-2 mt-5">${local.map(pill).join('')}</div>
       <div class="flex flex-wrap justify-center gap-2 mt-3">${TOPICS.filter(t => t.city === c.slug).map(t => [t.h1a.replace(/^Landscaping in$/, 'Landscaping') + ' ' + t.h1b, '/' + t.slug]).map(pill).join('')}</div>
-      <div class="flex flex-wrap justify-center gap-2 mt-3">${[['All Services', '/services'], ['Landscaping Price List', '/landscaping-price-pakistan'], ['Grass Price', '/lawn-grass-price-pakistan'], ['Best Lawn Grass', '/blog/best-lawn-grass-pakistan'], ['FAQ', '/faq'], ['Contact', '/contact']].map(pill).join('')}</div>
+      <div class="flex flex-wrap justify-center gap-2 mt-3">${[['Plants Store', '/shop'], ['All Services', '/services'], ['Landscaping Price List', '/landscaping-price-pakistan'], ['Grass Price', '/lawn-grass-price-pakistan'], ['Best Lawn Grass', '/blog/best-lawn-grass-pakistan'], ['FAQ', '/faq'], ['Contact', '/contact']].map(pill).join('')}</div>
     </section>
     <!-- /tlg:links -->`;
   h = h.replace(/<!-- tlg:links -->[\s\S]*?<!-- \/tlg:links -->\n?\s*/, '');

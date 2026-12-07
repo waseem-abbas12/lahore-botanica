@@ -104,46 +104,286 @@
   </script>
 
   <!-- Tailwind CSS & Fonts -->
+  <link rel="stylesheet" href="/tailwind.css">
   <link rel="stylesheet" href="/city.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
   <link rel="icon" type="image/svg+xml" href="/brand/app-icon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png">
   <link rel="apple-touch-icon" href="/icons/icon-180.png">
 </head>
-<body class="min-h-screen bg-cream-50 text-charcoal-900 font-sans">
+<body class="min-h-screen flex flex-col pb-[76px] lg:pb-0 bg-cream-50 text-charcoal-900 font-sans">
 
-  <!-- Top Announcement Bar -->
-  <div class="bg-forest-900 text-cream-50 text-[11px] sm:text-xs py-2 px-3 text-center font-medium tracking-wide flex flex-wrap items-center justify-center gap-2">
-    <span>🇵🇰 <strong>Nationwide Landscaping:</strong> Serving Lahore, Islamabad, Karachi, Rawalpindi & Faisalabad</span>
-    <span class="hidden sm:inline">•</span>
-    <span>📞 Direct Call: <strong>+92 300 8456789</strong></span>
+  <!-- Top Announcement Bar with Live Lahore AQI Smog Advisory -->
+  <div class="bg-forest-900 text-cream-50 text-[11px] sm:text-xs py-2 px-3 text-center font-medium tracking-wide flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+    <span>🇵🇰 <strong>Nationwide Turnkey Landscaping</strong><span class="hidden md:inline">: Serving Lahore, Islamabad, Rawalpindi, Karachi, Faisalabad, Multan, Gujranwala, Peshawar & Sialkot</span></span>
+    <span class="hidden sm:inline text-terracotta">•</span>
+    <!-- Live Smog AQI Badge -->
+    <button onclick="location.href='/plant-care-guide'" class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-0.5 rounded-full bg-amber-500/20 text-amber-200 border border-amber-400/40 hover:bg-amber-500/30 transition text-[10px] sm:text-xs cursor-pointer shadow-xs">
+      <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+      <span>Lahore AQI: <strong class="text-white">268 (Smog Alert)</strong></span>
+      <span class="underline text-emerald-300 ml-1 font-bold">Smog Care Tips →</span>
+    </button>
+    <span class="hidden md:inline text-terracotta">•</span>
+    <span class="hidden md:inline">📞 Landscaping: <strong>+92 300 8456789</strong></span>
   </div>
 
-  <!-- Header -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-cream-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-2.5">
-        <img src="/brand/logo-mark.svg" alt="" width="44" height="44" class="w-10 h-10 sm:w-11 sm:h-11 flex-shrink-0">
-        <div>
-          <div class="font-serif-luxury text-[19px] sm:text-[24px] tracking-tight text-forest-900 leading-none whitespace-nowrap"><span class="font-bold">The</span> <span class="italic font-normal text-terracotta">Living Garden</span></div>
-          <div class="text-[10px] tracking-wider text-charcoal-500 uppercase font-semibold mt-0.5">Landscape Design &amp; Build • Lahore Division</div>
-        </div>
-      </a>
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-40 glass-header border-b border-cream-200">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      
+      <!-- Left: Mobile Burger Menu Button & Brand Logo -->
+      <div class="flex items-center gap-1.5 sm:gap-3 min-w-0">
+        <!-- Hamburger Menu Button (Mobile & Tablet) -->
+        <button type="button" onclick="toggleMobileSideMenu(true)" class="lg:hidden p-2 -ml-1 rounded-xl text-forest-900 hover:bg-cream-200 active:scale-95 transition flex items-center justify-center min-w-[44px] min-h-[44px] flex-shrink-0" aria-label="Open Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
 
-      <div class="flex items-center gap-3">
-        <a href="/cities" class="hidden sm:inline-block text-xs font-bold text-forest-800 hover:underline">All Pakistan Cities</a>
-        <a href="/services" class="hidden md:inline-block text-xs font-bold text-charcoal-700 hover:text-forest-800">Our Projects</a>
-        <a href="https://wa.me/923008456789?text=Hello%20The%20Living%20Garden!%20I%20am%20inquiring%20about%20landscaping%20services%20in%20Lahore" target="_blank" class="btn-whatsapp text-xs font-bold px-4 py-2 rounded-xl flex items-center gap-1.5 shadow-sm">
-          <span>Book Lahore Visit</span>
+        <!-- Brand Logo -->
+        <a href="/" class="flex items-center gap-2 sm:gap-3 group min-w-0">
+          <img src="/brand/logo-mark.svg" alt="" width="48" height="48" class="w-9 h-9 sm:w-11 sm:h-11 flex-shrink-0 group-hover:rotate-6 transition-transform duration-300">
+          <div class="min-w-0">
+            <div class="font-serif-luxury text-[17px] sm:text-[24px] tracking-tight text-forest-900 leading-none whitespace-nowrap"><span class="font-bold">The</span> <span class="italic font-normal text-terracotta">Living Garden</span></div>
+            <div class="text-[9px] sm:text-[10px] tracking-wider text-charcoal-500 uppercase font-semibold mt-0.5 sm:mt-1 truncate">Landscape Design &amp; Nursery</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Nav Links (Complete Pages) -->
+      <nav class="hidden lg:flex items-center gap-3.5 xl:gap-5 text-xs xl:text-[13px] font-semibold text-charcoal-700 whitespace-nowrap">
+        <a href="/" class="nav-page-link hover:text-forest-800 transition" data-page="landscaping">Home</a>
+        <a href="/shop" class="nav-page-link hover:text-forest-800 transition" data-page="shop">Plants Store</a>
+        <a href="/services" class="nav-page-link hover:text-forest-800 transition" data-page="services">Services</a>
+        <a href="/cities" class="nav-page-link text-forest-800 font-bold hover:text-forest-800 transition" data-page="cities" aria-current="page">Cities</a>
+        <a href="/plant-care-guide" class="nav-page-link hover:text-forest-800 transition" data-page="care-guide">Plant Care</a>
+        <a href="/track-order" class="nav-page-link hover:text-forest-800 transition" data-page="track-order">Track Order</a>
+        <a href="/blog" class="nav-page-link hover:text-forest-800 transition" data-page="blog">Guides</a>
+        <a href="/about" class="nav-page-link hover:text-forest-800 transition" data-page="about">About</a>
+      </nav>
+
+      <!-- Right Header Actions -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 flex-shrink-0">
+        <!-- Wishlist Button -->
+        <button type="button" onclick="toggleWishlistDrawer(true)" class="relative p-2 rounded-full bg-cream-100 hover:bg-cream-200 text-forest-900 transition flex items-center justify-center min-w-[40px] min-h-[40px]" title="Wishlist" aria-label="Open Wishlist">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+          <span id="wishlist-count-badge" class="absolute -top-1 -right-1 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-rose-500 text-white text-[10px] font-bold flex items-center justify-center shadow">0</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button type="button" onclick="toggleCartDrawer(true)" class="relative p-2 rounded-full bg-cream-100 hover:bg-cream-200 text-forest-900 transition flex items-center justify-center min-w-[40px] min-h-[40px]" title="Shopping Cart" aria-label="Open Cart">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+          <span id="cart-count-badge" class="absolute -top-1 -right-1 w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-terracotta text-white text-[10px] font-bold flex items-center justify-center shadow">0</span>
+        </button>
+
+        <!-- Pakistan City Switcher Dropdown -->
+        <div class="relative hidden sm:block" id="city-selector-wrapper">
+          <button type="button" onclick="toggleCityDropdown()" id="city-selector-btn" aria-label="Select your city" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 min-h-[40px] rounded-full bg-forest-800 hover:bg-forest-700 text-cream-50 text-[11px] sm:text-xs font-bold border border-emerald-400/40 shadow-xs transition">
+            <span class="text-emerald-300">📍</span>
+            <span id="header-city-name" class="whitespace-nowrap max-w-[78px] xl:max-w-none truncate">Pakistan</span>
+            <svg class="w-3.5 h-3.5 text-cream-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          
+          <div id="city-dropdown-menu" class="hidden absolute right-0 mt-2 w-64 bg-white rounded-2xl shadow-2xl border border-cream-200 p-2 z-50 text-xs font-medium space-y-1">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-charcoal-400 px-3 py-1 flex items-center justify-between">
+              <span>Select Your City</span>
+              <span class="text-[10px] text-emerald-700 font-bold">SEO Hubs</span>
+            </div>
+            <div class="max-h-64 overflow-y-auto space-y-1 pr-1" id="city-dropdown-list">
+              <!-- Rendered via JS -->
+            </div>
+            <div class="border-t border-cream-200 pt-1.5 mt-1 px-2">
+              <button type="button" onclick="location.href='/cities'" class="w-full text-center text-[10px] font-bold text-forest-800 hover:underline py-1">
+                Explore All Cities Directory &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/923008456789?text=Hello%20The%20Living%20Garden,%20I%20am%20interested%20in%20your%20landscaping%20and%20plants" target="_blank" rel="noopener" class="hidden xl:inline-flex btn-whatsapp text-xs font-bold px-3 py-2 rounded-full items-center gap-1 shadow-sm">
+          <span>WhatsApp</span>
         </a>
       </div>
     </div>
   </header>
 
-  <main>
+  <!-- ==================== MOBILE SLIDE-OUT BURGER MENU DRAWER ==================== -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden transition-opacity" onclick="toggleMobileSideMenu(false)"></div>
+  <aside id="mobile-side-menu" class="fixed inset-y-0 left-0 z-50 w-72 sm:w-80 max-w-[85vw] bg-white shadow-2xl transform -translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-between overflow-y-auto border-r border-cream-200" aria-label="Mobile Navigation Drawer">
+    
+    <!-- Drawer Content -->
+    <div>
+      <div class="p-4 sm:p-5 bg-gradient-to-br from-forest-900 via-forest-800 to-forest-900 text-cream-50 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <img src="/brand/logo-mark-light.svg" alt="" width="38" height="38" class="w-9 h-9 flex-shrink-0">
+          <div>
+            <div class="font-serif-luxury text-base tracking-tight leading-tight text-white"><span class="font-bold">The</span> <span class="italic font-normal text-terracotta">Living Garden</span></div>
+            <div class="text-[9px] uppercase tracking-wider text-emerald-300 font-semibold">Landscaping &amp; Nursery</div>
+          </div>
+        </div>
+        <button type="button" onclick="toggleMobileSideMenu(false)" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center font-bold text-sm transition" aria-label="Close Menu">
+          ✕
+        </button>
+      </div>
+
+      <!-- Quick Search inside Burger Menu -->
+      <div class="p-3 bg-cream-50 border-b border-cream-200">
+        <div class="relative">
+          <input type="text" id="menu-search-input" onkeyup="handleMenuSearch(event)" placeholder="Search plants in nursery..." class="w-full text-xs py-2 pl-8 pr-3 rounded-xl border border-cream-200 bg-white focus:outline-none focus:border-forest-700">
+          <span class="absolute left-2.5 top-2 text-charcoal-400 text-xs">🔍</span>
+        </div>
+      </div>
+
+      <!-- Complete Web App Navigation Pages -->
+      <nav class="p-3 space-y-1 text-xs font-semibold text-charcoal-700">
+        <div class="text-[10px] font-bold uppercase tracking-wider text-charcoal-400 px-3 py-1">Main Web App Pages</div>
+        
+        <a href="/" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition text-forest-900 font-bold bg-cream-50">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">🏛️</span>
+            <span>Landscaping Architecture</span>
+          </span>
+          <span class="text-[10px] font-bold text-terracotta bg-terracotta/10 px-2 py-0.5 rounded-full">Home</span>
+        </a>
+
+        <a href="/shop" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">🌿</span>
+            <span>Plants Store &amp; Nursery</span>
+          </span>
+          <span class="text-[10px] font-bold bg-forest-800 text-white px-2 py-0.5 rounded-full">10+ Plants</span>
+        </a>
+
+        <a href="/services" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">🛠️</span>
+            <span>All 12 Services</span>
+          </span>
+        </a>
+
+        <a href="/cities" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition bg-emerald-50/60 border border-emerald-200/50">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">🇵🇰</span>
+            <span class="font-bold text-forest-900">Pakistan Cities Hub</span>
+          </span>
+          <span class="text-[10px] font-bold text-emerald-700 bg-white px-2 py-0.5 rounded-full shadow-xs">9 Cities</span>
+        </a>
+
+        <a href="/plant-care-guide" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">🌡️</span>
+            <span>Plant Care &amp; Doctor</span>
+          </span>
+          <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">Smog Guide</span>
+        </a>
+
+        <a href="/track-order" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">📦</span>
+            <span>Track Plant Order</span>
+          </span>
+        </a>
+
+        <button type="button" onclick="toggleWishlistDrawer(true); toggleMobileSideMenu(false);" class="w-full text-left menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition text-rose-600">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">❤️</span>
+            <span class="font-bold">My Wishlist</span>
+          </span>
+          <span id="menu-wishlist-badge" class="text-[10px] font-bold bg-rose-500 text-white px-2 py-0.5 rounded-full">0</span>
+        </button>
+
+        <button type="button" onclick="toggleCartDrawer(true); toggleMobileSideMenu(false);" class="w-full text-left menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition text-forest-900">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">🛒</span>
+            <span class="font-bold">Shopping Cart</span>
+          </span>
+          <span id="menu-cart-badge" class="text-[10px] font-bold bg-terracotta text-white px-2 py-0.5 rounded-full">0</span>
+        </button>
+
+        <div class="text-[10px] font-bold uppercase tracking-wider text-charcoal-400 px-3 py-1 pt-2">Guides, Pricing &amp; Info</div>
+
+        <a href="/landscaping-price-pakistan" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">💰</span>
+            <span>Packages &amp; Price List</span>
+          </span>
+        </a>
+
+        <a href="/blog" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">📚</span>
+            <span>Garden Guides &amp; Blog</span>
+          </span>
+        </a>
+
+        <a href="/faq" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">💬</span>
+            <span>FAQs (Sawal o Jawab)</span>
+          </span>
+        </a>
+
+        <a href="/about" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">📍</span>
+            <span>About &amp; Green Pakistan</span>
+          </span>
+          <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">CSR</span>
+        </a>
+
+        <a href="/contact" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">📞</span>
+            <span>Contact &amp; Free Site Visit</span>
+          </span>
+        </a>
+
+        <div class="text-[10px] font-bold uppercase tracking-wider text-charcoal-400 px-3 py-1 pt-2">Shop Categories</div>
+        
+        <a href="/shop?cat=indoor" onclick="toggleMobileSideMenu(false)" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5"><span class="text-base">🪴</span><span>Indoor Air-Purifying Plants</span></span>
+        </a>
+        <a href="/shop?cat=flowering" onclick="toggleMobileSideMenu(false)" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5"><span class="text-base">🌸</span><span>Fragrant Motia &amp; Desi Gulab</span></span>
+        </a>
+        <a href="/shop?cat=trees_palms" onclick="toggleMobileSideMenu(false)" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5"><span class="text-base">🌴</span><span>Architectural Palms &amp; Trees</span></span>
+        </a>
+        <a href="/shop?cat=fruit_herbs" onclick="toggleMobileSideMenu(false)" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
+          <span class="flex items-center gap-2.5"><span class="text-base">🍋</span><span>Desi Fruit Trees &amp; Herbs</span></span>
+        </a>
+
+        <div class="text-[10px] font-bold uppercase tracking-wider text-charcoal-400 px-3 py-1 pt-2">Internal Management</div>
+        <a href="/admin" onclick="toggleMobileSideMenu(false)" class="flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition text-forest-800 font-bold">
+          <span class="flex items-center gap-2.5">
+            <span class="text-base">⚙️</span>
+            <span>Admin CRM &amp; Staff Portal</span>
+          </span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Drawer Footer Quick Contact -->
+    <div class="p-4 bg-cream-50 border-t border-cream-200 space-y-2">
+      <div class="text-[11px] text-charcoal-600">
+        <div class="font-bold text-forest-900">The Living Garden Nursery</div>
+        <div>Gulberg III &amp; Bedian Road, Lahore</div>
+        <div class="text-emerald-700 font-semibold mt-0.5">Open 7 Days (8 AM - 9 PM)</div>
+      </div>
+      <a href="https://wa.me/923008456789?text=Hello%20The%20Living%20Garden" target="_blank" rel="noopener" class="w-full btn-whatsapp py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-sm">
+        <span>Chat on WhatsApp</span>
+      </a>
+      <a href="tel:+923008456789" class="w-full bg-forest-800 text-white py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shadow-sm">
+        <span>Call: +92 300 8456789</span>
+      </a>
+    </div>
+
+  </aside>
+
+
+  
+  <main id="main-content" class="flex-grow">
     <!-- Breadcrumb -->
     <div class="bg-cream-100 border-b border-cream-200 py-2.5 px-4 sm:px-8">
       <div class="max-w-7xl mx-auto flex items-center gap-2 text-xs text-charcoal-500 font-medium flex-wrap">
@@ -425,18 +665,242 @@
       <h2 class="font-serif-luxury text-xl sm:text-3xl font-bold text-forest-900">Landscaping Services in <span class="italic font-normal text-terracotta">Lahore</span></h2>
       <div class="flex flex-wrap justify-center gap-2 mt-5"><a href="/lawn-grass-installation-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Lawn Grass Installation in Lahore</a><a href="/villa-farmhouse-landscaping-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Villa &amp; Farmhouse Landscaping in Lahore</a><a href="/rooftop-terrace-gardens-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Rooftop Gardens in Lahore</a><a href="/vertical-gardens-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Vertical Gardens in Lahore</a><a href="/irrigation-sprinkler-systems-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Sprinkler Systems in Lahore</a><a href="/garden-maintenance-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Garden Maintenance in Lahore</a></div>
       <div class="flex flex-wrap justify-center gap-2 mt-3"><a href="/farmhouse-landscaping-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Farmhouse Landscaping in Lahore</a><a href="/landscaping-dha-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Landscaping DHA Lahore</a><a href="/landscaping-bahria-town-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Landscaping Bahria Town Lahore</a><a href="/landscaping-gulberg-model-town-lahore" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Garden Renovation in Gulberg &amp; Model Town</a></div>
-      <div class="flex flex-wrap justify-center gap-2 mt-3"><a href="/services" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">All Services</a><a href="/landscaping-price-pakistan" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Landscaping Price List</a><a href="/lawn-grass-price-pakistan" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Grass Price</a><a href="/blog/best-lawn-grass-pakistan" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Best Lawn Grass</a><a href="/faq" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">FAQ</a><a href="/contact" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Contact</a></div>
+      <div class="flex flex-wrap justify-center gap-2 mt-3"><a href="/shop" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Plants Store</a><a href="/services" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">All Services</a><a href="/landscaping-price-pakistan" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Landscaping Price List</a><a href="/lawn-grass-price-pakistan" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Grass Price</a><a href="/blog/best-lawn-grass-pakistan" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Best Lawn Grass</a><a href="/faq" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">FAQ</a><a href="/contact" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">Contact</a></div>
     </section>
     <!-- /tlg:links -->
   </main>
 
+<!-- ==================== FIXED MOBILE BOTTOM FLOATING NAVIGATION BAR ==================== -->
+  <div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 glass-nav-bar px-1 pt-1 pb-[max(4px,env(safe-area-inset-bottom))] flex items-stretch justify-around border-t border-cream-200 shadow-lg">
+    <a href="/" id="bnav-landscaping" class="bnav-btn flex-1 min-h-[52px] justify-center flex flex-col items-center text-charcoal-700 hover:text-forest-800 active:scale-95 transition">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+      <span class="text-[10px] mt-0.5">Home</span>
+    </a>
+
+    <a href="/shop" id="bnav-shop" class="bnav-btn flex-1 min-h-[52px] justify-center flex flex-col items-center text-charcoal-700 hover:text-forest-800 active:scale-95 transition">
+      <div class="w-5 h-5 flex items-center justify-center text-sm">🌿</div>
+      <span class="text-[10px] mt-0.5">Plants</span>
+    </a>
+
+    <a href="/cities" id="bnav-cities" class="bnav-btn flex-1 min-h-[52px] justify-center flex flex-col items-center text-forest-800 font-bold hover:text-forest-800 active:scale-95 transition">
+      <div class="w-5 h-5 flex items-center justify-center text-sm">🇵🇰</div>
+      <span class="text-[10px] mt-0.5">Cities</span>
+    </a>
+
+    <button type="button" onclick="toggleCartDrawer(true)" class="relative flex-1 min-h-[52px] justify-center flex flex-col items-center text-charcoal-700 hover:text-forest-800 active:scale-95 transition">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+      <span id="cart-count-badge-mobile" class="absolute top-1 right-3 w-4 h-4 rounded-full bg-terracotta text-white text-[9px] font-bold flex items-center justify-center">0</span>
+      <span class="text-[10px] mt-0.5">Cart</span>
+    </button>
+
+    <button type="button" onclick="toggleMobileSideMenu(true)" class="flex-1 min-h-[52px] justify-center flex flex-col items-center text-terracotta font-bold active:scale-95 transition">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      <span class="text-[10px] mt-0.5">Menu</span>
+    </button>
+  </div>
+
   <!-- Footer -->
-  <footer class="bg-forest-900 text-cream-50 py-10 px-4 sm:px-8 border-t border-forest-800 text-xs text-center space-y-3">
-    <div class="flex items-center justify-center gap-2.5"><img src="/brand/logo-mark-light.svg" alt="" width="32" height="32" class="w-8 h-8"><span class="font-serif-luxury text-xl"><span class="font-bold">The</span> <span class="italic font-normal text-terracotta">Living Garden</span></span></div>
-    <div class="text-cream-100/70">Board of Directors: Jahangir Alam (Managing Director) & Balaj Ahmad (Director of Architecture)</div>
-    <div class="text-cream-100/50 text-[11px]">Serving Lahore • Islamabad • Rawalpindi • Karachi • Faisalabad • Multan • Gujranwala • Peshawar • Sialkot</div>
-    <div class="pt-2 text-[10px] text-cream-100/40">© 2026 The Living Garden. All Rights Reserved.</div>
+  <footer class="bg-forest-900 text-cream-100 border-t border-forest-800 py-10 sm:py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+      
+      <div class="space-y-2 sm:space-y-3">
+        <div class="flex flex-col items-start gap-2.5">
+          <img src="/brand/logo-mark-light.svg" alt="" width="44" height="44" class="w-11 h-11 flex-shrink-0">
+          <div class="font-serif-luxury text-2xl sm:text-[28px] text-white tracking-tight leading-none"><span class="font-bold">The</span> <span class="italic font-normal text-terracotta">Living Garden</span></div>
+        </div>
+        <p class="text-xs text-cream-200/70 leading-relaxed">
+          Landscape design & build company based in Lahore. Turnkey lawns, hardscape, water features, irrigation and maintenance for villas, farmhouses and commercial sites across Pakistan.
+        </p>
+        <div class="text-xs text-terracotta font-semibold">📍 Gulberg III & Bedian Road Farmhouses, Lahore</div>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-2.5">Our Services</h4>
+        <ul class="space-y-1.5 text-xs text-cream-200/70">
+          <li><a href="/services/villa-farmhouse-landscaping" class="hover:text-white">Turnkey Villa & Farmhouse Landscaping</a></li>
+          <li><a href="/services/lawn-grass-installation" class="hover:text-white">Lawn & Grass Installation</a></li>
+          <li><a href="/services/hardscape-paving" class="hover:text-white">Hardscape, Pergolas & Water Features</a></li>
+          <li><a href="/services/rooftop-terrace-gardens" class="hover:text-white">Rooftop & Vertical Gardens</a></li>
+          <li><a href="/services/irrigation-sprinkler-systems" class="hover:text-white">Irrigation & Sprinklers</a></li>
+          <li><a href="/services/garden-maintenance" class="hover:text-white">Garden Care & Maintenance</a></li>
+          <li><a href="/services" class="hover:text-white font-semibold text-terracotta">All Services &rarr;</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-2.5">Landscaping Areas</h4>
+        <ul class="space-y-1.5 text-xs text-cream-200/70">
+          <li><a href="/lahore" class="hover:text-white">Lahore</a> & <a href="/gujranwala" class="hover:text-white">Gujranwala</a></li>
+          <li><a href="/islamabad" class="hover:text-white">Islamabad</a> & <a href="/rawalpindi" class="hover:text-white">Rawalpindi</a></li>
+          <li><a href="/karachi" class="hover:text-white">Karachi</a></li>
+          <li><a href="/faisalabad" class="hover:text-white">Faisalabad</a> & <a href="/multan" class="hover:text-white">Multan</a></li>
+          <li><a href="/peshawar" class="hover:text-white">Peshawar</a> & <a href="/sialkot" class="hover:text-white">Sialkot</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-2.5">Direct Contact</h4>
+        <div class="space-y-1.5 text-xs text-cream-200/70">
+          <div>📞 Direct Call: <a href="tel:+923008456789" class="font-bold hover:text-white inline-block py-1">+92 300 8456789</a></div>
+          <div>💬 WhatsApp: <a href="https://wa.me/923008456789" target="_blank" rel="noopener" class="font-bold hover:text-white inline-block py-1">0300 8456789</a></div>
+          <div>🕒 Office Hours: 7 Days (8 AM - 9 PM)</div>
+          <div class="pt-1.5">
+            <a href="#consultation" onclick="goToConsultation(); return false;" class="inline-block bg-terracotta hover:bg-terracotta-dark text-white px-3.5 py-1.5 rounded-xl text-xs font-bold transition">Book Free Site Visit</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-6 mt-6 border-t border-forest-800 text-center text-[10px] sm:text-[11px] text-cream-200/50 flex flex-col sm:flex-row items-center justify-between gap-1.5">
+      <div>© 2026 The Living Garden. All Rights Reserved. · <a href="/faq" class="hover:text-white">FAQ</a> · <a href="/blog" class="hover:text-white">Guides</a> · <a href="/contact" class="hover:text-white">Contact</a> · <a href="/admin" class="hover:text-white">Staff Login</a></div>
+      <div>Designed with Botanical Elegance & Mobile Ergonomics</div>
+    </div>
   </footer>
 
+  <!-- ==================== PRODUCT DETAIL MODAL (GLOBAL) ==================== -->
+  <div id="product-modal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-3xl max-w-4xl w-full max-h-[94vh] sm:max-h-[92vh] overflow-y-auto modal-enter shadow-2xl border border-cream-200 relative flex flex-col">
+      <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md px-4 sm:px-6 py-3 border-b border-cream-200 flex items-center justify-between">
+        <div class="text-xs font-bold text-forest-900 font-serif-luxury" id="modal-header-name">Plant Details</div>
+        <button type="button" onclick="closeProductModal()" class="w-8 h-8 rounded-full bg-cream-100 hover:bg-cream-200 text-charcoal-700 flex items-center justify-center text-sm font-bold transition">✕</button>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 p-4 sm:p-8 flex-grow">
+        <div class="space-y-3">
+          <div class="gallery-container relative rounded-2xl overflow-hidden bg-cream-100 border border-cream-200 h-[260px] sm:h-[380px]">
+            <img id="modal-main-img" src="" alt="Plant Angle Preview" class="gallery-main-img w-full h-full object-cover">
+            <span id="modal-angle-label" class="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[9px] sm:text-[10px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm">Angle 1</span>
+          </div>
+          <div class="flex items-center gap-2 overflow-x-auto scrollbar-none py-1" id="modal-thumbnails"></div>
+          <div class="flex flex-wrap items-center gap-1.5 pt-1">
+            <span id="badge-sun" class="badge-care">☀️ Light</span>
+            <span id="badge-water" class="badge-care">💧 Water</span>
+            <span id="badge-pet" class="badge-care">🐾 Pet Safe</span>
+            <span id="badge-hardy" class="badge-care badge-terracotta">🌡️ Climate Hardy</span>
+          </div>
+        </div>
+        <div class="space-y-4 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span id="modal-category" class="text-[10px] sm:text-xs uppercase font-bold tracking-widest text-terracotta">Category</span>
+              <span id="modal-stock" class="text-[10px] sm:text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">In Stock</span>
+            </div>
+            <h2 id="modal-title" class="font-serif-luxury text-xl sm:text-3xl font-bold text-forest-900 mt-1">Plant Name</h2>
+            <div id="modal-botanical" class="text-xs italic text-charcoal-500">Botanical Name</div>
+            <div id="modal-urdu" class="text-sm font-semibold text-forest-800 mt-0.5" dir="rtl">اردو نام</div>
+            <div class="mt-3 flex items-baseline gap-2 pb-3 border-b border-cream-200">
+              <div id="modal-price" class="text-2xl sm:text-3xl font-bold text-forest-900">Rs. 0</div>
+              <span class="text-[11px] text-charcoal-500">(Includes packaging &amp; care card)</span>
+            </div>
+            <div class="mt-3">
+              <label class="block text-xs font-bold text-charcoal-700 uppercase tracking-wider mb-1.5">Select Plant Size:</label>
+              <div id="modal-sizes-group" class="grid grid-cols-2 gap-2 text-xs"></div>
+            </div>
+            <div class="mt-3">
+              <label class="block text-xs font-bold text-charcoal-700 uppercase tracking-wider mb-1.5">Choose Planter / Pot:</label>
+              <div id="modal-pots-group" class="space-y-1.5 text-xs"></div>
+            </div>
+            <div class="mt-3">
+              <p id="modal-description" class="text-xs text-charcoal-700 leading-relaxed bg-cream-50 p-3 rounded-xl border border-cream-200"></p>
+            </div>
+          </div>
+          <div class="sticky bottom-0 bg-white/95 backdrop-blur-md pt-3 pb-2 border-t border-cream-200 space-y-2 mt-4">
+            <div class="flex items-center gap-2">
+              <div class="flex items-center border border-cream-200 rounded-xl bg-cream-50 p-1 flex-shrink-0">
+                <button type="button" onclick="adjustModalQty(-1)" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg hover:bg-white text-charcoal-700 font-bold flex items-center justify-center">-</button>
+                <span id="modal-qty" class="w-6 sm:w-8 text-center text-xs font-bold text-charcoal-900">1</span>
+                <button type="button" onclick="adjustModalQty(1)" class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg hover:bg-white text-charcoal-700 font-bold flex items-center justify-center">+</button>
+              </div>
+              <button type="button" onclick="addModalItemToCart()" class="flex-grow bg-forest-800 hover:bg-forest-700 text-white py-3 rounded-xl text-xs font-bold tracking-wider uppercase transition shadow-md flex items-center justify-center gap-1.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                <span>Add to Cart</span>
+              </button>
+            </div>
+            <button type="button" onclick="orderModalItemViaWhatsApp()" class="w-full btn-whatsapp py-2.5 sm:py-3 rounded-xl text-xs font-bold tracking-wide transition shadow-sm flex items-center justify-center gap-1.5">
+              <span>Order via WhatsApp (One-Click)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CART DRAWER (GLOBAL) ==================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 overflow-hidden hidden">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity" onclick="toggleCartDrawer(false)"></div>
+    <div class="fixed inset-y-0 right-0 max-w-full flex pl-6 sm:pl-10">
+      <div class="w-screen max-w-md bg-white shadow-2xl flex flex-col">
+        <div class="p-4 sm:p-5 border-b border-cream-200 flex items-center justify-between bg-cream-50">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-forest-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+            <h2 class="font-serif-luxury text-base sm:text-lg font-bold text-forest-900">Your Plant Cart</h2>
+          </div>
+          <button type="button" onclick="toggleCartDrawer(false)" class="text-charcoal-500 hover:text-charcoal-900 text-lg p-1">✕</button>
+        </div>
+        <div id="cart-items-container" class="flex-grow overflow-y-auto p-4 sm:p-5 space-y-3"></div>
+        <div class="p-4 sm:p-5 border-t border-cream-200 bg-cream-50 space-y-3">
+          <div class="space-y-1.5 text-xs text-charcoal-700">
+            <div class="flex justify-between"><span>Subtotal:</span><span id="cart-subtotal" class="font-bold">Rs. 0</span></div>
+            <div class="flex justify-between"><span>Delivery Fee:</span><span id="cart-delivery" class="font-semibold text-emerald-700">Rs. 250</span></div>
+            <div class="flex justify-between text-base font-bold text-forest-900 pt-2 border-t border-cream-200"><span>Total Amount:</span><span id="cart-total" class="text-forest-800">Rs. 0</span></div>
+          </div>
+          <div class="space-y-2 pt-1">
+            <input type="text" id="cust-name" placeholder="Full Name *" class="w-full text-xs p-2.5 rounded-xl border border-cream-200 bg-white focus:outline-none focus:border-forest-700">
+            <input type="tel" id="cust-phone" placeholder="WhatsApp / Mobile Number *" class="w-full text-xs p-2.5 rounded-xl border border-cream-200 bg-white focus:outline-none focus:border-forest-700">
+            <select id="cust-area" class="w-full text-xs p-2.5 rounded-xl border border-cream-200 bg-white focus:outline-none focus:border-forest-700">
+              <option value="DHA Phase 1-9">DHA Phase 1 to 9, Lahore</option>
+              <option value="Gulberg & Canal Road">Gulberg (I-V) &amp; Canal Road</option>
+              <option value="Bahria Town & Raiwind">Bahria Town / Raiwind Road</option>
+              <option value="Model Town & Garden Town">Model Town / Garden Town</option>
+              <option value="Bedian Road / Farmhouses">Bedian Road / Farmhouses</option>
+              <option value="Islamabad / Rawalpindi">Islamabad / Rawalpindi</option>
+              <option value="Karachi">Karachi</option>
+              <option value="Other Pakistan City">Other Pakistan City</option>
+            </select>
+            <input type="text" id="cust-address" placeholder="Complete Street Address *" class="w-full text-xs p-2.5 rounded-xl border border-cream-200 bg-white focus:outline-none focus:border-forest-700">
+            <input type="text" id="cust-notes" placeholder="Delivery notes (optional)" class="w-full text-xs p-2.5 rounded-xl border border-cream-200 bg-white focus:outline-none focus:border-forest-700">
+            <select id="cust-payment" class="w-full text-xs p-2.5 rounded-xl border border-cream-200 bg-white focus:outline-none focus:border-forest-700 font-semibold text-forest-900">
+              <option value="cod">Cash on Delivery (COD)</option>
+              <option value="bank_transfer">Direct Bank Transfer</option>
+              <option value="jazzcash">JazzCash</option>
+              <option value="easypaisa">EasyPaisa</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <button type="button" id="place-order-btn" onclick="placeOnlineOrder()" class="bg-forest-800 hover:bg-forest-700 text-white py-2.5 sm:py-3 rounded-xl text-xs font-bold uppercase tracking-wider transition shadow">Place Order</button>
+            <button type="button" onclick="checkoutViaWhatsApp()" class="btn-whatsapp py-2.5 sm:py-3 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1 shadow"><span>WhatsApp</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== WISHLIST SLIDE-OUT DRAWER (GLOBAL) ==================== -->
+  <div id="wishlist-drawer" class="fixed inset-0 z-50 overflow-hidden hidden" aria-labelledby="wishlist-title" role="dialog" aria-modal="true">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-xs transition-opacity" onclick="toggleWishlistDrawer(false)"></div>
+    <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
+      <div class="w-screen max-w-md bg-white shadow-2xl flex flex-col justify-between border-l border-cream-200">
+        <div class="p-4 sm:p-5 border-b border-cream-200 flex items-center justify-between bg-cream-50">
+          <div class="flex items-center gap-2">
+            <span class="text-xl">❤️</span>
+            <h2 id="wishlist-title" class="font-serif-luxury text-lg sm:text-xl font-bold text-forest-900">My Wishlist</h2>
+            <span id="wishlist-drawer-badge" class="text-xs bg-rose-50 text-rose-600 font-bold px-2 py-0.5 rounded-full border border-rose-200">0 items</span>
+          </div>
+          <button type="button" onclick="toggleWishlistDrawer(false)" class="p-1 rounded-full text-charcoal-400 hover:text-charcoal-700 hover:bg-cream-200 transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+          </button>
+        </div>
+        <div id="wishlist-items-container" class="flex-grow overflow-y-auto p-4 sm:p-5 space-y-3"></div>
+        <div class="p-4 border-t border-cream-200 bg-cream-50 space-y-2">
+          <button type="button" onclick="moveAllWishlistToCart()" class="w-full bg-forest-800 hover:bg-forest-700 text-white py-3 rounded-xl text-xs font-bold uppercase tracking-wider transition shadow">Move All To Cart 🛒</button>
+          <button type="button" onclick="toggleWishlistDrawer(false)" class="w-full bg-white hover:bg-cream-100 text-charcoal-700 border border-cream-200 py-2.5 rounded-xl text-xs font-semibold transition">Continue Browsing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <script src="/cities-data.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>

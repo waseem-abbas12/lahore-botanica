@@ -394,13 +394,41 @@ document.addEventListener('DOMContentLoaded', () => {
   initBeforeAfterSlider();
   handleRoute();
   loadPortfolioProjects();
+  updateCartBadge();
+  updateWishlistBadges();
+
+  if (document.getElementById('plants-grid')) {
+    setupGalleryTouchGestures();
+    const sp = new URLSearchParams(window.location.search);
+    const q = sp.get('q');
+    const cat = sp.get('cat');
+    const aqi = sp.get('aqi');
+    if (q) {
+      const inp = document.getElementById('hero-search-input');
+      if (inp) inp.value = q;
+      const clearBtn = document.getElementById('search-clear-btn');
+      if (clearBtn) clearBtn.classList.remove('hidden');
+    }
+    if (cat) {
+      filterByCategory(cat);
+    } else if (aqi === '1') {
+      const inp = document.getElementById('hero-search-input');
+      if (inp) inp.value = 'Air Purifier';
+      filterByCategory('indoor');
+    } else {
+      fetchPlants();
+    }
+  }
 });
 
 window.addEventListener('hashchange', handleRoute);
 window.addEventListener('popstate', handleRoute);
 
-// Real URLs for the content pages (they used to be #hash views inside index.html)
-const PAGE_URLS = { 'care-guide': '/plant-care-guide', about: '/about', cities: '/cities', services: '/services' };
+// Real URLs for the content pages
+const PAGE_URLS = {
+  shop: '/shop', 'track-order': '/track-order', 'care-guide': '/plant-care-guide',
+  about: '/about', cities: '/cities', services: '/services', blog: '/blog', faq: '/faq', contact: '/contact'
+};
 const IS_HOME = () => !!document.getElementById('page-landscaping');
 
 function handleRoute() {
@@ -499,7 +527,7 @@ function toggleMobileSideMenu(open) {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') toggleMobileSideMenu(false);
 });
-window.matchMedia('(min-width: 1280px)').addEventListener('change', e => {
+window.matchMedia('(min-width: 1024px)').addEventListener('change', e => {
   if (e.matches) toggleMobileSideMenu(false);
 });
 
@@ -508,11 +536,12 @@ function handleMenuSearch(e) {
     const query = e.target.value.trim();
     if (!query) return;
     toggleMobileSideMenu(false);
-    navigateToPage('shop');
     const heroInput = document.getElementById('hero-search-input');
     if (heroInput) {
       heroInput.value = query;
       executeHeroSearch();
+    } else {
+      window.location.href = `/shop?q=${encodeURIComponent(query)}`;
     }
   }
 }
@@ -799,7 +828,7 @@ function filterByCategory(cat) {
     btn.classList.add('bg-cream-100', 'text-charcoal-700');
   });
 
-  const selectedBtn = Array.from(document.querySelectorAll('.cat-pill')).find(b => b.innerText.toLowerCase().includes(cat.toLowerCase()) || (cat === 'all' && b.innerText.includes('All')));
+  const selectedBtn = Array.from(document.querySelectorAll('.cat-pill')).find(b => b.getAttribute('data-cat') === cat || b.innerText.toLowerCase().includes(cat.toLowerCase()) || (cat === 'all' && b.innerText.includes('All')));
   if (selectedBtn) {
     selectedBtn.classList.add('active', 'bg-forest-800', 'text-white');
     selectedBtn.classList.remove('bg-cream-100', 'text-charcoal-700');
@@ -1151,6 +1180,8 @@ function updateCartBadge() {
   if (badge) badge.innerText = totalCount;
   const mobileBadge = document.getElementById('cart-count-badge-mobile');
   if (mobileBadge) mobileBadge.innerText = totalCount;
+  const menuBadge = document.getElementById('menu-cart-badge');
+  if (menuBadge) menuBadge.innerText = totalCount;
 }
 
 // Mobile Filter Drawer Handlers
@@ -1198,7 +1229,7 @@ function renderCart() {
         <div class="text-4xl">🪴</div>
         <div class="font-serif-luxury text-lg font-bold text-forest-900">Your Cart is Empty</div>
         <p class="text-xs text-charcoal-500">Pick beautiful healthy plants to green up your space.</p>
-        <button onclick="toggleCartDrawer(false)" class="text-xs font-bold text-terracotta underline">Explore Nursery Catalog</button>
+        <button onclick="toggleCartDrawer(false); if (!document.getElementById('plants-grid')) location.href='/shop';" class="text-xs font-bold text-terracotta underline">Explore Nursery Catalog</button>
       </div>
     `;
     updateCartTotals(0);
@@ -1514,7 +1545,7 @@ function toggleWishlist(id, event) {
 
   // If plants are rendered, refresh grid to reflect heart states
   if (allPlants && allPlants.length > 0) {
-    renderPlantsGrid(filteredPlants.length > 0 ? filteredPlants : allPlants);
+    renderPlantsGrid(allPlants);
   }
   // If wishlist drawer is open, re-render its list
   renderWishlistItems();
@@ -1558,7 +1589,8 @@ function renderWishlistItems() {
     return;
   }
 
-  const items = allPlants.filter(p => wishlist.includes(Number(p.id)));
+  const catalog = allPlants && allPlants.length > 0 ? allPlants : FALLBACK_PLANTS;
+  const items = catalog.filter(p => wishlist.includes(Number(p.id)));
 
   container.innerHTML = items.map(plant => `
     <div class="flex items-center gap-3 p-3 rounded-2xl bg-cream-50 border border-cream-200">
@@ -1858,13 +1890,14 @@ function renderUserReviews() {
 
 // ==================== 5. LAHORE AQI SMOG FILTER ====================
 function filterByAQI() {
-  navigateToPage('shop');
-  // Auto search air purifying plants
+  if (!document.getElementById('plants-grid')) {
+    window.location.href = '/shop?aqi=1';
+    return;
+  }
   const searchInput = document.getElementById('hero-search-input');
   if (searchInput) {
     searchInput.value = 'Air Purifier';
   }
-  // Filter category indoor or air purifier
   filterByCategory('indoor');
   const target = document.getElementById('plants-section');
   if (target) {
