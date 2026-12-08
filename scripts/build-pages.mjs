@@ -79,6 +79,7 @@ function page({ url, title, desc, active = '', ld = [], image = '/brand/og-image
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="google-site-verification" content="xBuN3OQKb2DfKIInzJPeClUzYeSv9i9HnQlSfWIhpuc" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
