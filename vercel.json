@@ -16,6 +16,10 @@
         {
           "key": "X-Frame-Options",
           "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
         }
       ]
     },
@@ -31,13 +35,28 @@
   ],
   "rewrites": [
     {
+      "source": "/",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/api/handler?__path=md&target=/"
+    },
+    {
+      "source": "/:seg((?!api$)[^.]+)",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/api/handler?__path=md&target=/:seg"
+    },
+    {
+      "source": "/:seg((?!api$)[^.]+)/:sub([^.]+)",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/api/handler?__path=md&target=/:seg/:sub"
+    },
+    {
       "source": "/api/:path*",
       "destination": "/api/handler?__path=:path*"
     }
   ],
   "functions": {
     "api/handler.js": {
-      "includeFiles": "{lib/**,node_modules/@electric-sql/pglite/dist/**}",
+      "includeFiles": "{lib/**,public/llms.txt,public/sitemap.xml,node_modules/@electric-sql/pglite/dist/**}",
       "maxDuration": 30
     }
   }
