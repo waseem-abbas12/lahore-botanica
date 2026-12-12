@@ -342,5 +342,60 @@ export const TOPICS = [
       { q: 'Which grass is best in Gujranwala?', a: 'Bermuda for sunny lawns and heavy use, Dhaka for soft front lawns, and Zoysia for lightly shaded areas.' }
     ],
     services: ['lawn-grass-installation', 'rooftop-terrace-gardens', 'vertical-gardens']
-  }
+  },
+  {
+    slug: "korean-grass-price-pakistan", kw: "korean grass price",
+    title: "Korean Grass Price in Pakistan | Zoysia Rate per Sq Ft",
+    desc: "Korean (Zoysia) grass price in Pakistan: supply-only market rate vs installed rate with soil preparation, where it works in Lahore and Islamabad, and care.",
+    badge: "🌱 Grass Price", h1a: "Korean Grass Price", h1b: "in Pakistan",
+    lead: "Korean (Zoysia) grass: market me supply aam tor par Rs. 15–20 per sq ft ke qareeb, aur hamara installed rate (mitti ki tayyari samet) taqreeban Rs. 75 per sq ft. Final rate site visit ke baad.",
+    image: "images/projects/royal-bermuda-turf.jpg",
+    sections: [{"h": "Why supply and installed rates differ", "p": ["Supply rate sirf ghaas ka hota hai. Installed rate me purani ghaas ya malba hatana, leveling, mitti aur khaad, lagana aur pehli watering shamil hoti hai. Exact items aap ko itemised quote me likh kar milte hain."]}, {"h": "When Korean grass is a good choice", "list": ["Dense, carpet-like front lawn", "Less mowing than Bermuda", "Lawns with light shade", "Homes where heavy play is not the main use"]}, {"h": "What changes your final price", "list": ["Lawn area in square feet", "Current soil and level", "Drainage work", "Water source and sprinkler lines", "Distance and site access"]}],
+    faqs: [{"q": "Korean grass ya American Bermuda, kaun sa behtar?", "a": "Poori dhoop aur bachon ke khelne wale lawn ke liye Bermuda behtar hai. Kam mowing aur ghane, naram lawn ke liye Korean (Zoysia)."}, {"q": "Can Korean grass grow in shade?", "a": "It tolerates light shade better than Bermuda, but heavy shade is not suitable for any lawn grass."}, {"q": "Lahore me Korean grass kab lagayen?", "a": "Garam mausam me lagane se jaldi jamti hai: spring se monsoon tak. Sakht sardi me growth ruk jati hai."}],
+    services: ["lawn-grass-installation", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "sprinkler-system-price-pakistan", kw: "sprinkler system price in pakistan",
+    title: "Sprinkler System Price in Pakistan | Lawn Irrigation Cost",
+    desc: "Sprinkler system price in Pakistan: home lawn systems from Rs. 35,000, what changes the cost, pop-up vs drip irrigation, and what to check before buying.",
+    badge: "💧 Irrigation Cost", h1a: "Sprinkler System Price", h1b: "in Pakistan",
+    lead: "Standard home lawn ke liye automatic sprinkler system Rs. 35,000 se shuru hota hai. Final price lawn ke size, heads ki tadaad, pump aur pipe run par depend karti hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [{"h": "What decides the cost", "list": ["Lawn size and shape", "Number of pop-up heads and zones", "Existing pump pressure and tank", "Pipe length and digging", "Timer or manual control"]}, {"h": "Pop-up sprinklers or drip?", "p": ["Pop-up sprinklers lawn ke liye hain. Drip lines beds, hedges, pots aur rooftop planters ke liye behtar hain kyun ke paani seedha jarr tak jata hai. Aksar ghar me dono ek saath lagte hain."]}, {"h": "Install before the grass", "p": ["Pipes ghaas lagane se pehle bichhaye jayen to lawn dobara khodna nahi parta."]}],
+    faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
+    services: ["irrigation-sprinkler-systems", "lawn-grass-installation", "garden-maintenance"]
+  },
+  {
+    slug: "gazebo-pergola-price-pakistan", kw: "gazebo price in pakistan / pergola price",
+    title: "Gazebo & Pergola Price in Pakistan | What Decides the Cost",
+    desc: "What decides gazebo and pergola price in Pakistan: size, wood or steel, roofing, foundation and site. How to get an itemised quote in Lahore and Islamabad.",
+    badge: "🏡 Cost Guide", h1a: "Gazebo & Pergola", h1b: "Price Guide",
+    lead: "Gazebo ya pergola ki koi ek fixed price nahi hoti: size, material, chhat aur foundation se rate banta hai. Free site visit ke baad itemised quote milta hai.",
+    image: "images/projects/pergola-gazebo.jpg",
+    sections: [{"h": "Pergola or gazebo?", "p": ["Pergola ki chhat khuli slats wali hoti hai aur halka saya deti hai. Gazebo ki poori chhat hoti hai aur barish me bhi baitha ja sakta hai, is liye aam tor par us par material zyada lagta hai."]}, {"h": "What changes the price", "list": ["Size and height", "Steel, treated wood or a mix", "Roof type: slats, sheet, shingles or fabric", "Foundation on soil, paving or rooftop", "Lighting, fans, seating and paint finish"]}, {"h": "Before you order", "list": ["Ask for a drawing with sizes", "Check the steel gauge or wood type in writing", "Ask how posts are anchored", "Plan wiring before the floor is finished"]}],
+    faqs: [{"q": "Lakri ya steel, kaun sa behtar?", "a": "Steel kam maintenance mangta hai; lakri garam aur qudrati lagti hai lekin waqtan fa waqtan polish ya treatment chahiye."}, {"q": "Can a pergola go on a rooftop?", "a": "Yes, after checking the slab load and waterproofing. Anchoring must not break the waterproof layer."}],
+    services: ["hardscape-paving", "rooftop-terrace-gardens", "landscape-design"]
+  },
+  {
+    slug: "landscaping-johar-town-wapda-town-lahore", kw: "landscaping Johar Town / Wapda Town Lahore", city: 'lahore',
+    title: "Landscaping in Johar Town & Wapda Town Lahore",
+    desc: "Landscaping in Johar Town and Wapda Town, Lahore: small-lawn design, rooftop gardens, sprinklers, vertical greenery and garden maintenance. Free site visit.",
+    badge: "📍 Johar Town & Wapda Town", h1a: "Landscaping in", h1b: "Johar Town Lahore",
+    lead: "Johar Town aur Wapda Town ke 5 se 10 marla gharon ke liye chhote lawn, rooftop aur boundary wall greenery jo kam jagah me achi lage.",
+    image: "images/projects/carpet-grass-turf.jpg",
+    sections: [{"h": "What works in smaller plots", "list": ["One clean lawn panel with a paved edge", "Vertical garden on a boundary wall", "Planters near the porch", "Rooftop sitting corner", "Drip lines for pots and beds"]}, {"h": "Lahore heat and smog", "p": ["Garmi me subah paani dein. Sardi ke smog me patton par jami gard ko halki spray se dhona paudon ko sehatmand rakhta hai."]}],
+    faqs: [{"q": "5 marla ghar me lawn banta hai?", "a": "Ji haan. Chhota lawn, ek side par bed aur deewar par greenery kam jagah ko bara dikhati hai."}, {"q": "Do you offer monthly maintenance in Johar Town?", "a": "Yes. Mowing, trimming, feeding and pest checks can be arranged as a monthly plan."}],
+    services: ["lawn-grass-installation", "vertical-gardens", "garden-maintenance"]
+  },
+  {
+    slug: "landscaping-f-e-sectors-islamabad", kw: "landscaping F-6 F-7 F-10 F-11 E-11 Islamabad", city: 'islamabad',
+    title: "Landscaping in F & E Sectors Islamabad | Lawns and Terraces",
+    desc: "Landscaping in Islamabad F and E sectors: lawn renovation, drainage, terraces, winter-hardy planting, rooftop gardens and maintenance. Free site visit.",
+    badge: "📍 F & E Sectors", h1a: "Landscaping in", h1b: "F and E Sectors Islamabad",
+    lead: "F-6, F-7, F-8, F-10, F-11 aur E-11 ke gharon ke liye lawn ki nayi shakl, drainage aur aise paude jo barish aur sardi dono jhel sakein.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [{"h": "What to check first", "list": ["Where rain water goes", "Shade from mature trees", "Uneven level near boundary walls", "Old soil compaction"]}, {"h": "Renovating an old lawn", "p": ["Purane lawn me sirf nayi ghaas lagana kaafi nahi hota. Pehle level, drainage aur mitti theek ki jati hai, phir shade ke hisaab se ghaas ya ground cover chuna jata hai."]}],
+    faqs: [{"q": "Barre darakhton ke neeche ghaas kyun nahi ugti?", "a": "Kam dhoop aur jarron ke paani ke muqable ki wajah se. Aise hisson me shade-loving paude, mulch ya paving behtar hain."}, {"q": "Do you work in Islamabad from Lahore?", "a": "We take projects in Islamabad and Rawalpindi. Book a site visit and we schedule the team."}],
+    services: ["landscape-design", "lawn-grass-installation", "garden-maintenance"]
+  },
 ];
