@@ -35,18 +35,64 @@
   ],
   "rewrites": [
     {
+      "source": "/images/projects/outdoor-lighting.jpg",
+      "destination": "https://images.unsplash.com/photo-1607674625516-e062be9b168e?fm=jpg&q=70&w=1200&fit=crop"
+    },
+    {
+      "source": "/images/projects/zen-japanese-garden.jpg",
+      "destination": "https://images.unsplash.com/photo-1765379911651-a377ae08b24f?fm=jpg&q=70&w=1200&fit=crop"
+    },
+    {
+      "source": "/images/projects/water-fountain.jpg",
+      "destination": "https://images.unsplash.com/photo-1623522893241-9551cac302c4?fm=jpg&q=70&w=1200&fit=crop"
+    },
+    {
+      "source": "/images/projects/swimming-pool-garden.jpg",
+      "destination": "https://images.unsplash.com/photo-1635111300299-e6e677daf7b7?fm=jpg&q=70&w=1200&fit=crop"
+    },
+    {
+      "source": "/images/projects/rockery-waterfall.jpg",
+      "destination": "https://images.unsplash.com/photo-1796644942912-ec91a959e35a?fm=jpg&q=70&w=1200&fit=crop"
+    },
+    {
+      "source": "/images/projects/carpet-grass-turf.jpg",
+      "destination": "https://images.unsplash.com/photo-1734079692079-aae7e24a7035?fm=jpg&q=70&w=1200&fit=crop"
+    },
+    {
+      "source": "/images/projects/royal-bermuda-turf.jpg",
+      "destination": "https://images.unsplash.com/photo-1558904541-efa843a96f01?fm=jpg&q=70&w=1200&fit=crop"
+    },
+    {
       "source": "/",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
       "destination": "/api/handler?__path=md&target=/"
     },
     {
       "source": "/:seg((?!api$)[^.]+)",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
       "destination": "/api/handler?__path=md&target=/:seg"
     },
     {
       "source": "/:seg((?!api$)[^.]+)/:sub([^.]+)",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
       "destination": "/api/handler?__path=md&target=/:seg/:sub"
     },
     {
