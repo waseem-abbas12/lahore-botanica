@@ -6,3 +6,5 @@
 - [ ] pergola/gazebo page: "gazebo price in pakistan" (cost factors, no new numbers)
 - [ ] irrigation page: "sprinkler system price in pakistan" (cost factors)
 - [ ] homepage: "landscaping services" wording and links to /lahore and /islamabad
+- [ ] internal links: 2 descriptive links from homepage body to strongest Lahore and Islamabad service pages
+- [ ] when owner adds real photos in admin Projects: hide stock gallery, restore a real portfolio section
