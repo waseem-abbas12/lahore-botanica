@@ -2211,7 +2211,7 @@ function renderCityDetailPage(slug) {
           <div class="font-bold text-forest-900 text-sm mt-0.5">${city.siteVisit}</div>
         </div>
         <div class="p-3 bg-white rounded-2xl border border-cream-200">
-          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Proven Track Record</div>
+          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Itemised Quotation</div>
           <div class="font-bold text-forest-900 text-sm mt-0.5">${city.estatesCount}</div>
         </div>
         <div class="p-3 bg-white rounded-2xl border border-cream-200">
