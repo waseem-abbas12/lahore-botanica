@@ -1,10 +1,10 @@
-- [ ] (TOP) /lahore: answer-first lead for "landscaping company in lahore", local FAQ, links to Lahore service pages
-- [ ] (TOP) /islamabad: same for "landscaping company in islamabad" (F/E/G sectors, DHA, Bahria)
+- [x] (TOP) /lahore: answer-first lead for "landscaping company in lahore", local FAQ, links to Lahore service pages
+- [x] (TOP) /islamabad: same for "landscaping company in islamabad" (F/E/G sectors, DHA, Bahria)
 - [ ] lawn grass price page: natural vs artificial separate, say what the installed rate includes
 - [ ] artificial grass page: what decides price in Lahore and Islamabad (no new numbers)
 - [ ] rooftop garden page: "rooftop garden design" questions (waterproofing, load, drainage)
 - [ ] pergola/gazebo page: "gazebo price in pakistan" (cost factors, no new numbers)
 - [ ] irrigation page: "sprinkler system price in pakistan" (cost factors)
-- [ ] homepage: "landscaping services" wording and links to /lahore and /islamabad
-- [ ] internal links: 2 descriptive links from homepage body to strongest Lahore and Islamabad service pages
+- [x] homepage: "landscaping services" wording and links to /lahore and /islamabad
+- [x] internal links: 2 descriptive links from homepage body to strongest Lahore and Islamabad service pages
 - [ ] when owner adds real photos in admin Projects: hide stock gallery, restore a real portfolio section
