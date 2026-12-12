@@ -4,14 +4,14 @@ const PAKISTAN_CITIES = [
     slug: 'lahore',
     name: 'Lahore',
     province: 'Punjab (Headquarters)',
-    tagline: 'Mother Nursery Farm & Turnkey Villa Landscape Architecture',
+    tagline: 'Turnkey Villa Landscaping',
     badge: 'HQ & 12-Acre Farm',
     heroImage: 'images/projects/villa-landscaping.jpg',
     metaTitle: 'Landscaping Services in Lahore | 1 Kanal Villas, DHA & Farmhouses',
-    metaDesc: 'Top landscaping company in Lahore. Turnkey villa lawns, pergolas, rockeries, Bermuda grass, and automated sprinkler systems across DHA Phase 1-9, Gulberg, Lake City & Bedian Road.',
+    metaDesc: 'Landscaping company in Lahore. Turnkey villa lawns, pergolas, rockeries, Bermuda grass, and automated sprinkler systems across DHA Phase 1-9, Gulberg, Lake City & Bedian Road.',
     keywords: 'landscaping lahore, lawn design lahore, garden architecture lahore, dha lahore landscaping, plants delivery lahore, rooftop garden lahore',
-    deliveryTime: 'Same-Day (2-4 Hours)',
-    siteVisit: 'Within 2 Hours (Free Consultation)',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Hot summers (45-47°C), heavy winter smog (PM2.5), fertile canal-silt soil.',
     recommendedTurf: 'Fine Bermuda Carpet Grass & Imported American Turf (Heat and drought hardy).',
@@ -42,11 +42,11 @@ const PAKISTAN_CITIES = [
       },
       {
         q: 'Lahore me site inspection kab ho sakti hai?',
-        a: 'Lahore me hamare architects DHA, Gulberg, Lake City aur Bedian belt par 2 ghante ke andar site visit kar ke 3D master plan aur quotation faraham karte hain.'
+        a: 'Lahore me hamare architects DHA, Gulberg, Lake City aur Bedian belt par site visit kar ke 3D master plan aur quotation faraham karte hain.'
       },
       {
         q: 'DHA Lahore ke villas ke liye Bhal Mitti kahan se aati hai?',
-        a: 'Hamari Bhal mitti certified canal-silt silt hoti hai jo Ravi canal belts se balance kar ke organic compost ke sath blend ki jati hai ta k paudon ki roots mazboot hon.'
+        a: 'Hamari Bhal mitti canal-silt hoti hai jo Ravi canal belts se balance kar ke organic compost ke sath blend ki jati hai ta k paudon ki roots mazboot hon.'
       }
     ]
   },
@@ -58,7 +58,7 @@ const PAKISTAN_CITIES = [
     badge: 'Federal Capital Hub',
     heroImage: 'images/projects/pergola-gazebo.jpg',
     metaTitle: 'Landscaping Services in Islamabad | Luxury Farmhouses, F-Sectors & DHA',
-    metaDesc: 'Premier landscaping architecture in Islamabad. Turnkey lawn planning, steel/timber pergolas, frost-resistant rockeries, and automatic irrigation in F-6, F-7, F-8, E-7, DHA Islamabad & Chak Shahzad.',
+    metaDesc: 'Landscape design and build in Islamabad. Turnkey lawn planning, steel/timber pergolas, frost-resistant rockeries, and automatic irrigation in F-6, F-7, F-8, E-7, DHA Islamabad & Chak Shahzad.',
     keywords: 'landscaping islamabad, lawn design islamabad, chak shahzad farmhouses landscaping, dha islamabad garden, bahria town islamabad landscape, plants delivery islamabad',
     deliveryTime: '24 to 48 Hours Express Plant Cargo',
     siteVisit: 'Scheduled Architect Visits Every Tuesday & Friday',
@@ -88,7 +88,7 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Kia Islamabad ki sardi aur kora (frost) paudon ko kharab karta hai?',
-        a: 'Ji haan, Islamabad me January ke koray se naazuk tropical paude mutasir hote hain. Hum Islamabad ke liye certified frost-hardy plants (Conifers, Pines, Boxwood, Silver Oak) aur root mulching provide karte hain.'
+        a: 'Ji haan, Islamabad me January ke koray se naazuk tropical paude mutasir hote hain. Hum Islamabad ke liye frost-hardy plants (Conifers, Pines, Boxwood, Silver Oak) aur root mulching provide karte hain.'
       },
       {
         q: 'Chak Shahzad aur Gulberg Greens farmhouses ke liye landscape delivery kese hoti hai?',
@@ -138,7 +138,7 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Bahria Town Rawalpindi me mitti sakht hoti hai, paude kese ugengay?',
-        a: 'Potohar ki red mitti ko pehle deep mechanical tilling se break kiya jata hai aur phir 6-8 inch certified canal silt (Bhal) aur organic manure ki layer dali jati hai.'
+        a: 'Potohar ki red mitti ko pehle deep mechanical tilling se break kiya jata hai aur phir 6-8 inch canal silt (Bhal) aur organic manure ki layer dali jati hai.'
       },
       {
         q: 'Rawalpindi Cantt aur Bahria Town me lawn maintenance service milti hai?',
@@ -154,7 +154,7 @@ const PAKISTAN_CITIES = [
     badge: 'Sindh Coastal Division',
     heroImage: 'images/projects/resort-patio.jpg',
     metaTitle: 'Landscaping Services in Karachi | DHA, Clifton, Bahria & Penthouse Gardens',
-    metaDesc: 'Karachi premier coastal landscape architecture. Salt-tolerant turf, seashore paspalum, modern rooftop penthouse gardens, automated drip, and luxury villas in DHA Phase 1-8, Clifton & Bahria Karachi.',
+    metaDesc: 'Karachi coastal landscape design. Salt-tolerant turf, seashore paspalum, modern rooftop penthouse gardens, automated drip, and luxury villas in DHA Phase 1-8, Clifton & Bahria Karachi.',
     keywords: 'landscaping karachi, dha karachi garden design, clifton rooftop garden, bahria town karachi landscaping, salt tolerant plants karachi, seashore paspalum grass karachi',
     deliveryTime: '48 to 72 Hours via Specialized Plant Cargo',
     siteVisit: 'Monthly Architectural Delegation & Digital 3D CAD Planning',
@@ -188,7 +188,7 @@ const PAKISTAN_CITIES = [
       },
       {
         q: 'Clifton aur DHA ke high-rise penthouses par baghicha kese banta hai?',
-        a: 'Hum 100% seep-proof lightweight system lagate hain jisme mitti ki bajaye cocopeat, perlite aur organic bio-compost use hota hai, ta k chat par wazan na pare aur leakeage ka zero khatra ho.'
+        a: 'Hum lightweight waterproofed system lagate hain jisme mitti ki bajaye cocopeat, perlite aur organic bio-compost use hota hai, ta k chat par wazan na pare aur leakeage ka zero khatra ho.'
       },
       {
         q: 'Karachi me delivery kese hoti hai?',
@@ -234,7 +234,7 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Faisalabad ke factories aur mills ke liye green barrier kese banta hai?',
-        a: 'Hum dense evergreen trees (Neem, Arjun, Conocarpus, Ficus) ki 3-tier boundary wall design karte hain jo 70% industrial dust aur smoke ko filter karti hai aur factory ambient temperature ko 3-4°C kam karti hai.'
+        a: 'Hum dense evergreen trees (Neem, Arjun, Conocarpus, Ficus) ki 3-tier boundary wall design karte hain jo dust aur smoke ko rokne me madad karti hai aur factory ambient temperature ko 3-4°C kam karti hai.'
       },
       {
         q: 'Canal Road ke villas ke liye Bermuda grass kitne din me tayyar hoti hai?',
@@ -250,7 +250,7 @@ const PAKISTAN_CITIES = [
     badge: 'Southern Punjab Hub',
     heroImage: 'images/projects/rockery-waterfall.jpg',
     metaTitle: 'Landscaping Services in Multan | DHA Multan, Cantt & Farmhouses',
-    metaDesc: 'Leading landscaping architecture in Multan. Drought-hardy flora, mature date palms, Bermuda grass, rockeries, and smart drip irrigation in DHA Multan, Cantt & Royal Orchard.',
+    metaDesc: 'Landscape design and build in Multan. Drought-hardy flora, mature date palms, Bermuda grass, rockeries, and smart drip irrigation in DHA Multan, Cantt & Royal Orchard.',
     keywords: 'landscaping multan, dha multan garden, multan cantt plants delivery, date palms multan, drought resistant landscaping multan',
     deliveryTime: '24 to 48 Hours',
     siteVisit: 'Bi-Weekly Visits',
@@ -284,7 +284,7 @@ const PAKISTAN_CITIES = [
       },
       {
         q: 'DHA Multan me automated drip system ka kia faida hai?',
-        a: 'Multan me paani dhoop se jaldi evaporate hota hai. Automated drip system subah sawere roots ko direct paani deta hai jis se 60% paani bachta hai aur pauda kabhi nahi murjhata.'
+        a: 'Multan me paani dhoop se jaldi evaporate hota hai. Automated drip system subah sawere roots ko direct paani deta hai jis se paani ki bachat hoti hai.'
       }
     ]
   },
@@ -338,7 +338,7 @@ const PAKISTAN_CITIES = [
     badge: 'KPK Regional Hub',
     heroImage: 'images/projects/commercial-park.jpg',
     metaTitle: 'Landscaping Services in Peshawar | DHA Peshawar, Hayatabad & Cantt',
-    metaDesc: 'Peshawar premier landscape architectural firm. Turnkey villa gardens, fruit orchards, stone walkways, and automatic sprinkler systems in DHA Peshawar, Hayatabad & Cantt.',
+    metaDesc: 'Peshawar landscape design firm. Turnkey villa gardens, fruit orchards, stone walkways, and automatic sprinkler systems in DHA Peshawar, Hayatabad & Cantt.',
     keywords: 'landscaping peshawar, dha peshawar garden, hayatabad landscape, peshawar cantt plants, fruit orchard peshawar',
     deliveryTime: '48 Hours Express Plant Cargo',
     siteVisit: 'Scheduled Monthly Delegations',
@@ -368,7 +368,7 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Peshawar me phal dar darakht (fruit trees) lagane ka behtareen tareeqa kya hai?',
-        a: 'Hum certified grafted fruit trees (Olive, Pomegranate, Citrus, Peach) supply karte hain jo 2nd saal se fresh fruits dena shuru karte hain aur Peshawar ke mausam me 100% kamyab rehte hain.'
+        a: 'Hum grafted fruit trees (Olive, Pomegranate, Citrus, Peach) supply karte hain jo 2nd saal se fresh fruits dena shuru karte hain aur Peshawar ke mausam me achi tarah chalte hain.'
       }
     ]
   },
