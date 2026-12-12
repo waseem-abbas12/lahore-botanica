@@ -84,7 +84,16 @@ const faqLd = faqs => ({ '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type
 
 // ---------- page shell ----------
 const PAGES = []; // for sitemap
+// keep titles <= 65 and descriptions <= 160 characters
+const fitTitle = t => { while (t.length > 65 && t.includes(' | ')) t = t.slice(0, t.lastIndexOf(' | ')); return t; };
+const fitDesc = d => {
+  if (d.length <= 160) return d;
+  const cut = d.slice(0, 160), end = cut.lastIndexOf('. ');
+  return end >= 90 ? cut.slice(0, end + 1) : cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.]$/, '') + '.';
+};
 function page({ url, title, desc, active = '', ld = [], image = '/brand/og-image.png', body, noindex = false, ogType = 'website', priority = 0.7 }) {
+  title = fitTitle(title);
+  desc = fitDesc(desc);
   const canonical = SITE + url;
   const graph = { '@context': 'https://schema.org', '@graph': [ORG, ...ld] };
   const html = `<!DOCTYPE html>
@@ -272,7 +281,7 @@ for (const c of CITY_SERVICE_CITIES) for (const ss of CITY_SERVICE_SLUGS) {
   const url = `/${ss}-${c}`;
   const short = shortName(ss);
   const title = `${short} in ${city.name} | ${BRAND}`;
-  const desc = `${s.name} in ${city.name} by ${BRAND}: designed for ${city.name}'s climate and soil. Serving ${ang.areas.split(',').slice(0, 3).join(',')} and more. Free site visit.`;
+  const desc = `${s.name} in ${city.name} by ${BRAND}. Free site visit and itemised quote. Call or WhatsApp 0300-8456789.`;
   const faqs = [
     { q: `Do you provide ${short.toLowerCase()} in ${city.name}?`, a: `Yes. ${BRAND} provides ${s.name.toLowerCase()} in ${city.name}, including ${ang.areas}. Book a free site visit to get a plan and an itemised quote.` },
     { q: `What should I keep in mind for ${city.name}'s climate?`, a: ang.challenge + ' ' + ang.water },
