@@ -66,7 +66,7 @@ const ORG = {
   description: 'The Living Garden is a turnkey landscape design, build, and garden maintenance company headquartered in Lahore, serving residential villas, farmhouses, rooftops, housing societies, and commercial projects across Pakistan.',
   url: SITE + '/', image: SITE + '/brand/og-image.png', logo: SITE + '/brand/logo-mark.png', telephone: PHONE,
   priceRange: 'Rs. 45,000+',
-  address: { '@type': 'PostalAddress', streetAddress: 'Gulberg III & Bedian Road', addressLocality: 'Lahore', addressRegion: 'Punjab', addressCountry: 'PK' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressRegion: 'Punjab', addressCountry: 'PK' },
   openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '08:00', closes: '21:00' }],
   areaServed: CITIES.map(c => ({ '@type': 'City', name: c.name })).concat([{ '@type': 'Country', name: 'Pakistan' }]),
   knowsAbout: [

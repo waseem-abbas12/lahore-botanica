@@ -5,7 +5,7 @@ const PAKISTAN_CITIES = [
     name: 'Lahore',
     province: 'Punjab (Headquarters)',
     tagline: 'Turnkey Villa Landscaping',
-    badge: 'HQ & 12-Acre Farm',
+    badge: 'Head Office City',
     heroImage: 'images/projects/villa-landscaping.jpg',
     metaTitle: 'Landscaping Services in Lahore | 1 Kanal Villas, DHA & Farmhouses',
     metaDesc: 'Landscaping company in Lahore. Turnkey villa lawns, pergolas, rockeries, Bermuda grass, and automated sprinkler systems across DHA Phase 1-9, Gulberg, Lake City & Bedian Road.',
