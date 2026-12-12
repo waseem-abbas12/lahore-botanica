@@ -2215,8 +2215,8 @@ function renderCityDetailPage(slug) {
           <div class="font-bold text-forest-900 text-sm mt-0.5">${city.estatesCount}</div>
         </div>
         <div class="p-3 bg-white rounded-2xl border border-cream-200">
-          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Certified Warranty</div>
-          <div class="font-bold text-forest-900 text-sm mt-0.5">100% Replacement</div>
+          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Quotation</div>
+          <div class="font-bold text-forest-900 text-sm mt-0.5">Itemised & Written</div>
         </div>
       </div>
     </section>

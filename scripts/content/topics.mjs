@@ -62,7 +62,7 @@ export const TOPICS = [
   // ---------- NICHE SERVICE KEYWORDS ----------
   {
     slug: 'artificial-grass-installation', kw: 'artificial grass Lahore / artificial grass price Pakistan / rooftop artificial grass',
-    title: 'Artificial Grass Installation in Pakistan | Rooftops, Balconies & Lawns',
+    title: 'Artificial Grass in Lahore: Price Factors & Installation',
     desc: 'Artificial grass installation in Lahore, Islamabad, Karachi and across Pakistan for rooftops, balconies, play areas and shaded lawns, with proper base, drainage and edging.',
     badge: '🟩 Artificial Turf', h1a: 'Artificial Grass', h1b: 'Installation',
     lead: 'Jahan asli grass nahi lag sakti (chhat, balcony, ghani chhaon, kam paani) wahan artificial grass behtar option hai. Hum sahi base aur drainage ke saath lagate hain.',

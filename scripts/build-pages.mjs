@@ -217,7 +217,7 @@ const cityPills = () => linkPills('Landscaping Across Pakistan', CITIES.map(c =>
 // /services hub
 page({
   url: '/services', active: 'services', priority: 0.9,
-  title: 'Landscaping Services in Pakistan | Design, Lawns, Hardscape & More | The Living Garden',
+  title: 'Landscaping Services in Lahore & Islamabad | The Living Garden',
   desc: 'All landscaping services by The Living Garden: landscape design, lawn grass, villa and farmhouse gardens, hardscape, pergolas, water features, rooftops, vertical gardens, irrigation, lighting and maintenance.',
   ld: [crumbs([['Home', '/'], ['Services', '/services']]), { '@type': 'ItemList', itemListElement: SERVICES.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/services/${s.slug}`, name: s.name })) }],
   body: hero({ list: [['Home', '/'], ['Services', '/services']], badge: '🇵🇰 Turnkey Landscaping — Nationwide', h1a: 'Landscaping Services', h1b: 'Under One Roof', lead: 'Design se le kar build aur maintenance tak. Choose a service below, or book a free site visit and we will plan the complete garden for you.' })
@@ -485,7 +485,7 @@ Disallow: /admin
 Disallow: /api/
 
 # AI search and answer engines are welcome
-${bots.map(b => `User-agent: ${b}\nAllow: /\nDisallow: /admin\n`).join('\n')}
+${bots.map(b => `User-agent: ${b}\nAllow: /\nDisallow: /admin\nDisallow: /api/\n`).join('\n')}
 Sitemap: ${SITE}/sitemap.xml
 `);
 const llmsContent = `# ${BRAND}
