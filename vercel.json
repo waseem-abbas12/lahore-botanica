@@ -18,6 +18,10 @@
           "value": "SAMEORIGIN"
         },
         {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
           "key": "Vary",
           "value": "Accept"
         }
@@ -102,7 +106,7 @@
   ],
   "functions": {
     "api/handler.js": {
-      "includeFiles": "{lib/**,public/llms.txt,public/sitemap.xml,node_modules/@electric-sql/pglite/dist/**}",
+      "includeFiles": "{lib/**,public/**/*.html,public/sitemap.xml,node_modules/@electric-sql/pglite/dist/**}",
       "maxDuration": 30
     }
   }

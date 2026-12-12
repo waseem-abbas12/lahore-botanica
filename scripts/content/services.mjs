@@ -74,7 +74,7 @@ export const SERVICES = [
     metaTitle: 'Villa & Farmhouse Landscaping in Pakistan | Turnkey Garden Design & Build',
     metaDesc: 'Turnkey landscaping for 1-2 kanal villas and farmhouses in Pakistan: lawns, palms, pathways, pergolas, water features, irrigation and lighting by one team.',
     intro: [
-      'Kanal homes and farmhouses need more than grass. They need a plan for driveways, guest seating, a family lawn, privacy along the boundary, shade, and water that reaches every corner.',
+      'Kanal homes and farmhouses need more than grass. They need a plan for driveways, guest seating, a family lawn, privacy along the boundary, shade, and water coverage across the plot.',
       'The Living Garden handles it end to end: design, earthwork, planting, hardscape, irrigation and lighting by one team, with one point of contact and one schedule.'
     ],
     includes: [
@@ -209,11 +209,11 @@ export const SERVICES = [
   {
     slug: 'rooftop-terrace-gardens',
     name: 'Rooftop & Terrace Gardens',
-    short: 'Seepage-safe rooftop gardens with waterproofing, drainage, lightweight soil and planters.',
+    short: 'Rooftop gardens planned around waterproofing, drainage, lightweight soil and planters.',
     tag: 'Rooftop',
     image: 'images/projects/rooftop-terrace.jpg',
     metaTitle: 'Rooftop Garden Design in Pakistan | Waterproof Terrace Gardens',
-    metaDesc: 'Rooftop and terrace garden design in Pakistan with waterproofing, drainage, lightweight soil, planters, pergolas and drip irrigation. Seepage-safe build.',
+    metaDesc: 'Rooftop and terrace garden design in Pakistan with waterproofing, drainage, lightweight soil, planters, pergolas and drip irrigation. Free site visit.',
     intro: [
       'Chhat par garden ka sab se bara dar seelan (seepage) hai. A rooftop garden is safe only when waterproofing, drainage and load are planned first, and plants come last.',
       'We check the slab, add or test waterproofing, lay drainage and protection layers, and use lightweight soil mixes and raised planters so the roof stays dry and the garden stays green.'
@@ -293,7 +293,7 @@ export const SERVICES = [
   {
     slug: 'garden-maintenance',
     name: 'Garden Maintenance & Lawn Care',
-    short: 'Scheduled mowing, feeding, pruning, pest control and seasonal care by trained gardeners.',
+    short: 'Scheduled mowing, feeding, pruning, pest control and seasonal care.',
     tag: 'Maintenance',
     image: 'images/projects/ficus-hedge-retaining.jpg',
     metaTitle: 'Garden Maintenance Services in Pakistan | Lawn Care Contracts',
@@ -364,7 +364,7 @@ export const CITY_ANGLES = {
     challenge: 'Islamabad has a milder climate with real winters, frequent rain and some frost in colder months. Soil in many sectors is rocky or clay-heavy, and plots on slopes need careful leveling and drainage.',
     water: 'Rainfall is higher than in the plains, so drainage matters as much as irrigation. Boring water quality varies by sector and should be checked before installing drip lines.',
     tips: ['Choose grasses and plants that handle winter cold and frost', 'Build proper drainage on sloped and rocky plots', 'Use the spring season for most new planting'],
-    areas: 'F, E and G sectors, DHA and Bahria Town Islamabad, Gulberg Greens, B-17, Park Road and farmhouses around Chak Shahzad'
+    areas: 'F/E/G sectors, DHA and Bahria Town Islamabad, Gulberg Greens, B-17, Park Road and farmhouses around Chak Shahzad'
   },
   karachi: {
     challenge: 'Karachi is humid and warm almost all year, with salty sea breeze and often sandy or saline soil. Water is scarce and expensive in many areas, so every design must be water-wise.',

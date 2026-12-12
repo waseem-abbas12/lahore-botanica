@@ -131,7 +131,7 @@ const FALLBACK_PLANTS = [
     category: 'indoor',
     price: 2800,
     stock: 18,
-    description: 'Dunya ka sab se mashhoor tropical indoor plant. Iske natural cuts walay patte gharon aur offices mein visual architectural look paida karte hain. Low maintenance plant hai.',
+    description: 'Mashhoor tropical indoor plant. Iske natural cuts walay patte gharon aur offices mein visual architectural look paida karte hain. Low maintenance plant hai.',
     sunlight: 'partial_shade',
     water: 'low',
     difficulty: 'Easy',
@@ -163,7 +163,7 @@ const FALLBACK_PLANTS = [
     category: 'flowering',
     price: 1200,
     stock: 40,
-    description: 'Lahore ki shadeed dhoop aur garmi ka champion climber. Magenta, Red aur Orange phoolon se bhari bel jo deewaron, gates aur terraces ko behad khoobsurat banati hai.',
+    description: 'Lahore ki shadeed dhoop aur garmi ke liye munasib climber. Magenta, Red aur Orange phoolon se bhari bel jo deewaron, gates aur terraces ko behad khoobsurat banati hai.',
     sunlight: 'full_sun',
     water: 'low',
     difficulty: 'Easy',
@@ -193,7 +193,7 @@ const FALLBACK_PLANTS = [
     category: 'trees_palms',
     price: 18500,
     stock: 12,
-    description: 'Villas, Farmhouses aur boundary walls ke liye luxury landscape palm tree. Fully root-trained, Lahore ke mosam me 100% kamyab. Installation aur fertilizer support sath shamil hai.',
+    description: 'Villas, Farmhouses aur boundary walls ke liye luxury landscape palm tree. Lahore ke mausam ke liye munasib. Installation aur fertilizer support sath shamil hai.',
     sunlight: 'full_sun',
     water: 'low',
     difficulty: 'Easy',
@@ -223,7 +223,7 @@ const FALLBACK_PLANTS = [
     category: 'indoor',
     price: 1450,
     stock: 45,
-    description: 'Ghar ke andar hawa saaf karne wala no. 1 plant (NASA Certified). Agar 3 haftay paani na dein tab bhi khilta rehta hai. AC wale kamron ke liye best.',
+    description: 'Kam care wala indoor plant. Kam paani aur indoor roshni bardasht karta hai.',
     sunlight: 'low_light',
     water: 'low',
     difficulty: 'Easy',
@@ -1628,7 +1628,7 @@ function updateLandscapeCalc() {
   const turfSelect = document.getElementById('calc-turf-type');
   const turfType = turfSelect ? turfSelect.value : 'bermuda';
   const palmsSlider = document.getElementById('calc-palms-slider');
-  const palmsCount = palmsSlider ? parseInt(palmsSlider.value, 10) : 2;
+  const palmsCount = palmsSlider ? parseInt(palmsSlider.value, 10) : 0;
 
   const rockeryCheck = document.getElementById('calc-add-rockery');
   const lightsCheck = document.getElementById('calc-add-lights');
@@ -1678,13 +1678,13 @@ function sendLandscapeQuoteWhatsApp() {
   const turfSelect = document.getElementById('calc-turf-type');
   const turfText = turfSelect ? turfSelect.options[turfSelect.selectedIndex].text : 'American Bermuda';
   const palmsSlider = document.getElementById('calc-palms-slider');
-  const palmsCount = palmsSlider ? palmsSlider.value : '2';
+  const palmsCount = palmsSlider ? palmsSlider.value : '0';
 
   const rockery = document.getElementById('calc-add-rockery')?.checked ? 'Yes (+Rockery & Fountain)' : 'No';
   const lights = document.getElementById('calc-add-lights')?.checked ? 'Yes (+Night Spotlights)' : 'No';
   const sprinklers = document.getElementById('calc-add-sprinklers')?.checked ? 'Yes (+Automated Sprinklers)' : 'No';
 
-  const total = document.getElementById('calc-total-price')?.textContent || 'Rs. 128,500';
+  const total = document.getElementById('calc-total-price')?.textContent || 'Rs. 22,500';
 
   const text = `🏛️ *The Living Garden - Landscaping 3D Design Request*
 ----------------------------------------
@@ -1723,7 +1723,7 @@ const plantDoctorIssues = {
     cause: 'Lahore ke monsoon aur October ke mahine me nami ke bais safed keeray tano aur patton ke joron me anday dete hain.',
     first24: '⚡ Ear-bud ko 70% surgical spirit ya dettol mixed water me dabo kar safed keeron ko manually ragar kar saaf karein.',
     organicRemedy: '🍃 1 liter paani me 5ml pure Neem Oil aur 2 drop dishwashing liquid mila kar har 5 din baad shaam ke waqt spray karein.',
-    whatsappMsg: 'Doctor Botanica, paudon par safed mealybugs ka hamla hai. Certified organic pesticide guide karein.'
+    whatsappMsg: 'Doctor Botanica, paudon par safed mealybugs ka hamla hai. Organic pesticide guide karein.'
   },
   brown_tips: {
     title: '🟫 Jali Hui Nokain (Brown Crispy Tips & Leaf Burn)',
@@ -1757,7 +1757,6 @@ function diagnosePlantIssue(key) {
     <div class="space-y-3">
       <div class="flex items-center justify-between border-b border-cream-200 pb-2">
         <h4 class="font-bold text-sm sm:text-base text-forest-900">${issue.title}</h4>
-        <span class="text-[10px] font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">Lahore Climate Verified</span>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
@@ -2105,7 +2104,6 @@ function renderCitiesDirectory(filtered) {
           <!-- Climate & Turf Brief -->
           <div class="p-3 rounded-2xl bg-cream-50 border border-cream-200/70 text-[11px] space-y-1">
             <div class="text-charcoal-700"><strong class="text-forest-900">Recommended Turf:</strong> ${c.recommendedTurf}</div>
-            <div class="text-charcoal-700"><strong class="text-forest-900">Plant Delivery:</strong> ${c.deliveryTime}</div>
           </div>
         </div>
       </div>
@@ -2199,28 +2197,6 @@ function renderCityDetailPage(slug) {
       </div>
     </section>
 
-    <!-- Key Metrics Ribbon -->
-    <section class="py-5 bg-cream-100 border-b border-cream-200 px-3 sm:px-6">
-      <div class="max-w-6xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-3 text-center text-xs">
-        <div class="p-3 bg-white rounded-2xl border border-cream-200">
-          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Delivery Window</div>
-          <div class="font-bold text-forest-900 text-sm mt-0.5">${city.deliveryTime}</div>
-        </div>
-        <div class="p-3 bg-white rounded-2xl border border-cream-200">
-          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Site Inspection</div>
-          <div class="font-bold text-forest-900 text-sm mt-0.5">${city.siteVisit}</div>
-        </div>
-        <div class="p-3 bg-white rounded-2xl border border-cream-200">
-          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Itemised Quotation</div>
-          <div class="font-bold text-forest-900 text-sm mt-0.5">${city.estatesCount}</div>
-        </div>
-        <div class="p-3 bg-white rounded-2xl border border-cream-200">
-          <div class="text-[10px] text-charcoal-400 font-bold uppercase">Quotation</div>
-          <div class="font-bold text-forest-900 text-sm mt-0.5">Itemised & Written</div>
-        </div>
-      </div>
-    </section>
-
     <!-- Detailed City Breakdown Grid -->
     <section class="py-12 sm:py-16 px-3 sm:px-6 lg:px-8 max-w-6xl mx-auto space-y-12">
 
@@ -2231,7 +2207,7 @@ function renderCityDetailPage(slug) {
             <span class="text-[10px] font-bold uppercase tracking-wider text-terracotta bg-terracotta/10 px-2.5 py-0.5 rounded-full">Climate Science</span>
             <h3 class="font-serif-luxury text-xl font-bold text-forest-900 mt-2">${city.name} Climate & Seasonal Challenges</h3>
             <p class="text-xs text-charcoal-600 mt-2 leading-relaxed">
-              ${city.climateSummary} Aam roadside plants bina root-hardening ke yahan survive nahi karte. Hamare paude ${city.name} ke seasonal extremes ke liye pre-conditioned hotay hain.
+              ${city.climateSummary} Plants aur turf ka intekhab ${city.name} ke mausam ko dekh kar kiya jata hai.
             </p>
           </div>
           <div class="mt-4 pt-3 border-t border-cream-100 text-xs">
@@ -2245,11 +2221,11 @@ function renderCityDetailPage(slug) {
             <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-full">Soil Bio-Chemistry</span>
             <h3 class="font-serif-luxury text-xl font-bold text-forest-900 mt-2">${city.name} Soil Conditioning Formula</h3>
             <p class="text-xs text-charcoal-600 mt-2 leading-relaxed">
-              ${city.soilSolution} Har plot ki mitti ko pehle test kiya jata hai aur drainage layers create ki jati hain ta k roots me fungal rot na banay.
+              ${city.soilSolution} Mitti aur drainage ki zaroorat site visit par dekhi jati hai.
             </p>
           </div>
           <div class="mt-4 pt-3 border-t border-cream-100 text-xs">
-            <strong class="text-forest-900">Key Acclimatized Flora:</strong>
+            <strong class="text-forest-900">Common Flora:</strong>
             <div class="flex flex-wrap gap-1.5 mt-1">
               ${city.popularFlora.map(f => `<span class="px-2 py-0.5 bg-cream-100 text-charcoal-700 rounded-md text-[10px] font-semibold">${f}</span>`).join('')}
             </div>
@@ -2260,9 +2236,9 @@ function renderCityDetailPage(slug) {
       <!-- Top Societies Covered in this City -->
       <div class="bg-forest-900 text-cream-50 p-6 sm:p-10 rounded-3xl shadow-xl">
         <div class="text-center max-w-2xl mx-auto mb-6">
-          <span class="text-xs font-bold text-terracotta uppercase tracking-widest">Active Coverage Zones</span>
+          <span class="text-xs font-bold text-terracotta uppercase tracking-widest">Coverage Areas</span>
           <h3 class="font-serif-luxury text-2xl font-bold text-white mt-1">Housing Societies & Sectors in ${city.name}</h3>
-          <p class="text-xs text-cream-100/70 mt-1">Hamari site inspection teams aur installation trucks in tamam ilaqon me regular active hain:</p>
+          <p class="text-xs text-cream-100/70 mt-1">In ilaqon ke liye site visit request ki ja sakti hai:</p>
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
@@ -2321,7 +2297,7 @@ function renderCityDetailPage(slug) {
       <div class="bg-gradient-to-r from-forest-900 via-forest-800 to-forest-900 text-cream-50 p-6 sm:p-10 rounded-3xl text-center space-y-4 shadow-xl">
         <h3 class="font-serif-luxury text-xl sm:text-3xl font-bold text-white">Start Your Landscaping Transformation in ${city.name}</h3>
         <p class="text-xs sm:text-sm text-cream-100/80 max-w-xl mx-auto">
-          Apne plot ka size aur requirements WhatsApp par share karein. Hamare landscape architects aapko 3D layout aur exact turnkey estimate faraham karengay.
+          Apne plot ka size aur requirements WhatsApp par share karein. Hamare landscape architects aapko 3D layout aur turnkey estimate faraham karengay.
         </p>
         <div class="flex items-center justify-center gap-3 pt-2">
           <a href="https://wa.me/${waNumber()}?text=${encodeURIComponent('Hello The Living Garden! I want to consult for a landscape project in ' + city.name + '. Please contact me.')}" target="_blank" class="btn-whatsapp px-6 py-3 rounded-xl text-xs font-bold shadow-lg">
