@@ -115,6 +115,8 @@ function page({ url, title, desc, active = '', ld = [], image = '/brand/og-image
   <link rel="stylesheet" href="/styles.css">
   <link rel="manifest" href="/manifest.json">
   <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="alternate" type="text/markdown" href="https://www.thelivinggarden.online/llms.txt" title="LLMs Context">
+  <link rel="sitemap" type="application/xml" href="https://www.thelivinggarden.online/sitemap.xml">
   <link rel="icon" type="image/svg+xml" href="/brand/app-icon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png">
   <link rel="apple-touch-icon" href="/icons/icon-180.png">
@@ -197,7 +199,7 @@ function faqBlock(faqs, label = 'Sawal o Jawab', a = 'Frequently Asked', b = 'Qu
         </div>`, 'bg-white');
 }
 function linkPills(title, links) {
-  return `<div class="mt-8"><h3 class="text-xs font-bold uppercase tracking-widest text-charcoal-500 mb-3 text-center">${title}</h3><div class="flex flex-wrap justify-center gap-2">${links.map(([t, h]) => `<a href="${h}" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">${esc(t)}</a>`).join('')}</div></div>`;
+  return `<div class="mt-8"><h2 class="text-xs font-bold uppercase tracking-widest text-charcoal-500 mb-3 text-center">${title}</h2><div class="flex flex-wrap justify-center gap-2">${links.map(([t, h]) => `<a href="${h}" class="px-3.5 py-2 rounded-full bg-white border border-cream-200 text-xs font-semibold text-forest-800 hover:bg-forest-800 hover:text-white transition">${esc(t)}</a>`).join('')}</div></div>`;
 }
 const cityPills = () => linkPills('Landscaping Across Pakistan', CITIES.map(c => [c.name, '/' + c.slug]));
 
@@ -533,6 +535,7 @@ for (const c of CITIES) {
   }
   h = h.replace('<link rel="stylesheet" href="styles.css">', '<link rel="stylesheet" href="/styles.css">');
   h = h.replace(/<body class="[^"]*">/, '<body class="min-h-screen flex flex-col pb-[76px] lg:pb-0 bg-cream-50 text-charcoal-900 font-sans">');
+  h = h.replace(/<h3 class="font-serif-luxury text-xl font-bold text-forest-900 mt-2">([\s\S]*?)<\/h3>/g, '<h2 class="font-serif-luxury text-xl font-bold text-forest-900 mt-2">$1</h2>');
   h = h.replace(/<!-- Top Announcement Bar[\s\S]*?<main[^>]*>/, `${chromeTop('cities')}\n  <main id="main-content" class="flex-grow">`);
   h = h.replace(/<\/main>[\s\S]*?<\/body>/, `</main>\n\n${chromeBottom('cities')}\n  <script src="/cities-data.js"></script>\n  <script src="/app.js"></script>\n</body>`);
 
