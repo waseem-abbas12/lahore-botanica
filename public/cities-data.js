@@ -14,8 +14,8 @@ const PAKISTAN_CITIES = [
     siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Hot summers (45-47°C), heavy winter smog (PM2.5), fertile canal-silt soil.',
-    recommendedTurf: 'Fine Bermuda Carpet Grass & Imported American Turf (Heat and drought hardy).',
-    soilSolution: 'Pure Ravi/Canal-silt Bhal Mitti enriched with balanced organic cow compost & perlite.',
+    recommendedTurf: 'Fine Bermuda Carpet Grass & American Turf (Heat tolerant).',
+    soilSolution: 'Ravi/Canal-silt Bhal Mitti enriched with balanced organic cow compost & perlite.',
     popularFlora: ['Royal Palm', 'Cycas Revoluta', 'Ficus Benjamina', 'Motia (Jasmine)', 'Bougainvillea', 'Canary Date Palm'],
     topSectors: [
       'DHA Phase 1 to 9 (Prism & Raya)',
@@ -30,15 +30,15 @@ const PAKISTAN_CITIES = [
     specialties: [
       '1 Kanal & 2 Kanal Luxury Villa Front Lawns',
       'Bedian Road 4-8 Kanal Farmhouse Master Planning',
-      'Seep-Proof Modern Rooftop Terraces with Potted Bamboo',
+      'Waterproofed Modern Rooftop Terraces with Potted Bamboo',
       'Dense 10-ft Evergreen Ficus Privacy Hedge Walls',
       'Natural Boulder Rockeries & Cascading Waterfalls',
-      'Mechanical Turf Aeration & Motorized Lawn Mowing Fleet'
+      'Mechanical Turf Aeration & Lawn Mowing'
     ],
     faqs: [
       {
         q: 'Lahore ki garmi aur dhoop me konsi grass sab se behtar rehti hai?',
-        a: 'Bermuda (American) Carpet Grass Lahore ke 47°C garmi ke mausam ke liye sab se best hai. Ye direct dhoop me tezi se phailti hai aur paani ki munasib miqdar se bilkul sar-sabz rehti hai.'
+        a: 'Bermuda (American) Carpet Grass Lahore ki garmi aur direct dhoop ke liye aam intekhab hai. Isay paani ki munasib miqdar aur regular mowing chahiye.'
       },
       {
         q: 'Lahore me site inspection kab ho sakti hai?',
@@ -46,7 +46,7 @@ const PAKISTAN_CITIES = [
       },
       {
         q: 'DHA Lahore ke villas ke liye Bhal Mitti kahan se aati hai?',
-        a: 'Hamari Bhal mitti canal-silt hoti hai jo Ravi canal belts se balance kar ke organic compost ke sath blend ki jati hai ta k paudon ki roots mazboot hon.'
+        a: 'Bhal mitti canal-silt hoti hai jise organic compost ke sath blend kiya jata hai. Source aur quantity quotation me confirm hoti hai.'
       }
     ]
   },
@@ -60,8 +60,8 @@ const PAKISTAN_CITIES = [
     metaTitle: 'Landscaping Services in Islamabad | Luxury Farmhouses, F-Sectors & DHA',
     metaDesc: 'Landscape design and build in Islamabad. Turnkey lawn planning, steel/timber pergolas, frost-resistant rockeries, and automatic irrigation in F-6, F-7, F-8, E-7, DHA Islamabad & Chak Shahzad.',
     keywords: 'landscaping islamabad, lawn design islamabad, chak shahzad farmhouses landscaping, dha islamabad garden, bahria town islamabad landscape, plants delivery islamabad',
-    deliveryTime: '24 to 48 Hours Express Plant Cargo',
-    siteVisit: 'Scheduled Architect Visits Every Tuesday & Friday',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Subtropical highland, January frost (0-2°C), heavy monsoon rains, rocky Potohar soil contours.',
     recommendedTurf: 'Fine Fescue & Korean Grass blend for frost resistance; Bermuda for full-sun sectors.',
@@ -92,7 +92,7 @@ const PAKISTAN_CITIES = [
       },
       {
         q: 'Chak Shahzad aur Gulberg Greens farmhouses ke liye landscape delivery kese hoti hai?',
-        a: 'Hamari dedicated climate-controlled trucks 24-48 ghante me Islamabad pohnchte hain aur hamari expert crew direct on-site planting aur tree transplanting anjam deti hai.'
+        a: 'Delivery aur on-site planting ka schedule plot, plants aur location dekh kar quotation ke sath confirm kiya jata hai.'
       },
       {
         q: 'Islamabad ke hilly aur sloped plots par landscaping kese hoti hai?',
@@ -110,11 +110,11 @@ const PAKISTAN_CITIES = [
     metaTitle: 'Landscaping Services in Rawalpindi | Bahria Town, DHA & Cantt Lawns',
     metaDesc: 'Professional landscaping in Rawalpindi. Turnkey garden development, stone hardscaping, natural waterfalls, and American turf in Bahria Town Rawalpindi, DHA Phase 1 & Cantt.',
     keywords: 'landscaping rawalpindi, bahria town rawalpindi garden, dha rawalpindi landscape, rawalpindi cantt plants, lawn maintenance rawalpindi',
-    deliveryTime: '24 to 48 Hours',
-    siteVisit: 'Scheduled Weekly Visits',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Potohar continental, hot pre-monsoon, cool winters, undulating red clay terrain.',
-    recommendedTurf: 'Imported Bermuda Turf & Fine Turf with proper topsoil dressing.',
+    recommendedTurf: 'Bermuda Turf & Fine Turf with proper topsoil dressing.',
     soilSolution: 'Deep soil tilling to break Potohar red hardpan, mixed with organic mulch and canal silt.',
     popularFlora: ['Eucalyptus', 'Bougainvillea Glabra', 'Ficus Nitida', 'Jacaranda', 'Amaltas (Golden Shower)', 'Hibiscus'],
     topSectors: [
@@ -156,11 +156,11 @@ const PAKISTAN_CITIES = [
     metaTitle: 'Landscaping Services in Karachi | DHA, Clifton, Bahria & Penthouse Gardens',
     metaDesc: 'Karachi coastal landscape design. Salt-tolerant turf, seashore paspalum, modern rooftop penthouse gardens, automated drip, and luxury villas in DHA Phase 1-8, Clifton & Bahria Karachi.',
     keywords: 'landscaping karachi, dha karachi garden design, clifton rooftop garden, bahria town karachi landscaping, salt tolerant plants karachi, seashore paspalum grass karachi',
-    deliveryTime: '48 to 72 Hours via Specialized Plant Cargo',
-    siteVisit: 'Monthly Architectural Delegation & Digital 3D CAD Planning',
-    estatesCount: '60+ Estates & Penthouses',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
+    estatesCount: 'Free Site Visit',
     climateSummary: 'Maritime coastal climate, high relative humidity (70-85%), sea breeze salt spray, brackish groundwater, warm winters.',
-    recommendedTurf: 'Seashore Paspalum & Salt-Tolerant Bermuda (Survives brackish bore water and salt-laden sea air).',
+    recommendedTurf: 'Seashore Paspalum & Salt-Tolerant Bermuda (Salt-tolerant options).',
     soilSolution: 'High-gypsum soil washing to neutralize sea salinity, raised planter beds, and lightweight sterilized coco-peat mix.',
     popularFlora: ['Phoenix Dactylifera (Date Palm)', 'Coconut Palm', 'Conocarpus Erectus', 'Frangipani (Champa)', 'Desert Rose (Adenium)', 'Bougainvillea Spectabilis'],
     topSectors: [
@@ -176,7 +176,7 @@ const PAKISTAN_CITIES = [
     specialties: [
       'Coastal Villa Softscaping with Salt-Resistant Flora',
       'Luxury Emaar & Clifton High-Rise Penthouse Rooftop Terraces',
-      'Zero-Seepage Multi-Membrane Terrace Container Horticulture',
+      'Waterproofed Multi-Membrane Terrace Container Horticulture',
       'Mature Date Palm & Frangipani (Champa) Architectural Focal Trees',
       'Modern Desalinated Micro-Drip & Mist Irrigation Systems',
       'Resort-Style Timber Patio Decks & Poolside Landscapes'
@@ -184,15 +184,15 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Karachi me khara paani (brackish water) paudon ko mar deta hai, kya hal hai?',
-        a: 'Hum Karachi ke liye khas Salt-Tolerant Seashore Paspalum grass aur halophytic flora (Frangipani, Date Palms, Conocarpus, Bougainvillea) use karte hain jo namkeen hawa aur khare paani me bhi lush green rehte hain.'
+        a: 'Hum salt-tolerant options jaise Seashore Paspalum, Frangipani, Date Palms, Conocarpus aur Bougainvillea suggest karte hain. Nateeja paani aur mitti ki quality par depend karta hai.'
       },
       {
         q: 'Clifton aur DHA ke high-rise penthouses par baghicha kese banta hai?',
-        a: 'Hum lightweight waterproofed system lagate hain jisme mitti ki bajaye cocopeat, perlite aur organic bio-compost use hota hai, ta k chat par wazan na pare aur leakeage ka zero khatra ho.'
+        a: 'Lightweight cocopeat, perlite aur compost mix se chat par wazan kam rehta hai. Waterproofing aur load ko pehle check karna zaroori hai.'
       },
       {
         q: 'Karachi me delivery kese hoti hai?',
-        a: 'Hamare plants temperature-controlled trucks me specially pack ho kar Karachi pohnchte hain jahan hamare local technical partners on-site installation mukammal karte hain.'
+        a: 'Karachi ke liye plant transport aur installation ka tareeqa aur schedule quotation ke sath confirm kiya jata hai.'
       }
     ]
   },
@@ -204,13 +204,13 @@ const PAKISTAN_CITIES = [
     badge: 'Industrial Capital Hub',
     heroImage: 'images/projects/carpet-grass-turf.jpg',
     metaTitle: 'Landscaping Services in Faisalabad | Canal Road, Kohinoor & Industrial Estates',
-    metaDesc: 'Professional landscaping in Faisalabad. Industrial greening, luxury villa lawns on Canal Road, Kohinoor City, anti-pollution tree belts, and imported American grass.',
+    metaDesc: 'Professional landscaping in Faisalabad. Industrial greening, luxury villa lawns on Canal Road, Kohinoor City, anti-pollution tree belts, and American grass.',
     keywords: 'landscaping faisalabad, canal road faisalabad garden, kohinoor city landscape, industrial landscaping faisalabad, turf grass faisalabad',
-    deliveryTime: '24 Hours Fast Delivery',
-    siteVisit: 'Scheduled Weekly Visits',
-    estatesCount: '50+ Industrial & Residential Sites',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
+    estatesCount: 'Free Site Visit',
     climateSummary: 'Extreme continental heat (up to 48°C), low annual rainfall, canal irrigation network, industrial air particulate challenges.',
-    recommendedTurf: 'Super-Hardy Bermuda Turf (Excellent heat resistance and rapid recovery).',
+    recommendedTurf: 'Bermuda Turf (Heat tolerant).',
     soilSolution: 'Deep canal-silt enrichment with bio-char to filter industrial particulate and boost water retention.',
     popularFlora: ['Neem (Azadirachta indica)', 'Arjun Tree', 'Amaltas', 'Terminalia Mantaly', 'Ficus Panda', 'Cycas Revoluta'],
     topSectors: [
@@ -234,11 +234,11 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Faisalabad ke factories aur mills ke liye green barrier kese banta hai?',
-        a: 'Hum dense evergreen trees (Neem, Arjun, Conocarpus, Ficus) ki 3-tier boundary wall design karte hain jo dust aur smoke ko rokne me madad karti hai aur factory ambient temperature ko 3-4°C kam karti hai.'
+        a: 'Hum dense evergreen trees (Neem, Arjun, Conocarpus, Ficus) ki layered boundary planting design karte hain jo dust rokne me madad kar sakti hai.'
       },
       {
         q: 'Canal Road ke villas ke liye Bermuda grass kitne din me tayyar hoti hai?',
-        a: 'Hamari nursery-grown carpet turf rolls direct lagai jati hain, jo install hone ke sirf 7 se 10 din ke andar mukammal lush green garden me tabdeel ho jati hain.'
+        a: 'Turf ke jamnay ka waqt mausam, mitti aur paani par depend karta hai. Site visit ke baad andaza diya jata hai.'
       }
     ]
   },
@@ -252,11 +252,11 @@ const PAKISTAN_CITIES = [
     metaTitle: 'Landscaping Services in Multan | DHA Multan, Cantt & Farmhouses',
     metaDesc: 'Landscape design and build in Multan. Drought-hardy flora, mature date palms, Bermuda grass, rockeries, and smart drip irrigation in DHA Multan, Cantt & Royal Orchard.',
     keywords: 'landscaping multan, dha multan garden, multan cantt plants delivery, date palms multan, drought resistant landscaping multan',
-    deliveryTime: '24 to 48 Hours',
-    siteVisit: 'Bi-Weekly Visits',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Arid desert-fringe climate, scorching summer temperatures (up to 49°C), high solar radiation, low humidity.',
-    recommendedTurf: 'Tifway 419 Bermuda Grass (Survives intense heat and low moisture).',
+    recommendedTurf: 'Tifway 419 Bermuda Grass (Heat tolerant).',
     soilSolution: 'Alluvial river silt combined with vermicompost and hydrogel moisture-retention crystals.',
     popularFlora: ['Ajwa & Aseel Date Palms', 'Moringa Oleifera', 'Gulmohar (Delonix regia)', 'Kikar / Acacia', 'Bougainvillea', 'Aloe & Agave Succulents'],
     topSectors: [
@@ -280,7 +280,7 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Multan ki 49°C garmi me paude jalte kyu hain aur bachao kese ho?',
-        a: 'Multan me direct dhoop se bachane ke liye hum pehle canopy shade trees lagate hain aur root zone par 3-inch thick organic mulch dalte hain jo mitti ka temperature 8°C tak thanda rakhta hai.'
+        a: 'Canopy shade trees aur root zone par organic mulch mitti ko thanda aur nam rakhne me madad dete hain.'
       },
       {
         q: 'DHA Multan me automated drip system ka kia faida hai?',
@@ -298,8 +298,8 @@ const PAKISTAN_CITIES = [
     metaTitle: 'Landscaping Services in Gujranwala | DHA, Master City & DC Colony',
     metaDesc: 'Luxury landscaping architecture in Gujranwala. Turnkey villa lawns, modern pergolas, Bermuda turf, and privacy hedge walls across DHA Gujranwala, Master City & DC Colony.',
     keywords: 'landscaping gujranwala, dha gujranwala garden, master city landscape, dc colony gujranwala plants, turf grass gujranwala',
-    deliveryTime: 'Within 24 Hours',
-    siteVisit: 'Weekly Dedicated Visits',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Subtropical monsoon, rich canal soils, hot summers, cool misty winters.',
     recommendedTurf: 'American Bermuda Carpet Grass & Fine Dhaka Turf.',
@@ -326,7 +326,7 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'DHA Gujranwala aur Master City me delivery kitni dair me hoti hai?',
-        a: 'Hamare Lahore Bedian nursery farm se Gujranwala sirf 1.5 ghante ki drive par hai, is liye orders 24 ghante ke andar direct deliver aur plant ho jate hain.'
+        a: 'Delivery aur planting ka schedule order aur location dekh kar quotation ke sath confirm kiya jata hai.'
       }
     ]
   },
@@ -340,8 +340,8 @@ const PAKISTAN_CITIES = [
     metaTitle: 'Landscaping Services in Peshawar | DHA Peshawar, Hayatabad & Cantt',
     metaDesc: 'Peshawar landscape design firm. Turnkey villa gardens, fruit orchards, stone walkways, and automatic sprinkler systems in DHA Peshawar, Hayatabad & Cantt.',
     keywords: 'landscaping peshawar, dha peshawar garden, hayatabad landscape, peshawar cantt plants, fruit orchard peshawar',
-    deliveryTime: '48 Hours Express Plant Cargo',
-    siteVisit: 'Scheduled Monthly Delegations',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Continental semi-arid, hot dry summers, cold winters, mountain wind exposure.',
     recommendedTurf: 'Fine Fescue & Hybrid Bermuda Turf.',
@@ -368,7 +368,7 @@ const PAKISTAN_CITIES = [
     faqs: [
       {
         q: 'Peshawar me phal dar darakht (fruit trees) lagane ka behtareen tareeqa kya hai?',
-        a: 'Hum grafted fruit trees (Olive, Pomegranate, Citrus, Peach) supply karte hain jo 2nd saal se fresh fruits dena shuru karte hain aur Peshawar ke mausam me achi tarah chalte hain.'
+        a: 'Grafted fruit trees (Olive, Pomegranate, Citrus, Peach) ko achi dhoop, drainage aur regular care chahiye. Phal aane ka waqt variety aur dekh bhaal par depend karta hai.'
       }
     ]
   },
@@ -380,13 +380,13 @@ const PAKISTAN_CITIES = [
     badge: 'Export Hub',
     heroImage: 'images/projects/indoor-greening.jpg',
     metaTitle: 'Landscaping Services in Sialkot | Cantt, Citi Housing & Model Town',
-    metaDesc: 'Turnkey landscaping services in Sialkot. Executive factory greening, luxury villa lawns, water fountains, and imported turf in Sialkot Cantt, Citi Housing & Model Town.',
+    metaDesc: 'Turnkey landscaping services in Sialkot. Executive factory greening, luxury villa lawns, water fountains, and natural turf in Sialkot Cantt, Citi Housing & Model Town.',
     keywords: 'landscaping sialkot, sialkot cantt garden, citi housing sialkot landscape, export house landscaping sialkot, turf grass sialkot',
-    deliveryTime: '24 Hours Fast Delivery',
-    siteVisit: 'Weekly Site Visits',
+    deliveryTime: 'Confirmed with Quote',
+    siteVisit: 'Free, Time Agreed on WhatsApp',
     estatesCount: 'Free Site Visit',
     climateSummary: 'Humid subtropical, rich fertile Chenab basin soil, high summer humidity, pleasant winter.',
-    recommendedTurf: 'Imported Bermuda Turf & Fine Carpet Grass.',
+    recommendedTurf: 'Bermuda Turf & Fine Carpet Grass.',
     soilSolution: 'Chenab river alluvial silt with balanced nitrogen compost.',
     popularFlora: ['Canary Island Date Palm', 'Areca Palm', 'Ficus Lyrata', 'Golden Bottle Brush', 'Gardenia', 'Jasmine'],
     topSectors: [

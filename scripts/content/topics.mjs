@@ -83,14 +83,14 @@ export const TOPICS = [
   {
     slug: 'gardener-mali-service', kw: 'mali service Lahore / gardener service Islamabad / lawn maintenance',
     title: 'Professional Gardener (Mali) Service | Lawn & Garden Maintenance Plans',
-    desc: 'Trained gardener (mali) service and monthly garden maintenance plans for homes, farmhouses and offices in Lahore, Islamabad and across Pakistan.',
+    desc: 'Gardener (mali) service and monthly garden maintenance plans for homes, farmhouses and offices in Lahore, Islamabad and across Pakistan.',
     badge: '✂️ Mali Service', h1a: 'Professional Gardener', h1b: '(Mali) Service',
-    lead: 'Har hafte ya mahine trained mali team: grass cutting, edging, khaad, pruning, keeray ka ilaj aur sprinkler checks, ek fixed plan ke saath.',
+    lead: 'Har hafte ya mahine mali team: grass cutting, edging, khaad, pruning, keeray ka ilaj aur sprinkler checks, ek fixed plan ke saath.',
     image: 'images/projects/ficus-hedge-retaining.jpg',
     sections: [
       { h: 'What our gardeners do', list: ['Mowing and edging on schedule', 'Weeding beds and lawn', 'Seasonal fertiliser and compost', 'Hedge trimming and shrub pruning', 'Pest and fungus treatment', 'Watering and sprinkler timer adjustment', 'Seasonal flower changes'] },
       { h: 'Plans', list: ['Weekly visits for lawns in the growing season', 'Fortnightly or monthly visits for smaller gardens', 'Farmhouse plans with a dedicated team', 'Annual contracts for offices, schools and societies'] },
-      { h: 'Why a managed service beats a casual mali', p: ['Ek supervised team calendar ke hisab se kaam karti hai: kab khaad deni hai, kab scarify karna hai, garmi aur sardi me paani kaise badalna hai. You get consistent results and one number to call.'] }
+      { h: 'Why a managed service beats a casual mali', p: ['Ek team calendar ke hisab se kaam karti hai: kab khaad deni hai, kab scarify karna hai, garmi aur sardi me paani kaise badalna hai. You get consistent results and one number to call.'] }
     ],
     faqs: [
       { q: 'Mali service ka monthly kharcha kitna hai?', a: 'Garden ke size aur visits ki tadaad par depend karta hai. Site visit ke baad fixed monthly plan diya jata hai.' },
@@ -330,7 +330,7 @@ export const TOPICS = [
     title: 'Landscaping in Gujranwala & DHA Gujranwala | Lawns, Rooftops & Care',
     desc: 'Landscaping in Gujranwala for DHA Gujranwala, Citi Housing, Model Town and Satellite Town: lawn installation, rooftops, vertical gardens, sprinklers and maintenance.',
     badge: '📍 Gujranwala', h1a: 'Landscaping in', h1b: 'Gujranwala',
-    lead: 'DHA Gujranwala, Citi Housing aur Model Town ke naye aur purane gharon ke liye lawn, rooftop aur garden care, Lahore jaisi quality ke saath.',
+    lead: 'DHA Gujranwala, Citi Housing aur Model Town ke naye aur purane gharon ke liye lawn, rooftop aur garden care.',
     image: 'images/projects/carpet-grass-turf.jpg',
     sections: [
       { h: 'What Gujranwala homes need', list: ['New-house lawns with proper soil replacement', 'Front gardens matched to the elevation', 'Rooftop seating gardens', 'Vertical gardens on boundary walls', 'Sprinklers and lighting', 'Monthly maintenance plans'] },
