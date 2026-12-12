@@ -15,8 +15,8 @@ const PUB = path.join(ROOT, 'public');
 const PART = path.join(ROOT, 'scripts', 'partials');
 const SITE = (process.env.SITE_URL || 'https://www.thelivinggarden.online').replace(/\/$/, '');
 const TODAY = new Date().toISOString().slice(0, 10);
-const PHONE = '+923008456789';
-const WA = '923008456789';
+const PHONE = '+923094720705';
+const WA = '923094720705';
 const BRAND = 'The Living Garden';
 
 const ctx = {};
@@ -288,7 +288,7 @@ for (const c of CITY_SERVICE_CITIES) for (const ss of CITY_SERVICE_SLUGS) {
   const local = LOCAL_PAGES[`${ss}-${c}`];
   const short = shortName(ss);
   const title = `${short} in ${city.name} | ${BRAND}`;
-  const desc = local ? local.desc : `${s.name} in ${city.name} by ${BRAND}. Free site visit and itemised quote. Call or WhatsApp 0300-8456789.`;
+  const desc = local ? local.desc : `${s.name} in ${city.name} by ${BRAND}. Free site visit and itemised quote. Call or WhatsApp 0309-4720705.`;
   const faqs = local ? local.faqs : [
     { q: `Do you provide ${short.toLowerCase()} in ${city.name}?`, a: `Yes. ${BRAND} provides ${s.name.toLowerCase()} in ${city.name}, including ${ang.areas}. Book a free site visit to get a plan and an itemised quote.` },
     { q: `What should I keep in mind for ${city.name}'s climate?`, a: ang.challenge + ' ' + ang.water },
@@ -405,8 +405,8 @@ page({ url: '/contact', priority: 0.8,
   body: hero({ list: [['Home', '/'], ['Contact', '/contact']], badge: '📞 Free Site Visit', h1a: 'Let\'s Plan', h1b: 'Your Garden', lead: 'Call, WhatsApp ya neeche form bharein. Ask us to arrange a free site visit.' })
     + wrap(`
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-5xl mx-auto">
-          <a href="tel:${PHONE}" class="card-elevation bg-white rounded-2xl border border-cream-200 p-6 text-center hover:shadow-xl transition"><div class="text-2xl">📞</div><div class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">Call Us</div><div class="text-sm text-charcoal-700 mt-1 font-semibold" data-setting-phone>+92 300 8456789</div></a>
-          <a href="https://wa.me/${WA}" target="_blank" rel="noopener" class="card-elevation bg-white rounded-2xl border border-cream-200 p-6 text-center hover:shadow-xl transition"><div class="text-2xl">💬</div><div class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">WhatsApp</div><div class="text-sm text-charcoal-700 mt-1 font-semibold">0300 8456789</div></a>
+          <a href="tel:${PHONE}" class="card-elevation bg-white rounded-2xl border border-cream-200 p-6 text-center hover:shadow-xl transition"><div class="text-2xl">📞</div><div class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">Call Us</div><div class="text-sm text-charcoal-700 mt-1 font-semibold" data-setting-phone>+92 309 4720705</div></a>
+          <a href="https://wa.me/${WA}" target="_blank" rel="noopener" class="card-elevation bg-white rounded-2xl border border-cream-200 p-6 text-center hover:shadow-xl transition"><div class="text-2xl">💬</div><div class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">WhatsApp</div><div class="text-sm text-charcoal-700 mt-1 font-semibold">0309 4720705</div></a>
           <div class="card-elevation bg-white rounded-2xl border border-cream-200 p-6 text-center"><div class="text-2xl">🕒</div><div class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">Office Hours</div><div class="text-sm text-charcoal-700 mt-1">7 days, 8 AM – 9 PM</div><div class="text-xs text-charcoal-500 mt-1">Head office: Lahore</div></div>
         </div>${cityPills()}`)
 });
@@ -424,7 +424,7 @@ page({ url: '/privacy', priority: 0.5,
         <h2 class="font-serif-luxury text-xl font-bold text-forest-900">2. How We Use Your Details</h2>
         <p>Your inquiry details are used strictly by our Lahore-based team to schedule site visits, prepare itemised landscape proposals, and provide ongoing maintenance updates. We never sell, rent, or share client phone numbers or property addresses with third-party marketers.</p>
         <h2 class="font-serif-luxury text-xl font-bold text-forest-900">3. Data Deletion &amp; Contact</h2>
-        <p>You may request removal or updating of your consultation record at any time by calling or messaging our office on <a href="tel:+923008456789" class="font-bold text-forest-800">+92 300 8456789</a> during business hours (7 days, 8 AM – 9 PM) or via our <a href="/contact" class="text-forest-800 underline font-semibold">Contact Page</a>.</p>
+        <p>You may request removal or updating of your consultation record at any time by calling or messaging our office on <a href="tel:+923094720705" class="font-bold text-forest-800">+92 309 4720705</a> during business hours (7 days, 8 AM – 9 PM) or via our <a href="/contact" class="text-forest-800 underline font-semibold">Contact Page</a>.</p>
       </div>
     `)
 });
