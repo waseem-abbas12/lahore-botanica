@@ -1,10 +1,10 @@
 // ==================== SITE SETTINGS (from admin panel) ====================
 window.SITE_SETTINGS = {
-  store_name: 'The Living Garden', whatsapp: '923008456789',
-  phone: '+92 300 8456789', delivery_fee: '250', free_delivery_min: '3500'
+  store_name: 'The Living Garden', whatsapp: '923094720705',
+  phone: '+92 309 4720705', delivery_fee: '250', free_delivery_min: '3500'
 };
-const DEFAULT_WHATSAPP = '923008456789';
-const DEFAULT_PHONE_DISPLAY = '+92 300 8456789';
+const DEFAULT_WHATSAPP = '923094720705';
+const DEFAULT_PHONE_DISPLAY = '+92 309 4720705';
 
 function waNumber() {
   return String(window.SITE_SETTINGS.whatsapp || DEFAULT_WHATSAPP).replace(/\D/g, '');
