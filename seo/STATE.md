@@ -2,7 +2,7 @@
 Site: https://www.thelivinggarden.online · Vercel (static public/ + api/) · repo waseem-abbas12/lahore-botanica
 Owner: Waseem Abbas (reply in Roman Urdu, never Hindi script). Goal: #1 in Lahore and Islamabad (never claim or promise it on the site).
 Facts (only these): phone/WhatsApp +92 300 8456789 (owner confirmed 2026-12-12) · 8 AM-9 PM daily · turnkey landscaping projects, no retail plant sales · based in Lahore, serves Pakistan.
-Not confirmed: street address, Islamabad office, the 4.9 rating, testimonials, portfolio projects. Never add or repeat them in new text.
+Not confirmed: street address, Islamabad office. No real project photos or reviews yet: never add ratings, project counts, before/after or portfolio claims; gallery is "design ideas".
 Hard rules: keep the existing design/fonts · no invented projects, reviews, facts or prices · no doorway/near-duplicate pages · no link buying/exchanges/automation · never mention the owner's other sites.
 ## Code map
 scripts/build-pages.mjs builds service, city-service, blog pages + sitemap, robots, llms (title<=65, desc<=160 enforced). City hubs public/<city>.html and public/index.html are hand-edited. Build: npm ci && npm run build.
