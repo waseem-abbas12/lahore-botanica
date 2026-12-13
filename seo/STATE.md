@@ -6,8 +6,8 @@ Not confirmed: street address, Islamabad office. No real project photos or revie
 Hard rules: keep the existing design/fonts · no invented projects, reviews, facts or prices · no doorway/near-duplicate pages · no link buying/exchanges/automation · never mention the owner's other sites.
 ## Code map
 scripts/build-pages.mjs builds service, city-service, blog pages + sitemap, robots, llms (title<=65, desc<=160 enforced). City hubs public/<city>.html and public/index.html are hand-edited. Build: npm ci && npm run build.
-## Baseline 2026-12-12 (Google PK)
-Not in top results for "landscaping company in lahore/islamabad". Both show map pack + AI Overview. Search Console and Google Business Profile not connected yet. CrakSEO credits ~81 (avoid paid calls).
+## Baseline 2026-12-13 (Google PK, CrakSEO SERP)
+Not in top 7 organic for "landscaping company in lahore" or "landscaping company in islamabad"; local pack and AI Overview present, AI Overview names other firms. Search Console not connected for this site; GBP not connected. CrakSEO credits ~57 (avoid paid calls). 5 TOP items queued 2026-12-13.
 Report: https://claude.ai/artifact/Ph2r2qUp4PrK2XG9vovPuU
 ## Token rules
 Read only this file, seo/tasks/content.md, first 10 lines of seo/queue.md, last 5 of seo/log.md. grep/sed ranges only, never whole big files. No narration.

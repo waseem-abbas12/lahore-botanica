@@ -1,3 +1,8 @@
+- [ ] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
+- [ ] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
+- [ ] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
+- [ ] (TOP) service pages: FAQ "Do you sell plants?" answering only the confirmed fact: turnkey projects, no retail plant sales
+- [ ] (TOP) homepage and city hubs: check title <=65 and description <=160 chars, one H1, and that no ranking or "#1" claim appears
 - [x] (TOP) /lahore: answer-first lead for "landscaping company in lahore", local FAQ, links to Lahore service pages
 - [x] (TOP) /islamabad: same for "landscaping company in islamabad" (F/E/G sectors, DHA, Bahria)
 - [x] lawn grass price page: natural vs artificial separate, say what the installed rate includes
