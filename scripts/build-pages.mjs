@@ -367,7 +367,7 @@ for (const g of GUIDES) {
   page({ url, image: '/' + g.image, ogType: 'article', priority: 0.75,
     title: `${g.title} | ${BRAND}`, desc: g.desc,
     ld: [crumbs([['Home', '/'], ['Guides', '/blog'], [g.title, url]]),
-      { '@type': 'Article', headline: g.title, description: g.desc, image: SITE + '/' + g.image, datePublished: '2026-11-27', dateModified: TODAY, author: { '@type': 'Organization', name: BRAND, url: SITE + '/' }, publisher: { '@id': SITE + '/#business' }, mainEntityOfPage: SITE + url, inLanguage: 'en-PK' },
+      { '@type': 'Article', headline: g.title, description: g.desc, image: SITE + '/' + g.image, datePublished: g.date || '2026-11-27', dateModified: TODAY, author: { '@type': 'Organization', name: BRAND, url: SITE + '/' }, publisher: { '@id': SITE + '/#business' }, mainEntityOfPage: SITE + url, inLanguage: 'en-PK' },
       faqLd(g.faqs)],
     body: hero({ list: [['Home', '/'], ['Guides', '/blog'], [g.h1b, url]], badge: `📚 ${g.readMins} min read • Updated ${TODAY}`, h1a: g.h1a, h1b: g.h1b, lead: esc(g.desc), cta: false })
       + `

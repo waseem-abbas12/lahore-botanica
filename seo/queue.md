@@ -2,15 +2,22 @@
 - [x] (TOP) /islamabad: same for "landscaping company in islamabad" (F/E/G sectors, DHA, Bahria)
 - [x] lawn grass price page: natural vs artificial separate, say what the installed rate includes
 - [x] artificial grass page: what decides price in Lahore and Islamabad (no new numbers)
-- [ ] rooftop garden page: "rooftop garden design" questions (waterproofing, load, drainage)
-- [ ] pergola/gazebo page: "gazebo price in pakistan" (cost factors, no new numbers)
-- [ ] irrigation page: "sprinkler system price in pakistan" (cost factors)
+- [x] rooftop garden page: "rooftop garden design" questions (waterproofing, load, drainage)
+- [x] pergola/gazebo page: "gazebo price in pakistan" (cost factors, no new numbers)
+- [x] irrigation page: "sprinkler system price in pakistan" (cost factors)
 - [x] homepage: "landscaping services" wording and links to /lahore and /islamabad
 - [x] internal links: 2 descriptive links from homepage body to strongest Lahore and Islamabad service pages
 - [ ] when owner adds real photos in admin Projects: hide stock gallery, restore a real portfolio section
-- [ ] garden design cost in Lahore: what decides the design fee (survey, levels, phasing; no numbers)
-- [ ] privacy hedge for boundary walls: which hedge plants handle Lahore heat and dust
-- [ ] wooden decking price factors in Pakistan: timber type, base, drainage and finish
-- [ ] soil preparation before planting: what we test and correct before lawn or beds
-- [ ] small balcony garden in Islamabad apartments: pot size, weight and drainage choices
-- [ ] water tank and pump for garden irrigation: how the size is decided by area and supply
+- [x] garden design cost in Lahore: what decides the design fee (survey, levels, phasing; no numbers)
+- [x] privacy hedge for boundary walls: which hedge plants handle Lahore heat and dust
+- [x] wooden decking price factors in Pakistan: timber type, base, drainage and finish
+- [x] soil preparation before planting: what we test and correct before lawn or beds
+- [x] small balcony garden in Islamabad apartments: pot size, weight and drainage choices
+- [x] water tank and pump for garden irrigation: how the size is decided by area and supply
+
+- [ ] lawn mowing and feeding schedule for Lahore summer and monsoon
+- [ ] termite and fungus signs in lawns: what to check
+- [ ] garden lighting cable and fitting choices for outdoor safety
+- [ ] monsoon waterlogging in Lahore gardens: drainage options
+- [ ] low-maintenance front garden for 10 marla house
+- [ ] winter frost protection for plants in Islamabad
