@@ -261,7 +261,7 @@ for (const s of SERVICES) {
       + faqBlock(s.faqs)
       + wrap(sectionHead('Explore More', 'Related', 'Services') + `
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">${s.related.map(r => serviceCard(svcBy[r])).join('')}</div>
-        ${cityLinks.length ? linkPills('Available Locally', cityLinks) : ''}${cityPills()}`)
+        ${s.links ? linkPills('Compare Options', s.links) : ''}${cityLinks.length ? linkPills('Available Locally', cityLinks) : ''}${cityPills()}`)
   });
 }
 
