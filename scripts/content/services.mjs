@@ -232,6 +232,7 @@ export const SERVICES = [
     price: 'Modern rooftop packages range from Rs. 65,000 to 150,000 depending on size and finishes. Waterproofing is quoted separately if needed.',
     faqs: [
       { q: 'Kya rooftop garden se chhat kharab hoti hai?', a: 'Agar waterproofing, drainage aur root barrier sahi lage hon to nahi. Hum planting se pehle flood test karte hain taake koi leak pehle hi pakra jaye.' },
+      { q: 'How are load and drainage checked for a rooftop garden?', a: 'We look at the slab, its age and existing cracks, keep heavy planters near beams or columns, use light soil mixes, and keep a clear slope to the roof drains. A structural engineer should confirm heavy features.' },
       { q: 'Can I have real grass on the roof?', a: 'Yes, on a properly waterproofed roof with drainage and enough soil depth. Many clients prefer a mix: planters and artificial grass on the main area to keep weight and water use low.' }
     ],
     related: ['vertical-gardens', 'pergolas-gazebos', 'irrigation-sprinkler-systems']
