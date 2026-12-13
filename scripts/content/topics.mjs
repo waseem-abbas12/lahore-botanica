@@ -71,14 +71,16 @@ export const TOPICS = [
       { h: 'Where artificial grass makes sense', list: ['Rooftops and terraces where weight and seepage matter', 'Balconies and small courtyards', 'Deep-shade areas where real grass fails', 'Kids play areas and pet zones', 'Low-water sites, especially in Karachi'] },
       { h: 'How we install it', list: ['Clean and level the base; on soil, compacted crush base', 'On roofs, protect the waterproofing and keep drains open', 'Weed membrane on soil areas', 'Turf rolled out with joins hidden and glued', 'Edges fixed neatly against beds and walls', 'Infill where the product needs it'] },
       { h: 'Choosing quality', p: ['Pile height, density and UV stability decide how real it looks and how long it lasts in Pakistani sun. Very cheap turf fades and flattens quickly. We help you choose by use: decorative, family use or play area.'] },
-      { h: 'Real or artificial?', p: ['Hum jahan mumkin ho asli grass ka mashwara dete hain, kyun ke woh thandak deti hai aur zyada natural lagti hai. Artificial grass is best where real grass cannot thrive.'] }
+      { h: 'Real or artificial?', p: ['Hum jahan mumkin ho asli grass ka mashwara dete hain, kyun ke woh thandak deti hai aur zyada natural lagti hai. Artificial grass is best where real grass cannot thrive.'] },
+      { h: 'What decides the price in Lahore and Islamabad', list: ['Total area and shape, including cut-outs and corners', 'Base work: clean soil with compacted crush, or protecting an existing roof', 'Turf quality: pile height, density and UV stability', 'Infill, edging and joins', 'Drainage slope and how materials reach the roof or upper floor', 'Site visit to measure, because every site is different'] }
     ],
     faqs: [
       { q: 'Artificial grass ka rate kya hai?', a: 'Rate quality (pile height, density, UV protection) aur area par depend karta hai. Karachi me listed supply rates kuch suppliers ke paas Rs. 50–60 per sq ft se shuru hote hain; installation aur base ka kaam alag hota hai. Hum site dekh kar itemised quote dete hain.' },
-      { q: 'Does artificial grass get hot?', a: 'Yes, it can get hot in direct summer sun. Lighter colours, shade from pergolas and a quick water spray help. This is why we prefer real grass for big sunny lawns.' }
+      { q: 'Does artificial grass get hot?', a: 'Yes, it can get hot in direct summer sun. Lighter colours, shade from pergolas and a quick water spray help. This is why we prefer real grass for big sunny lawns.' },
+      { q: 'Lahore aur Islamabad me artificial grass ka rate kis par depend karta hai?', a: 'Area, base ka kaam (zameen ya chhat), turf ki quality (pile height, density, UV), infill, edging aur site tak saman pahunchne ka access sab rate ko asar karte hain. Hum site visit ke baad itemised quote dete hain, taake aap ko pehle se pata ho ke paisa kis kaam par lag raha hai.' }
     ],
     sources: [['Graana: Artificial grass in Karachi', 'https://www.graana.com/blog/premium-artificial-grass-in-karachi-elevate-your-space/']],
-    services: ['rooftop-terrace-gardens', 'pergolas-gazebos', 'vertical-gardens']
+    services: ['rooftop-terrace-gardens', 'pergolas-gazebos', 'lawn-grass-installation']
   },
   {
     slug: 'gardener-mali-service', kw: 'mali service Lahore / gardener service Islamabad / lawn maintenance',

@@ -56,13 +56,15 @@ export const SERVICES = [
       { name: 'Royal Zoysia (Korean)', rate: 'Rs. 75 / sq ft installed', note: 'Very dense, carpet-like and slow growing, so less mowing. Handles light shade better.' }
     ],
     bestFor: ['New house lawns', 'Replacing a patchy or weedy lawn', 'Farmhouse lawns and event areas', 'Play areas and backyards'],
-    price: 'Indicative installed rates: Bermuda Rs. 45, Dhaka Rs. 55 and Zoysia Rs. 75 per sq ft. Final cost depends on soil work and site access, confirmed after the free site visit.',
+    price: 'Indicative installed rates: Bermuda Rs. 45, Dhaka Rs. 55 and Zoysia Rs. 75 per sq ft. The installed rate covers old grass and debris removal, leveling, sweet soil and compost, grass laying, rolling, first deep watering, edging and written aftercare. Final cost depends on soil work and site access, confirmed after the free site visit. Artificial grass is priced separately.',
     faqs: [
       { q: 'Pakistan me konsi grass sab se behtar hai?', a: 'Full dhoop aur zyada chalne phirne wali jagah ke liye American Bermuda. Soft aur gehri hari front lawn ke liye Fine Dhaka. Kam mowing aur carpet look ke liye Zoysia (Korean). Sahi choice dhoop ke ghanton aur paani par depend karti hai.' },
       { q: 'What is the best season to lay grass?', a: 'Warm-season grasses establish best from late February to April and again in late summer to early autumn (roughly August to October). Avoid peak cold months, when grass goes dormant and roots slowly.' },
       { q: 'How soon can we walk on a new lawn?', a: 'Light walking is fine after about two to three weeks, once the roots grip the soil. Avoid heavy use, parties or games for four to six weeks.' },
-      { q: 'Does grass grow in shade?', a: 'Bermuda struggles in shade. Zoysia tolerates light shade better. In deep shade under trees or between buildings, we suggest ground covers, gravel or paving instead of grass.' }
+      { q: 'Does grass grow in shade?', a: 'Bermuda struggles in shade. Zoysia tolerates light shade better. In deep shade under trees or between buildings, we suggest ground covers, gravel or paving instead of grass.' },
+      { q: 'Natural grass ya artificial grass, kaun si behtar hai?', a: 'Agar dhoop, paani aur chalne phirne wali jagah mayassar hai to natural lawn behtar hai, kyun ke woh thandak deti hai aur asli lagti hai. Chhat, balcony ya bohat ghani chhaon me artificial grass behtar rehti hai. Dono ka rate aur kaam alag hota hai, is liye hum site dekh kar mashwara dete hain.' }
     ],
+    links: [['Artificial Grass Installation', '/artificial-grass-installation'], ['Irrigation Systems', '/services/irrigation-sprinkler-systems']],
     related: ['irrigation-sprinkler-systems', 'garden-maintenance', 'landscape-design']
   },
   {
