@@ -15,9 +15,10 @@
 - [x] small balcony garden in Islamabad apartments: pot size, weight and drainage choices
 - [x] water tank and pump for garden irrigation: how the size is decided by area and supply
 
-- [ ] lawn mowing and feeding schedule for Lahore summer and monsoon
-- [ ] termite and fungus signs in lawns: what to check
-- [ ] garden lighting cable and fitting choices for outdoor safety
-- [ ] monsoon waterlogging in Lahore gardens: drainage options
-- [ ] low-maintenance front garden for 10 marla house
-- [ ] winter frost protection for plants in Islamabad
+- [x] lawn mowing and feeding schedule for Lahore summer and monsoon
+- [x] termite and fungus signs in lawns: what to check
+- [x] garden lighting cable and fitting choices for outdoor safety
+- [x] monsoon waterlogging in Lahore gardens: drainage options
+- [x] low-maintenance front garden for 10 marla house
+- [x] winter frost protection for plants in Islamabad
+- [x] manual free-listings checklist for owner to submit: seo/backlink-listings.md

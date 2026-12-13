@@ -24,6 +24,7 @@ export const SERVICES = [
     bestFor: ['New houses before the boundary wall is finished', 'Farmhouses and large plots that need phasing', 'Renovating a tired or patchy garden', 'Societies and commercial sites that need approved drawings'],
     price: 'Design is quoted with the build. For design-only work, the fee depends on plot size and is shared after the site visit.',
     faqs: [
+      { q: 'How do I stop monsoon waterlogging in a Lahore garden?', a: 'Start with levels: the ground should fall away from the building toward a drain, outlet or soakage pit. Where water still pools, add a surface channel or a gravel-filled drain line, and keep outlets clear of silt before the rains. Plants that cope with wet soil should go in the low spots, since most lawn and bed plants rot if they stand in water.' },
       { q: 'Kya design ke baghair seedha kaam shuru ho sakta hai?', a: 'Chhote front lawns par haan, lekin 1 kanal se bare plots, farmhouses aur rooftops par pehle plan banana behtar hai. Plan se drainage, levels aur pipe routes pehle tay ho jate hain, jis se baad me tor phor nahi karni parti.' },
       { q: 'How long does a landscape design take?', a: 'For a typical home garden, the survey takes one visit and the first concept is usually ready within a few working days. Larger farmhouse or commercial plans take longer because of levels and phasing.' },
       { q: 'Do you design for low maintenance?', a: 'Yes. Tell us how much time and water you have. We can reduce lawn area, use hardy local plants, add drip irrigation and use gravel or paving in hard-to-maintain corners.' }
@@ -58,6 +59,8 @@ export const SERVICES = [
     bestFor: ['New house lawns', 'Replacing a patchy or weedy lawn', 'Farmhouse lawns and event areas', 'Play areas and backyards'],
     price: 'Indicative installed rates: Bermuda Rs. 45, Dhaka Rs. 55 and Zoysia Rs. 75 per sq ft. The installed rate covers old grass and debris removal, leveling, sweet soil and compost, grass laying, rolling, first deep watering, edging and written aftercare. Final cost depends on soil work and site access, confirmed after the free site visit. Artificial grass is priced separately.',
     faqs: [
+      { q: 'How should I mow and feed a lawn in Lahore summer and monsoon?', a: 'In peak summer, mow higher and less often, and water early so the grass recovers between cuts. Feed when the grass is actively growing, not in the midday heat. In monsoon, skip heavy feeding while the ground is waterlogged, keep drains clear and mow only when the blades are dry. Our lawn care calendar guide lists the month-by-month steps.' },
+      { q: 'What are termite and fungus signs in a lawn, and what should I check?', a: 'Look for patches that lift like a loose mat, soft or hollow soil under the turf, and fine soil tunnels or mounds. Fungus shows as rings or patches of discoloured, wet-looking blades, most often in humid monsoon weather. Find the cause before treating, because extra water or fertiliser can make fungus worse. For termite signs near the house, a pest control specialist should inspect first.' },
       { q: 'Pakistan me konsi grass sab se behtar hai?', a: 'Full dhoop aur zyada chalne phirne wali jagah ke liye American Bermuda. Soft aur gehri hari front lawn ke liye Fine Dhaka. Kam mowing aur carpet look ke liye Zoysia (Korean). Sahi choice dhoop ke ghanton aur paani par depend karti hai.' },
       { q: 'What is the best season to lay grass?', a: 'Warm-season grasses establish best from late February to April and again in late summer to early autumn (roughly August to October). Avoid peak cold months, when grass goes dormant and roots slowly.' },
       { q: 'How soon can we walk on a new lawn?', a: 'Light walking is fine after about two to three weeks, once the roots grip the soil. Avoid heavy use, parties or games for four to six weeks.' },
@@ -145,7 +148,7 @@ export const SERVICES = [
       'Optional seating, swings and outdoor kitchen corners'
     ],
     bestFor: ['Lawn seating areas', 'Rooftop terraces', 'Farmhouse lounges', 'Poolside shade'],
-    price: 'Depends on size and material. Quoted after the site visit with drawings.',
+    price: 'Gazebo and pergola price depends on size, material (treated wood, powder-coated steel or composite), footings and anchoring, roof or shade covering, lighting and fan points, and whether it sits on a rooftop. Quoted after the site visit with drawings.',
     faqs: [
       { q: 'Lakri ki pergola kitne saal chalti hai?', a: 'Treated aur sealed lakri sahi dekh bhal ke saath kai saal chalti hai. Har saal ya do saal baad sealing/polish karwana chahiye. Kam maintenance chahiye to steel ya composite behtar hain.' },
       { q: 'Can a pergola go on a rooftop?', a: 'Yes, if the roof can take the load and the footings do not damage the waterproofing. We check the slab and use base plates rather than drilling through the waterproofing where possible.' }
@@ -258,7 +261,7 @@ export const SERVICES = [
       'Handover training and winter or summer schedule'
     ],
     bestFor: ['Lawns over 5 marla', 'Farmhouses', 'Rooftops and planters', 'Busy families and offices'],
-    price: 'Sprinkler system add-on starts from Rs. 35,000 for a standard home lawn. Larger systems are quoted by zone count.',
+    price: 'Sprinkler system price depends on lawn area, number of zones, water source and pressure, pump size if needed, pipe length and controller type. The add-on starts from Rs. 35,000 for a standard home lawn; larger systems are quoted by zone count.',
     faqs: [
       { q: 'Drip behtar hai ya sprinkler?', a: 'Lawn ke liye sprinkler, aur beds, hedges, trees aur gamlon ke liye drip. Zyada tar gardens me dono ka mix best rehta hai. Drip paani kafi bachata hai kyun ke seedha jar tak jata hai.' },
       { q: 'What if water pressure is low?', a: 'We check pressure first. With low pressure, we either add a small booster pump, split the system into more zones, or use more drip, which needs less pressure.' }
@@ -288,6 +291,7 @@ export const SERVICES = [
     bestFor: ['Villa lawns and driveways', 'Farmhouse events', 'Pergolas and seating areas', 'Commercial frontages'],
     price: 'Lighting add-on starts from Rs. 25,000 for a standard home garden. Larger schemes are quoted by fixture count.',
     faqs: [
+      { q: 'Which cable and fittings are safe for outdoor garden lighting?', a: 'Use fittings rated for outdoor and wet conditions, cable run in conduit or buried at the proper depth, and sealed junction boxes instead of tape joints. Low-voltage wiring is common for garden lights because it is easier to work around safely. Transformers belong in a dry, ventilated place, and the circuit should have proper earth-leakage protection.' },
       { q: 'Kya solar lights kaafi hain?', a: 'Halki decorative lighting ke liye solar theek hai, lekin sardi, smog aur badal me un ki roshni kam ho jati hai. Paths aur steps ke liye wired low-voltage LED zyada reliable hai.' },
       { q: 'Is garden lighting safe in rain?', a: 'Yes, when fittings are rated for outdoor use and cables run through proper conduits and sealed junctions. We install with that standard.' }
     ],
@@ -316,6 +320,8 @@ export const SERVICES = [
     bestFor: ['Homes with new lawns', 'Farmhouses with part-time staff', 'Offices and societies', 'Restaurants and hotels'],
     price: 'Monthly plans depend on garden size and visit frequency. Shared after a site visit.',
     faqs: [
+      { q: 'How do I plan a low-maintenance front garden for a 10 marla house?', a: 'Keep a practical lawn strip rather than a large one, and use hardy shrubs, a few shade trees and gravel or paving edges in hard-to-reach corners. Put the beds on drip and the lawn on a timer so watering stays consistent. Choose plants that suit the sun on the front of the house, and agree the upkeep visits in writing before you approve the design.' },
+      { q: 'How do I protect plants from frost in Islamabad?', a: 'Frost is most likely on clear, still nights in the cold months. Move potted plants under cover or near a wall at night, cover tender beds with a light fabric, and leave cutting back frost-sensitive plants until the cold spell passes. Check the forecast on the coldest nights.' },
       { q: 'Grass kitni dafa kaatni chahiye?', a: 'Garmi aur barsaat me jab grass tez barhti hai to aam tor par hafte me ek baar. Sardi me jab growth slow ho jati hai to kam. Ek waqt me patti ka ek tihai se zyada nahi kaatna chahiye.' },
       { q: 'Do you take over gardens built by others?', a: 'Yes. We start with an assessment visit, fix urgent issues, and then move to a regular plan.' }
     ],
