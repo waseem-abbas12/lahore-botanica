@@ -40,3 +40,13 @@
 2026-12-14 /lahore: removed prices (Rs. figures, per sq ft lawn rates, package ranges, rooftop and sprinkler prices) and unconfirmed claims (free site visit, itemised quote, indicative rates); cost table now lists cost factors; FAQ JSON-LD answer matches visible FAQ
 2026-12-14 /islamabad hero answer-first (Lahore base, serves Islamabad); added commercial and residential scope section with links to existing Islamabad pages; office FAQ reworded (no office claim); 3 FAQs added in visible text and FAQPage schema
 2026-12-14 queue items done, plants/site-visit FAQs, Free Site Visit line sitewide, no-price rule recorded: / /lahore /islamabad /contact /services/* /garden-maintenance-lahore /rooftop-terrace-gardens-islamabad /landscaping-price-pakistan
+2026-12-14 NEW /hospital-landscaping-pakistan
+2026-12-14 NEW /university-campus-landscaping-pakistan
+2026-12-14 NEW /school-landscaping-pakistan
+2026-12-14 NEW /office-landscaping-pakistan
+2026-12-14 NEW /plaza-commercial-landscaping-pakistan
+2026-12-14 NEW /housing-society-park-landscaping
+2026-12-14 NEW /hotel-restaurant-garden-design
+2026-12-14 NEW /factory-industrial-landscaping-pakistan
+2026-12-14 NEW /mosque-landscaping-pakistan
+2026-12-14 NEW /farmhouse-garden-design-planning

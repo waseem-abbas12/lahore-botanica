@@ -1,9 +1,23 @@
-- [ ] NEW PAGE /office-landscaping-pakistan: what an office or corporate lawn and entrance needs
-- [ ] NEW PAGE /plaza-commercial-front-landscaping: frontage, parking edges, drainage for plazas
-- [ ] NEW PAGE /housing-society-park-landscaping: parks and green belts, phasing and upkeep
-- [ ] NEW PAGE /school-playground-lawn-pakistan: safe grass and drainage for school grounds
-- [ ] NEW PAGE /hotel-restaurant-garden-design: outdoor seating gardens, lighting, upkeep
-- [ ] NEW PAGE /farmhouse-garden-design-planning: zoning, water source and planting order
+- [ ] NEW PAGE /bank-branch-landscaping: entrance planters that keep signage and security sightlines clear
+- [ ] NEW PAGE /marriage-hall-marquee-lawn: event lawn wear, recovery and lighting
+- [ ] NEW PAGE /petrol-station-landscaping: safe low planting and clear vehicle sightlines
+- [ ] NEW PAGE /shopping-mall-indoor-greenery: atrium and corridor plants and care
+- [ ] NEW PAGE /sports-ground-turf-care: levelling, drainage and recovery of playing turf
+- [ ] NEW PAGE /government-office-grounds: formal lawns, hedges and upkeep routine
+- [ ] NEW PAGE /clinic-small-frontage-garden: planters and indoor greenery for clinics
+- [ ] NEW PAGE /daycare-montessori-garden: child-safe small outdoor learning garden
+- [ ] NEW PAGE /apartment-building-common-areas: podium, entrance and rooftop greenery
+- [ ] NEW PAGE /graveyard-boundary-greenery: low-water boundary planting and paths
+- [ ] NEW PAGE /roadside-green-belt-median: hardy planting and sightlines
+- [ ] NEW PAGE /warehouse-logistics-frontage: dust screening without blocking trucks
+- [ ] NEW PAGE /guest-house-garden: low-upkeep lawn and sitting areas
+- [ ] NEW PAGE /museum-library-grounds: quiet courtyards and seating
+- [ ] NEW PAGE /club-resort-landscape-care: large lawn zones and maintenance planning
+- [ ] NEW PAGE /5-marla-front-garden: small-space greenery ideas
+- [ ] NEW PAGE /farmhouse-orchard-planning: fruit tree spacing and watering
+- [ ] NEW PAGE /indoor-office-plant-care: light, watering and replacement
+- [ ] NEW PAGE /lawn-renovation-after-construction: clearing rubble and rebuilding soil
+- [ ] NEW PAGE /rain-garden-drainage: handling standing water with planting
 - [ ] NEW PAGE /10-marla-house-garden-design: front and side garden layout ideas
 - [ ] NEW PAGE /1-kanal-house-lawn-design: lawn, beds, pathway and irrigation layout
 - [ ] NEW PAGE /terrace-seating-garden-ideas: load, shade and planters for terraces
