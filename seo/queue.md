@@ -1,3 +1,18 @@
+- [ ] NEW PAGE /office-landscaping-pakistan: what an office or corporate lawn and entrance needs
+- [ ] NEW PAGE /plaza-commercial-front-landscaping: frontage, parking edges, drainage for plazas
+- [ ] NEW PAGE /housing-society-park-landscaping: parks and green belts, phasing and upkeep
+- [ ] NEW PAGE /school-playground-lawn-pakistan: safe grass and drainage for school grounds
+- [ ] NEW PAGE /hotel-restaurant-garden-design: outdoor seating gardens, lighting, upkeep
+- [ ] NEW PAGE /farmhouse-garden-design-planning: zoning, water source and planting order
+- [ ] NEW PAGE /10-marla-house-garden-design: front and side garden layout ideas
+- [ ] NEW PAGE /1-kanal-house-lawn-design: lawn, beds, pathway and irrigation layout
+- [ ] NEW PAGE /terrace-seating-garden-ideas: load, shade and planters for terraces
+- [ ] NEW PAGE /new-house-garden-checklist: what to settle before construction ends
+- [ ] NEW PAGE /commercial-garden-maintenance-contract: what a maintenance plan should cover
+- [ ] NEW PAGE /front-elevation-planter-design: planters and boundary greenery
+- [ ] NEW PAGE /water-saving-garden-pakistan: plants and drip layout for low water
+- [ ] NEW PAGE /shade-garden-plants-pakistan: what grows in shaded courtyards
+- [ ] NEW PAGE /courtyard-garden-design-pakistan: drainage and light in internal courtyards
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
