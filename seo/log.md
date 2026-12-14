@@ -32,3 +32,4 @@
 2026-12-13 /garden-maintenance-sialkot rebuilt from services entry (10 marla and frost FAQs)
 2026-12-13 seo/backlink-listings.md created: owner-submitted free listings checklist, nothing claimed
 2026-12-14 /lahore and /islamabad contact block verified present (phone, WhatsApp, 8 AM-9 PM); /islamabad body links to /landscaping-price-pakistan and /irrigation-sprinkler-systems-islamabad verified present; queue items 1-2 ticked, 6 buyer questions added
+2026-12-14 /lahore commercial (offices, plazas, societies) and residential (villas, farmhouses, rooftops) scope sections, turnkey answer-first intro, 3 FAQs added to visible text and FAQPage schema, title and description updated; build passed
