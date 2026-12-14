@@ -398,11 +398,13 @@ page({ url: '/faq', active: 'faq', priority: 0.8,
 });
 
 // /contact
+const CONTACT_FAQ = { q: 'When can I reach you?', a: 'WhatsApp or call +92 309 4720705, 8 AM to 9 PM daily. The site visit is free.' };
 page({ url: '/contact', priority: 0.8,
   title: 'Contact The Living Garden | Discuss Your Project',
   desc: 'Contact The Living Garden for landscaping in Lahore and across Pakistan. Call or WhatsApp +92 309 4720705 to discuss your project.',
-  ld: [crumbs([['Home', '/'], ['Contact', '/contact']]), { '@type': 'ContactPage', url: SITE + '/contact', about: { '@id': SITE + '/#business' } }],
+  ld: [crumbs([['Home', '/'], ['Contact', '/contact']]), { '@type': 'ContactPage', url: SITE + '/contact', about: { '@id': SITE + '/#business' } }, faqLd([CONTACT_FAQ])],
   body: hero({ list: [['Home', '/'], ['Contact', '/contact']], badge: '📞 Discuss Your Project', h1a: 'Let\'s Plan', h1b: 'Your Garden', lead: 'Call, WhatsApp ya neeche form bharein. Ask us to discuss your project.' })
+    + faqBlock([CONTACT_FAQ])
     + wrap(`
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-5xl mx-auto">
           <a href="tel:${PHONE}" class="card-elevation bg-white rounded-2xl border border-cream-200 p-6 text-center hover:shadow-xl transition"><div class="text-2xl">📞</div><div class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">Call Us</div><div class="text-sm text-charcoal-700 mt-1 font-semibold" data-setting-phone>+92 309 4720705</div></a>
