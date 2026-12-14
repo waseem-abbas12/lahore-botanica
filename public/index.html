@@ -29,7 +29,6 @@
         "image": "https://www.thelivinggarden.online/brand/og-image.png",
         "logo": "https://www.thelivinggarden.online/brand/logo-mark.png",
         "telephone": "+923094720705",
-        "priceRange": "Rs. 45,000+",
         "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressRegion": "Punjab", "addressCountry": "PK" },
         "openingHoursSpecification": [
           { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "08:00", "closes": "21:00" }
@@ -58,7 +57,7 @@
       {
         "@type": "FAQPage",
         "mainEntity": [
-          {"@type": "Question", "name": "How much does turnkey landscaping cost in Pakistan?", "acceptedAnswer": {"@type": "Answer", "text": "Indicative turnkey packages at The Living Garden range from Rs. 45,000–85,000 for 5–10 marla front lawns, Rs. 140,000–260,000 for 1 kanal luxury gardens, Rs. 65,000–150,000 for waterproofed rooftop gardens, and custom quotes for farmhouses after a free site visit."}},
+          {"@type": "Question", "name": "How much does turnkey landscaping cost in Pakistan?", "acceptedAnswer": {"@type": "Answer", "text": "Turnkey cost at The Living Garden depends on the scope: plot size, grass type, soil work, rooftop waterproofing and the features you choose. Farmhouses get a custom quote after a free site visit, and every project gets an itemised quote in writing."}},
           {"@type": "Question", "name": "Which cities does The Living Garden serve in Pakistan?", "acceptedAnswer": {"@type": "Answer", "text": "Headquartered in Lahore, we execute turnkey landscaping projects across Lahore, Islamabad, Rawalpindi, Karachi, Faisalabad, Multan, Peshawar, Sialkot, and Gujranwala."}},
           {"@type": "Question", "name": "Do you sell individual nursery plants online?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Living Garden focuses exclusively on end-to-end landscape design, construction, Bermuda/Dhaka/Korean turf installation, automatic sprinklers, hardscape, and monthly garden maintenance projects."}}
         ]
@@ -216,7 +215,7 @@
         <a href="/landscaping-price-pakistan" onclick="toggleMobileSideMenu(false)" class="menu-link flex items-center justify-between p-2.5 rounded-xl hover:bg-cream-100 transition">
           <span class="flex items-center gap-2.5">
             <span class="text-base">💰</span>
-            <span>Packages &amp; Price List</span>
+            <span>Packages &amp; Cost Guide</span>
           </span>
         </a>
 
@@ -1020,142 +1019,17 @@
       <section class="py-12 sm:py-16 bg-forest-900 text-cream-50 px-3 sm:px-6 lg:px-8 border-b border-forest-700">
         <div class="max-w-5xl mx-auto">
           <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
-            <span class="text-terracotta text-[10px] sm:text-xs font-bold uppercase tracking-widest">Instant Cost Estimator</span>
-            <h2 class="font-serif-luxury text-2xl sm:text-4xl font-bold text-white mt-1">Interactive Landscaping <span class="italic font-normal text-terracotta">Cost Calculator</span></h2>
-            <p class="text-cream-100/70 text-xs sm:text-sm mt-1">Apne villa ya plot ka size aur pasandeeda features select karein aur turnkey estimate foran dekhein.</p>
+            <span class="text-terracotta text-[10px] sm:text-xs font-bold uppercase tracking-widest">Plan Your Garden</span>
+            <h2 class="font-serif-luxury text-2xl sm:text-4xl font-bold text-white mt-1">Before the <span class="italic font-normal text-terracotta">Site Visit</span></h2>
+            <p class="text-cream-100/70 text-xs sm:text-sm mt-1">Yeh baatein tayyar rakhein, taake free site visit par hum aap ke garden ka scope aur itemised quote foran tay kar sakein.</p>
           </div>
-
-          <div class="bg-forest-800/90 border border-forest-700 p-5 sm:p-8 rounded-3xl shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8">
-            <!-- Left Controls: 7 Columns -->
-            <div class="lg:col-span-7 space-y-5">
-              <!-- Step 1: Plot Size -->
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-emerald-300 mb-2">1. Select Plot / Lawn Size:</label>
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                  <label class="calc-option-card">
-                    <input type="radio" name="calc_plot" value="5marla" checked onchange="updateLandscapeCalc()" class="hidden">
-                    <div class="p-3 rounded-xl border border-white/20 bg-white/5 text-center transition">
-                      <div class="font-bold text-sm text-white">5 Marla</div>
-                      <div class="text-[10px] text-cream-100/60 mt-0.5">~500 sq ft lawn</div>
-                    </div>
-                  </label>
-                  <label class="calc-option-card">
-                    <input type="radio" name="calc_plot" value="10marla" onchange="updateLandscapeCalc()" class="hidden">
-                    <div class="p-3 rounded-xl border border-white/20 bg-white/5 text-center transition">
-                      <div class="font-bold text-sm text-white">10 Marla</div>
-                      <div class="text-[10px] text-cream-100/60 mt-0.5">~1,200 sq ft lawn</div>
-                    </div>
-                  </label>
-                  <label class="calc-option-card">
-                    <input type="radio" name="calc_plot" value="1kanal" onchange="updateLandscapeCalc()" class="hidden">
-                    <div class="p-3 rounded-xl border border-white/20 bg-white/5 text-center transition">
-                      <div class="font-bold text-sm text-white">1 Kanal</div>
-                      <div class="text-[10px] text-cream-100/60 mt-0.5">~2,500 sq ft lawn</div>
-                    </div>
-                  </label>
-                  <label class="calc-option-card">
-                    <input type="radio" name="calc_plot" value="farmhouse" onchange="updateLandscapeCalc()" class="hidden">
-                    <div class="p-3 rounded-xl border border-white/20 bg-white/5 text-center transition">
-                      <div class="font-bold text-sm text-white">Farmhouse</div>
-                      <div class="text-[10px] text-cream-100/60 mt-0.5">~5,000+ sq ft</div>
-                    </div>
-                  </label>
-                </div>
-              </div>
-
-              <!-- Step 2: Turf Grass Selection -->
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-emerald-300 mb-2">2. Turf & Grass Selection:</label>
-                <select id="calc-turf-type" onchange="updateLandscapeCalc()" class="w-full p-3 rounded-xl bg-forest-900 border border-white/20 text-white text-xs font-medium focus:outline-none focus:border-terracotta">
-                  <option value="bermuda" selected>American Bermuda Turf (Durable & Heat Hardy - Rs. 45/sq ft)</option>
-                  <option value="dhaka">Fine Dhaka Velvet Grass (Soft & Lush Green - Rs. 55/sq ft)</option>
-                  <option value="zoysia">Royal Zoysia Carpet (Premium Look - Rs. 75/sq ft)</option>
-                </select>
-              </div>
-
-              <!-- Step 3: Mature Date Palms -->
-              <div>
-                <div class="flex items-center justify-between mb-1.5">
-                  <label class="text-xs font-bold uppercase tracking-wider text-emerald-300">3. Mature Date Palms (Khajoor Trees):</label>
-                  <span id="calc-palms-count" class="text-xs font-bold text-terracotta bg-terracotta/20 px-2.5 py-0.5 rounded-full">0 Trees (Rs. 0)</span>
-                </div>
-                <input type="range" id="calc-palms-slider" min="0" max="6" value="0" oninput="updateLandscapeCalc()" class="w-full h-8 accent-terracotta cursor-pointer">
-                <div class="flex justify-between text-[10px] text-cream-100/60 mt-1">
-                  <span>0 (None)</span>
-                  <span>2 Trees</span>
-                  <span>4 Trees</span>
-                  <span>6 Trees (Estate)</span>
-                </div>
-              </div>
-
-              <!-- Step 4: Architectural Features -->
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-emerald-300 mb-2">4. Architectural Add-ons:</label>
-                <div class="space-y-2">
-                  <label class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-white/10 cursor-pointer hover:bg-white/10 transition">
-                    <span class="flex items-center gap-2 text-xs text-white">
-                      <input type="checkbox" id="calc-add-rockery" onchange="updateLandscapeCalc()" class="accent-terracotta rounded">
-                      <span>⛲ Natural Stone Rockery & Water Fountain</span>
-                    </span>
-                    <span class="text-xs font-bold text-cream-100">+Rs. 45,000</span>
-                  </label>
-                  <label class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-white/10 cursor-pointer hover:bg-white/10 transition">
-                    <span class="flex items-center gap-2 text-xs text-white">
-                      <input type="checkbox" id="calc-add-lights" onchange="updateLandscapeCalc()" class="accent-terracotta rounded">
-                      <span>💡 Night Landscape Spotlights & Pathway LED</span>
-                    </span>
-                    <span class="text-xs font-bold text-cream-100">+Rs. 25,000</span>
-                  </label>
-                  <label class="flex items-center justify-between p-2.5 rounded-xl bg-white/5 border border-white/10 cursor-pointer hover:bg-white/10 transition">
-                    <span class="flex items-center gap-2 text-xs text-white">
-                      <input type="checkbox" id="calc-add-sprinklers" onchange="updateLandscapeCalc()" class="accent-terracotta rounded">
-                      <span>🚿 Automated Pop-up Sprinkler Irrigation System</span>
-                    </span>
-                    <span class="text-xs font-bold text-cream-100">+Rs. 35,000</span>
-                  </label>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right Estimated Cost Card: 5 Columns -->
-            <div class="lg:col-span-5 flex flex-col justify-between p-5 sm:p-6 rounded-2xl bg-forest-900 border border-forest-600 shadow-inner">
-              <div>
-                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400">Estimate Summary</span>
-                <h3 class="font-serif-luxury text-xl font-bold text-white mt-1">Project Investment</h3>
-                <div class="mt-4 space-y-2 text-xs text-cream-100/80 border-b border-forest-700 pb-4">
-                  <div class="flex justify-between">
-                    <span>Turf & Canal Silt Soil:</span>
-                    <span id="calc-summary-turf" class="font-bold text-white">Rs. 22,500 (500 sq ft)</span>
-                  </div>
-                  <div class="flex justify-between">
-                    <span>Mature Palms:</span>
-                    <span id="calc-summary-palms" class="font-bold text-white">Rs. 0</span>
-                  </div>
-                  <div class="flex justify-between">
-                    <span>Features & Lights:</span>
-                    <span id="calc-summary-addons" class="font-bold text-white">Rs. 0</span>
-                  </div>
-                  <div class="flex justify-between">
-                    <span>Labor, Leveling & 3D Design:</span>
-                    <span class="font-bold text-emerald-300">FREE Included</span>
-                  </div>
-                </div>
-
-                <div class="mt-4">
-                  <div class="text-[11px] text-cream-100/60 uppercase tracking-wider">Estimated Total Cost</div>
-                  <div id="calc-total-price" class="text-2xl sm:text-4xl font-bold text-amber-300 font-serif-luxury mt-0.5">Rs. 22,500</div>
-                  <div class="text-[10px] text-emerald-400 mt-1">✓ Indicative estimate; final price after site visit</div>
-                </div>
-              </div>
-
-              <div class="mt-6 pt-4 border-t border-forest-700 space-y-2">
-                <button onclick="sendLandscapeQuoteWhatsApp()" class="w-full btn-whatsapp py-3 px-4 rounded-xl text-xs font-bold transition flex items-center justify-center gap-2 shadow-lg">
-                  <span>Get 3D Design & Site Visit on WhatsApp</span>
-                </button>
-                <div class="text-[10px] text-center text-cream-100/50">We will contact you to schedule your site visit.</div>
-              </div>
-            </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div class="bg-forest-800/90 border border-forest-700 rounded-2xl p-5 sm:p-6"><h3 class="font-serif-luxury text-lg font-bold text-white">Plot and lawn size</h3><p class="text-xs sm:text-sm text-cream-100/80 mt-2 leading-relaxed">Plot ki size, lawn ka area, aur garden kis hisse me chahiye: front, back, rooftop ya farmhouse.</p></div>
+            <div class="bg-forest-800/90 border border-forest-700 rounded-2xl p-5 sm:p-6"><h3 class="font-serif-luxury text-lg font-bold text-white">Sun, water and drainage</h3><p class="text-xs sm:text-sm text-cream-100/80 mt-2 leading-relaxed">Dhoop kitne ghante milti hai, paani ka source (tube-well, WASA ya tanker), aur barish me paani kahan jama hota hai.</p></div>
+            <div class="bg-forest-800/90 border border-forest-700 rounded-2xl p-5 sm:p-6"><h3 class="font-serif-luxury text-lg font-bold text-white">Grass and features</h3><p class="text-xs sm:text-sm text-cream-100/80 mt-2 leading-relaxed">Grass ki pasand (Bermuda, Dhaka ya Zoysia), aur sprinkler, lighting, rockery ya pergola me se kya chahiye.</p></div>
+            <div class="bg-forest-800/90 border border-forest-700 rounded-2xl p-5 sm:p-6"><h3 class="font-serif-luxury text-lg font-bold text-white">Site access and timing</h3><p class="text-xs sm:text-sm text-cream-100/80 mt-2 leading-relaxed">Gaari ka raasta, upar ki manzil ya chhat tak saman pahunchane ka access, aur kab shuru karna chahte hain.</p></div>
           </div>
+          <div class="mt-8 text-center"><a href="#consultation" class="inline-block bg-terracotta hover:bg-terracotta-dark text-white font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition shadow-md">Book Free Site Visit</a></div>
         </div>
       </section>
 
@@ -1165,7 +1039,7 @@
           <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
             <span class="text-terracotta text-[10px] sm:text-xs font-bold uppercase tracking-widest">Turnkey Packages</span>
             <h2 class="font-serif-luxury text-2xl sm:text-4xl font-bold text-forest-900 mt-1">Transparent <span class="italic font-normal text-terracotta">Landscaping Packages</span></h2>
-            <p class="text-charcoal-500 text-xs sm:text-sm mt-1">Har size ke plot aur villa ke liye standard turnkey rates aur material transparency.</p>
+            <p class="text-charcoal-500 text-xs sm:text-sm mt-1">Har size ke plot aur villa ke liye scope ke mutabiq itemised quote, aur material ki transparency.</p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
@@ -1174,7 +1048,7 @@
               <div>
                 <span class="text-[10px] uppercase font-bold tracking-wider text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">Villa Lawn</span>
                 <h3 class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">5 to 10 Marla Front Lawn</h3>
-                <div class="text-xl sm:text-2xl font-bold text-forest-800 mt-1">Rs. 45,000 - 85,000</div>
+                <div class="text-xl sm:text-2xl font-bold text-forest-800 mt-1">Quoted after site visit</div>
                 <div class="text-[10px] text-charcoal-500 mb-4">Complete softscaping & turfing</div>
                 <ul class="space-y-2 text-xs text-charcoal-700 border-t border-cream-200 pt-3">
                   <li class="flex items-center gap-2">✓ <span>Fresh American Carpet Grass</span></li>
@@ -1192,7 +1066,7 @@
               <div>
                 <span class="text-[10px] uppercase font-bold tracking-wider text-terracotta bg-terracotta/10 px-2 py-0.5 rounded-full">Executive Villa</span>
                 <h3 class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">1 Kanal Luxury Garden</h3>
-                <div class="text-xl sm:text-2xl font-bold text-forest-800 mt-1">Rs. 140,000 - 260,000</div>
+                <div class="text-xl sm:text-2xl font-bold text-forest-800 mt-1">Quoted after site visit</div>
                 <div class="text-[10px] text-charcoal-500 mb-4">Full Turnkey Landscape</div>
                 <ul class="space-y-2 text-xs text-charcoal-700 border-t border-cream-200 pt-3">
                   <li class="flex items-center gap-2">✓ <span>Bermuda / Fine Turf</span></li>
@@ -1210,7 +1084,7 @@
               <div>
                 <span class="text-[10px] uppercase font-bold tracking-wider text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full">Urban Terrace</span>
                 <h3 class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">Modern Rooftop Oasis</h3>
-                <div class="text-xl sm:text-2xl font-bold text-forest-800 mt-1">Rs. 65,000 - 150,000</div>
+                <div class="text-xl sm:text-2xl font-bold text-forest-800 mt-1">Quoted after site visit</div>
                 <div class="text-[10px] text-charcoal-500 mb-4">Waterproofed Lightweight Setup</div>
                 <ul class="space-y-2 text-xs text-charcoal-700 border-t border-cream-200 pt-3">
                   <li class="flex items-center gap-2">✓ <span>35mm Luxury Artificial Turf</span></li>
@@ -1278,7 +1152,7 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
           <div class="card-elevation bg-cream-50/70 rounded-2xl border border-cream-200 p-4 sm:p-5">
             <h3 class="font-serif-luxury text-base font-bold text-forest-900">How much does turnkey landscaping cost in Pakistan?</h3>
-            <p class="text-charcoal-600 mt-2 leading-relaxed">Indicative turnkey packages at The Living Garden range from <strong>Rs. 45,000–85,000</strong> for 5–10 marla front lawns, <strong>Rs. 140,000–260,000</strong> for 1 kanal luxury gardens, <strong>Rs. 65,000–150,000</strong> for waterproofed rooftop gardens, and custom quotes for farmhouses after a free site visit.</p>
+            <p class="text-charcoal-600 mt-2 leading-relaxed">Turnkey cost at The Living Garden depends on the scope: plot size, grass type, soil work, rooftop waterproofing and the features you choose. Farmhouses get a custom quote after a free site visit, and every project gets an itemised quote in writing.</p>
           </div>
           <div class="card-elevation bg-cream-50/70 rounded-2xl border border-cream-200 p-4 sm:p-5">
             <h3 class="font-serif-luxury text-base font-bold text-forest-900">Which cities does The Living Garden serve in Pakistan?</h3>

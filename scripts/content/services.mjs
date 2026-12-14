@@ -1,5 +1,4 @@
-// Service pages for The Living Garden. Prices only where the site already publishes them;
-// everything else is quoted after a free site visit.
+// Service pages for The Living Garden. Costs depend on the scope and are quoted after a free site visit.
 export const SERVICES = [
   {
     slug: 'landscape-design',
@@ -52,12 +51,12 @@ export const SERVICES = [
       'Written aftercare: watering, first mowing and feeding'
     ],
     grassTable: [
-      { name: 'American Bermuda', rate: 'Rs. 45 / sq ft installed', note: 'Heat and drought hardy, spreads fast, recovers from foot traffic. Needs full sun.' },
-      { name: 'Fine Dhaka', rate: 'Rs. 55 / sq ft installed', note: 'Soft, fine blade and deep green. Popular for front lawns. Needs regular mowing.' },
-      { name: 'Royal Zoysia (Korean)', rate: 'Rs. 75 / sq ft installed', note: 'Very dense, carpet-like and slow growing, so less mowing. Handles light shade better.' }
+      { name: 'American Bermuda', rate: 'Installed, cost set after site visit', note: 'Heat and drought hardy, spreads fast, recovers from foot traffic. Needs full sun.' },
+      { name: 'Fine Dhaka', rate: 'Installed, cost set after site visit', note: 'Soft, fine blade and deep green. Popular for front lawns. Needs regular mowing.' },
+      { name: 'Royal Zoysia (Korean)', rate: 'Installed, cost set after site visit', note: 'Very dense, carpet-like and slow growing, so less mowing. Handles light shade better.' }
     ],
     bestFor: ['New house lawns', 'Replacing a patchy or weedy lawn', 'Farmhouse lawns and event areas', 'Play areas and backyards'],
-    price: 'Indicative installed rates: Bermuda Rs. 45, Dhaka Rs. 55 and Zoysia Rs. 75 per sq ft. The installed rate covers old grass and debris removal, leveling, sweet soil and compost, grass laying, rolling, first deep watering, edging and written aftercare. Final cost depends on soil work and site access, confirmed after the free site visit. Artificial grass is priced separately.',
+    price: 'Installed cost covers old grass and debris removal, leveling, sweet soil and compost, grass laying, rolling, first deep watering, edging and written aftercare. It depends on lawn area, grass type, soil work and site access, and is confirmed in a written quote after the free site visit. Artificial grass is quoted separately.',
     faqs: [
       { q: 'How should I mow and feed a lawn in Lahore summer and monsoon?', a: 'In peak summer, mow higher and less often, and water early so the grass recovers between cuts. Feed when the grass is actively growing, not in the midday heat. In monsoon, skip heavy feeding while the ground is waterlogged, keep drains clear and mow only when the blades are dry. Our lawn care calendar guide lists the month-by-month steps.' },
       { q: 'What are termite and fungus signs in a lawn, and what should I check?', a: 'Look for patches that lift like a loose mat, soft or hollow soil under the turf, and fine soil tunnels or mounds. Fungus shows as rings or patches of discoloured, wet-looking blades, most often in humid monsoon weather. Find the cause before treating, because extra water or fertiliser can make fungus worse. For termite signs near the house, a pest control specialist should inspect first.' },
@@ -86,12 +85,12 @@ export const SERVICES = [
       'Master plan with phasing for large plots',
       'Earthwork, leveling and soil improvement',
       'Main lawn, flower beds and boundary privacy hedges',
-      'Specimen palms and shade trees (date palms from Rs. 18,000 each, installed)',
+      'Specimen palms and shade trees, installed to suit size and access',
       'Pathways, patios, pergolas and BBQ or seating areas',
       'Sprinkler and drip irrigation, landscape lighting, water features'
     ],
     bestFor: ['1 kanal and 2 kanal homes', 'Farmhouses (2 to 8 kanal and above)', 'Weekend houses and event lawns', 'Homes with swimming pools'],
-    price: '1 kanal luxury garden packages start from Rs. 140,000 to 260,000. Farmhouses are quoted after a site visit because scope varies a lot.',
+    price: 'A 1 kanal luxury garden depends on the lawn, palms, beds, pathways and water work chosen. Farmhouses are quoted after a site visit because scope varies a lot.',
     faqs: [
       { q: 'Farmhouse landscaping me kitna waqt lagta hai?', a: 'Scope par depend karta hai. Ek 1 kanal ghar ka garden aam tor par kuch hafton me mukammal ho jata hai. Bari farmhouses ko phases me kiya jata hai, taake har hissa mausam ke hisab se lagaya ja sake.' },
       { q: 'Can you work on a farmhouse outside Lahore?', a: 'Yes. We take projects across Pakistan. For distant sites, the team plans material delivery and stays on site for the build phases.' },
@@ -120,7 +119,7 @@ export const SERVICES = [
       'Gravel and pebble zones for low maintenance'
     ],
     bestFor: ['Front yards and driveways edges', 'Seating and BBQ areas', 'Sloped plots', 'Low-water gardens'],
-    price: 'Priced per square foot or running foot depending on material. Shared as an itemised quote after the site visit.',
+    price: 'Cost depends on the material, the area or running length, base work and drainage. Shared as an itemised quote after the site visit.',
     faqs: [
       { q: 'Garmi me konsa stone thanda rehta hai?', a: 'Halke rang ke natural stones aur textured finish wale pavers dhoop me kam garam hote hain aur phislan bhi kam hoti hai. Glossy aur dark tiles se outdoor me parhez behtar hai.' },
       { q: 'Will paving stop rainwater from draining?', a: 'Not if it is built right. We give every patio and path a slight slope towards beds or drains, and can use permeable gravel or gaps between stepping stones.' }
@@ -148,7 +147,7 @@ export const SERVICES = [
       'Optional seating, swings and outdoor kitchen corners'
     ],
     bestFor: ['Lawn seating areas', 'Rooftop terraces', 'Farmhouse lounges', 'Poolside shade'],
-    price: 'Gazebo and pergola price depends on size, material (treated wood, powder-coated steel or composite), footings and anchoring, roof or shade covering, lighting and fan points, and whether it sits on a rooftop. Quoted after the site visit with drawings.',
+    price: 'Gazebo and pergola cost depends on size, material (treated wood, powder-coated steel or composite), footings and anchoring, roof or shade covering, lighting and fan points, and whether it sits on a rooftop. Quoted after the site visit with drawings.',
     faqs: [
       { q: 'Lakri ki pergola kitne saal chalti hai?', a: 'Treated aur sealed lakri sahi dekh bhal ke saath kai saal chalti hai. Har saal ya do saal baad sealing/polish karwana chahiye. Kam maintenance chahiye to steel ya composite behtar hain.' },
       { q: 'Can a pergola go on a rooftop?', a: 'Yes, if the roof can take the load and the footings do not damage the waterproofing. We check the slab and use base plates rather than drilling through the waterproofing where possible.' }
@@ -168,7 +167,7 @@ export const SERVICES = [
       'Our water features recirculate the same water, so running cost is low. We plan the pump, filter, overflow and lighting so the feature stays clean and easy to look after.'
     ],
     includes: [
-      'Natural boulder rockeries and cascading waterfalls (rockery add-on from Rs. 45,000)',
+      'Natural boulder rockeries and cascading waterfalls',
       'Wall fountains and standalone fountains',
       'Reflecting pools and koi ponds',
       'Recirculating pump, filtration and overflow',
@@ -176,7 +175,7 @@ export const SERVICES = [
       'Planting around the feature'
     ],
     bestFor: ['Lawn centrepieces', 'Entrances and courtyards', 'Farmhouses and resorts', 'Commercial lobbies and plazas'],
-    price: 'Rockery waterfall add-on starts from Rs. 45,000. Larger ponds and fountains are quoted after the site visit.',
+    price: 'Rockery and waterfall cost depends on rock work, pump and size. Larger ponds and fountains are quoted after the site visit.',
     faqs: [
       { q: 'Kya water feature me paani bohat zaya hota hai?', a: 'Nahi. Hamare features recirculating hote hain, yani wohi paani ghoomta rehta hai. Sirf garmi me bukharat (evaporation) ki wajah se kabhi kabhar paani top-up karna parta hai.' },
       { q: 'How do you stop mosquitoes and algae?', a: 'Moving water, a proper filter and some shade keep algae down. In ponds, fish help control mosquito larvae. We also show you a simple cleaning routine.' }
@@ -204,7 +203,7 @@ export const SERVICES = [
       'Maintenance visits to trim and replace plants'
     ],
     bestFor: ['Boundary and facade walls', 'Balconies and small courtyards', 'Office receptions and cafes', 'Hiding service walls'],
-    price: 'Priced per square foot of wall, depending on system and plants. Quoted after the site visit.',
+    price: 'Cost depends on wall area, system and plants. Quoted after the site visit.',
     faqs: [
       { q: 'Kya vertical garden se deewar me seelan aati hai?', a: 'Sahi system me nahi. Hum frame ko deewar se thora hata kar lagate hain aur neeche drainage tray dete hain, is liye paani deewar tak nahi pohanchta.' },
       { q: 'Which plants work on a sunny wall?', a: 'Hardy succulents, ornamental grasses, wandering jew, asparagus fern and some trailing flowering plants handle sun well. Shaded and indoor walls suit pothos, ferns, philodendron and peace lily.' }
@@ -232,7 +231,7 @@ export const SERVICES = [
       'Drip irrigation on a timer'
     ],
     bestFor: ['Flat roofs of homes', 'Apartment terraces and penthouses', 'Restaurant and cafe rooftops', 'Office terraces'],
-    price: 'Modern rooftop packages range from Rs. 65,000 to 150,000 depending on size and finishes. Waterproofing is quoted separately if needed.',
+    price: 'Rooftop cost depends on roof area and load, waterproofing needs, finishes and planters. Waterproofing is quoted separately if needed.',
     faqs: [
       { q: 'Kya rooftop garden se chhat kharab hoti hai?', a: 'Agar waterproofing, drainage aur root barrier sahi lage hon to nahi. Hum planting se pehle flood test karte hain taake koi leak pehle hi pakra jaye.' },
       { q: 'How are load and drainage checked for a rooftop garden?', a: 'We look at the slab, its age and existing cracks, keep heavy planters near beams or columns, use light soil mixes, and keep a clear slope to the roof drains. A structural engineer should confirm heavy features.' },
@@ -261,7 +260,7 @@ export const SERVICES = [
       'Handover training and winter or summer schedule'
     ],
     bestFor: ['Lawns over 5 marla', 'Farmhouses', 'Rooftops and planters', 'Busy families and offices'],
-    price: 'Sprinkler system price depends on lawn area, number of zones, water source and pressure, pump size if needed, pipe length and controller type. The add-on starts from Rs. 35,000 for a standard home lawn; larger systems are quoted by zone count.',
+    price: 'Sprinkler system cost depends on lawn area, number of zones, water source and pressure, pump size if needed, pipe length and controller type. Larger systems are quoted by zone count.',
     faqs: [
       { q: 'Drip behtar hai ya sprinkler?', a: 'Lawn ke liye sprinkler, aur beds, hedges, trees aur gamlon ke liye drip. Zyada tar gardens me dono ka mix best rehta hai. Drip paani kafi bachata hai kyun ke seedha jar tak jata hai.' },
       { q: 'What if water pressure is low?', a: 'We check pressure first. With low pressure, we either add a small booster pump, split the system into more zones, or use more drip, which needs less pressure.' }
@@ -289,7 +288,7 @@ export const SERVICES = [
       'Timers or dusk-to-dawn sensors'
     ],
     bestFor: ['Villa lawns and driveways', 'Farmhouse events', 'Pergolas and seating areas', 'Commercial frontages'],
-    price: 'Lighting add-on starts from Rs. 25,000 for a standard home garden. Larger schemes are quoted by fixture count.',
+    price: 'Lighting cost depends on the number of fixtures, cable run, transformer and controls. Larger schemes are quoted by fixture count.',
     faqs: [
       { q: 'Which cable and fittings are safe for outdoor garden lighting?', a: 'Use fittings rated for outdoor and wet conditions, cable run in conduit or buried at the proper depth, and sealed junction boxes instead of tape joints. Low-voltage wiring is common for garden lights because it is easier to work around safely. Transformers belong in a dry, ventilated place, and the circuit should have proper earth-leakage protection.' },
       { q: 'Kya solar lights kaafi hain?', a: 'Halki decorative lighting ke liye solar theek hai, lekin sardi, smog aur badal me un ki roshni kam ho jati hai. Paths aur steps ke liye wired low-voltage LED zyada reliable hai.' },
