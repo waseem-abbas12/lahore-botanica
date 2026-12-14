@@ -1,5 +1,5 @@
-- [ ] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
-- [ ] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
+- [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
+- [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [ ] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
 - [ ] (TOP) service pages: FAQ "Do you sell plants?" answering only the confirmed fact: turnkey projects, no retail plant sales
 - [ ] (TOP) homepage and city hubs: check title <=65 and description <=160 chars, one H1, and that no ranking or "#1" claim appears
@@ -27,3 +27,9 @@
 - [x] low-maintenance front garden for 10 marla house
 - [x] winter frost protection for plants in Islamabad
 - [x] manual free-listings checklist for owner to submit: seo/backlink-listings.md
+- [ ] /lahore: FAQ "Do you work outside Lahore?" answering only: based in Lahore, projects across Pakistan (link to /islamabad for the Islamabad team)
+- [ ] /islamabad: FAQ "Do you visit the site before quoting?" answering only: free site visit, then itemised quote
+- [ ] /garden-maintenance-lahore: FAQ "Who waters the garden after handover?" answering with the agreed watering and mowing routine from the aftercare step
+- [ ] /rooftop-terrace-gardens-islamabad: FAQ "Can a rooftop garden be built on any roof?" answering with the load and waterproofing checks from the site visit
+- [ ] /landscaping-price-pakistan: FAQ "What does the quote include?" answering with the itemised quote list (soil, grass, plants, hardscape, irrigation)
+- [ ] /contact: FAQ "When can I reach you?" answering with WhatsApp/phone and 8 AM-9 PM daily hours
