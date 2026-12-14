@@ -163,7 +163,7 @@ function hero({ badge, h1a, h1b, lead, list, cta = true }) {
         <h1 class="font-serif-luxury text-3xl sm:text-5xl font-bold text-white leading-tight">${esc(h1a)} <span class="italic font-normal text-terracotta">${esc(h1b)}</span></h1>
         <p class="text-cream-100/80 text-xs sm:text-base max-w-3xl mx-auto leading-relaxed">${lead}</p>
         ${cta ? `<div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-          <a href="#consultation" class="bg-terracotta hover:bg-terracotta-dark text-white font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition shadow-md">Discuss Your Project</a>
+          <a href="#consultation" class="bg-terracotta hover:bg-terracotta-dark text-white font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition shadow-md">Book Free Site Visit</a>
           <a href="${waLink('Hello The Living Garden, I want to discuss a landscaping project')}" target="_blank" rel="noopener" class="btn-whatsapp px-5 py-2.5 rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md"><span>WhatsApp Us</span></a>
         </div>` : ''}
       </div>
@@ -220,7 +220,7 @@ page({
   title: 'Landscaping Services in Lahore & Islamabad | The Living Garden',
   desc: 'All landscaping services by The Living Garden: landscape design, lawn grass, villa and farmhouse gardens, hardscape, pergolas, water features, rooftops, vertical gardens, irrigation, lighting and maintenance.',
   ld: [crumbs([['Home', '/'], ['Services', '/services']]), { '@type': 'ItemList', itemListElement: SERVICES.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/services/${s.slug}`, name: s.name })) }],
-  body: hero({ list: [['Home', '/'], ['Services', '/services']], badge: '🇵🇰 Turnkey Landscaping — Nationwide', h1a: 'Landscaping Services', h1b: 'Under One Roof', lead: 'Design se le kar build aur maintenance tak. Choose a service below, or share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' })
+  body: hero({ list: [['Home', '/'], ['Services', '/services']], badge: '🇵🇰 Turnkey Landscaping — Nationwide', h1a: 'Landscaping Services', h1b: 'Under One Roof', lead: 'Design se le kar build aur maintenance tak. Choose a service below, or book a free site visit and we will plan the complete garden for you.' })
     + wrap(sectionHead('Scope of Work', '12 Services,', 'One Accountable Team', 'Every service can be booked on its own or combined into a turnkey project.') + `
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">${SERVICES.map(s => serviceCard(s)).join('')}
         </div>${linkPills('Popular Searches', TOPICS.map(x => [x.h1a.replace(/^Landscaping in$/, 'Landscaping') + ' ' + x.h1b, '/' + x.slug]))}${cityPills()}`)
@@ -265,7 +265,7 @@ for (const s of SERVICES) {
 }
 
 function processSteps() {
-  const steps = [['Project discussion', 'Measurements, soil, sun and water check.'], ['Design plan', 'Layout and plant palette.'], ['Build', 'Soil, irrigation, hardscape, planting and lighting.'], ['Handover & care', 'Walkthrough, care guide and maintenance options.']];
+  const steps = [['Free site visit', 'Measurements, soil, sun and water check.'], ['Design plan', 'Layout and plant palette.'], ['Build', 'Soil, irrigation, hardscape, planting and lighting.'], ['Handover & care', 'Walkthrough, care guide and maintenance options.']];
   return `
         <div class="mt-10">
           <h2 class="font-serif-luxury text-xl sm:text-2xl font-bold text-forest-900 text-center mb-6">Our <span class="italic font-normal text-terracotta">4-Step Process</span></h2>
@@ -287,9 +287,9 @@ for (const c of CITY_SERVICE_CITIES) for (const ss of CITY_SERVICE_SLUGS) {
   const local = LOCAL_PAGES[`${ss}-${c}`];
   const short = shortName(ss);
   const title = `${short} in ${city.name} | ${BRAND}`;
-  const desc = local ? local.desc : `${s.name} in ${city.name} by ${BRAND}. Call or WhatsApp +92 309 4720705 to discuss your project.`;
+  const desc = local ? local.desc : `${s.name} in ${city.name} by ${BRAND}. Free site visit. Call or WhatsApp +92 309 4720705 to discuss your project.`;
   const faqs = local ? local.faqs : [
-    { q: `Do you provide ${short.toLowerCase()} in ${city.name}?`, a: `Yes. ${BRAND} provides ${s.name.toLowerCase()} in ${city.name}, including ${ang.areas}. Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.` },
+    { q: `Do you provide ${short.toLowerCase()} in ${city.name}?`, a: `Yes. ${BRAND} provides ${s.name.toLowerCase()} in ${city.name}, including ${ang.areas}. Book a free site visit to get a plan and a written scope.` },
     { q: `What should I keep in mind for ${city.name}'s climate?`, a: ang.challenge + ' ' + ang.water },
     ...s.faqs.slice(0, 2)
   ];
@@ -378,7 +378,7 @@ for (const g of GUIDES) {
         <h2 class="font-serif-luxury text-xl sm:text-2xl font-bold text-forest-900 mt-8 mb-3">${esc(sec.h)}</h2>
         ${(sec.p || []).map(p => `<p class="text-sm sm:text-base text-charcoal-700 leading-relaxed mb-3">${esc(p)}</p>`).join('')}
         ${sec.list ? ticks(sec.list) : ''}`).join('')}
-        <div class="mt-10 bg-forest-900 text-cream-50 rounded-3xl p-5 sm:p-7 text-center"><h2 class="font-serif-luxury text-xl sm:text-2xl font-bold text-white">Want This Done <span class="italic font-normal text-terracotta">Professionally?</span></h2><p class="text-xs sm:text-sm text-cream-100/80 mt-2">Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your garden.</p><a href="#consultation" class="inline-block mt-4 bg-terracotta hover:bg-terracotta-dark text-white font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition">Discuss Your Project</a></div>
+        <div class="mt-10 bg-forest-900 text-cream-50 rounded-3xl p-5 sm:p-7 text-center"><h2 class="font-serif-luxury text-xl sm:text-2xl font-bold text-white">Want This Done <span class="italic font-normal text-terracotta">Professionally?</span></h2><p class="text-xs sm:text-sm text-cream-100/80 mt-2">Book a free site visit and get a plan and a written scope for your garden.</p><a href="#consultation" class="inline-block mt-4 bg-terracotta hover:bg-terracotta-dark text-white font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition">Book Free Site Visit</a></div>
       </div>
     </article>`
       + faqBlock(g.faqs)
@@ -398,10 +398,10 @@ page({ url: '/faq', active: 'faq', priority: 0.8,
 
 // /contact
 page({ url: '/contact', priority: 0.8,
-  title: 'Contact The Living Garden | Discuss Your Project',
-  desc: 'Contact The Living Garden for landscaping in Lahore and across Pakistan. Call or WhatsApp +92 309 4720705 to discuss your project.',
+  title: 'Contact The Living Garden | Book a Free Landscaping Site Visit',
+  desc: 'Contact The Living Garden for landscaping in Lahore and across Pakistan. Call or WhatsApp, or book a free site visit online.',
   ld: [crumbs([['Home', '/'], ['Contact', '/contact']]), { '@type': 'ContactPage', url: SITE + '/contact', about: { '@id': SITE + '/#business' } }],
-  body: hero({ list: [['Home', '/'], ['Contact', '/contact']], badge: '📞 Discuss Your Project', h1a: 'Let\'s Plan', h1b: 'Your Garden', lead: 'Call, WhatsApp ya neeche form bharein. Ask us to discuss your project.' })
+  body: hero({ list: [['Home', '/'], ['Contact', '/contact']], badge: '📞 Free Site Visit', h1a: 'Let\'s Plan', h1b: 'Your Garden', lead: 'Call, WhatsApp ya neeche form bharein. Ask us to arrange a free site visit.' })
     + wrap(`
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-5xl mx-auto">
           <a href="tel:${PHONE}" class="card-elevation bg-white rounded-2xl border border-cream-200 p-6 text-center hover:shadow-xl transition"><div class="text-2xl">📞</div><div class="font-serif-luxury text-lg font-bold text-forest-900 mt-2">Call Us</div><div class="text-sm text-charcoal-700 mt-1 font-semibold" data-setting-phone>+92 309 4720705</div></a>
@@ -446,7 +446,7 @@ for (const t of TOPICS) {
             <tbody>${t.table.rows.map((r, i) => `<tr class="${i % 2 ? 'bg-cream-50' : 'bg-white'} border-t border-cream-200">${r.map((c, j) => `<td class="px-3 sm:px-4 py-2.5 ${j === 1 ? 'font-bold text-terracotta-dark whitespace-nowrap' : 'text-charcoal-700'}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>
           </table>
         </div>
-        <p class="text-[11px] text-charcoal-500 -mt-5 mb-8">Cost depends on the factors shown. The agreed scope is the final reference.</p>` : '';
+        <p class="text-[11px] text-charcoal-500 -mt-5 mb-8">Cost depends on the factors shown. The agreed scope is confirmed after a free site visit.</p>` : '';
   const ld = [crumbs(trail), faqLd(t.faqs),
     { '@type': 'Service', name: t.h1a + ' ' + t.h1b, description: t.desc, provider: { '@id': SITE + '/#business' }, url: SITE + url,
       areaServed: city ? { '@type': 'City', name: city.name } : { '@type': 'Country', name: 'Pakistan' } }];
@@ -506,7 +506,7 @@ Key facts:
 - Services: landscape design, lawn grass installation, villa and farmhouse landscaping, hardscape and paving, pergolas and gazebos, water features, vertical gardens, rooftop gardens, irrigation and sprinklers, landscape lighting, garden maintenance, commercial and society landscaping.
 - Cost depends on scope (plot size, soil work, grass type, hardscape, irrigation, lighting). Farmhouse and commercial cost depends on scope and area.
 - Installed grass cost depends on grass type, lawn area and soil preparation.
-- Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project. Contact: phone/WhatsApp ${PHONE}. Office hours 7 days, 8 AM-9 PM.
+- Book a free site visit: share your location and requirements on WhatsApp or call +92 309 4720705. Contact: phone/WhatsApp ${PHONE}. Office hours 7 days, 8 AM-9 PM.
 - Trust pages: [About](${SITE}/about), [Contact](${SITE}/contact), [Privacy Policy](${SITE}/privacy).
 
 ## Services

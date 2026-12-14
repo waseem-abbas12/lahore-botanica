@@ -448,7 +448,7 @@ function navigateToPage(pageId, updateHash = true) {
 
 }
 
-// Opens the home page and scrolls to the contact form
+// Opens the home page and scrolls to the free site visit form
 function goToConsultation() {
   const form = document.getElementById('lead-form-page');
   if (!form) { window.location.href = '/#consultation'; return; }

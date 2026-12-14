@@ -7,7 +7,7 @@ export const TOPICS = [
     title: 'Landscaping Cost in Pakistan 2026 | What Affects Cost',
     desc: 'Landscaping cost in Pakistan: what sets the cost of lawns, grass, rooftops, sprinklers, lighting and rockeries, and how the scope is agreed for each project.',
     badge: '💰 Cost Guide 2026', h1a: 'Landscaping Cost', h1b: 'in Pakistan (2026)',
-    lead: 'Garden banwane me kitna kharcha aata hai? Yahan dekhein ke cost kin cheezon par depend karta hai: lawn, grass, chhat, paani aur raushni. Final cost project ke scope ke hisab se tay hota hai.',
+    lead: 'Garden banwane me kitna kharcha aata hai? Yahan dekhein ke cost kin cheezon par depend karta hai: lawn, grass, chhat, paani aur raushni. Final cost free site visit ke baad milta hai.',
     image: 'images/projects/villa-landscaping.jpg',
     table: { head: ['Item', 'What sets the cost', 'Notes'], rows: [
       ['5 to 10 marla front lawn', 'Area, soil work, grass', 'Soil prep, grass, basic beds'],
@@ -30,7 +30,7 @@ export const TOPICS = [
     faqs: [
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
-      { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
+      { q: 'Is the site visit free?', a: 'Yes. The first site visit and consultation are free, and you get a written scope afterwards.' }
     ],
     services: ['lawn-grass-installation', 'villa-farmhouse-landscaping', 'landscape-design']
   },
@@ -145,7 +145,7 @@ export const TOPICS = [
   {
     slug: 'landscaping-dha-lahore', kw: 'landscaping DHA Lahore / lawn design DHA / garden DHA Phase 6', city: 'lahore',
     title: 'Landscaping in DHA Lahore | Lawns & Gardens for Phase 1–9, Prism & Raya',
-    desc: 'Landscaping in DHA Lahore for 5 marla to 2 kanal homes in Phase 1–9, Prism and Raya: front lawns, back gardens, rooftops, sprinklers and lighting. Project discussion.',
+    desc: 'Landscaping in DHA Lahore for 5 marla to 2 kanal homes in Phase 1–9, Prism and Raya: front lawns, back gardens, rooftops, sprinklers and lighting. Free site visit.',
     badge: '📍 DHA Lahore', h1a: 'Landscaping in', h1b: 'DHA Lahore',
     lead: 'DHA Phase 1 se 9, Prism aur Raya ke gharon ke liye front lawn, back garden, rooftop aur boundary greening, DHA ke design ke mutabiq.',
     image: 'images/projects/villa-landscaping.jpg',
@@ -372,7 +372,7 @@ export const TOPICS = [
     title: "Gazebo & Pergola Cost in Pakistan | What Decides the Cost",
     desc: "What decides gazebo and pergola price in Pakistan: size, wood or steel, roofing, foundation and site. How the cost is worked out in Lahore and Islamabad.",
     badge: "🏡 Cost Guide", h1a: "Gazebo & Pergola", h1b: "Cost Guide",
-    lead: "Gazebo ya pergola ki koi ek fixed price nahi hoti: size, material, chhat aur foundation se rate banta hai. Cost project ke scope ke hisab se tay hota hai.",
+    lead: "Gazebo ya pergola ki koi ek fixed price nahi hoti: size, material, chhat aur foundation se rate banta hai. Free site visit ke baad scope tay hota hai.",
     image: "images/projects/pergola-gazebo.jpg",
     sections: [{"h": "Pergola or gazebo?", "p": ["Pergola ki chhat khuli slats wali hoti hai aur halka saya deti hai. Gazebo ki poori chhat hoti hai aur barish me bhi baitha ja sakta hai, is liye aam tor par us par material zyada lagta hai."]}, {"h": "What changes the price", "list": ["Size and height", "Steel, treated wood or a mix", "Roof type: slats, sheet, shingles or fabric", "Foundation on soil, paving or rooftop", "Lighting, fans, seating and paint finish"]}, {"h": "Before you order", "list": ["Ask for a drawing with sizes", "Check the steel gauge or wood type in writing", "Ask how posts are anchored", "Plan wiring before the floor is finished"]}],
     faqs: [{"q": "Lakri ya steel, kaun sa behtar?", "a": "Steel kam maintenance mangta hai; lakri garam aur qudrati lagti hai lekin waqtan fa waqtan polish ya treatment chahiye."}, {"q": "Can a pergola go on a rooftop?", "a": "Yes, after checking the slab load and waterproofing. Anchoring must not break the waterproof layer."}],
@@ -381,7 +381,7 @@ export const TOPICS = [
   {
     slug: "landscaping-johar-town-wapda-town-lahore", kw: "landscaping Johar Town / Wapda Town Lahore", city: 'lahore',
     title: "Landscaping in Johar Town & Wapda Town Lahore",
-    desc: "Landscaping in Johar Town and Wapda Town, Lahore: small-lawn design, rooftop gardens, sprinklers, vertical greenery and garden maintenance. Project discussion.",
+    desc: "Landscaping in Johar Town and Wapda Town, Lahore: small-lawn design, rooftop gardens, sprinklers, vertical greenery and garden maintenance. Free site visit.",
     badge: "📍 Johar Town & Wapda Town", h1a: "Landscaping in", h1b: "Johar Town Lahore",
     lead: "Johar Town aur Wapda Town ke 5 se 10 marla gharon ke liye chhote lawn, rooftop aur boundary wall greenery jo kam jagah me achi lage.",
     image: "images/projects/carpet-grass-turf.jpg",
@@ -392,7 +392,7 @@ export const TOPICS = [
   {
     slug: "landscaping-f-e-sectors-islamabad", kw: "landscaping F-6 F-7 F-10 F-11 E-11 Islamabad", city: 'islamabad',
     title: "Landscaping in F & E Sectors Islamabad | Lawns and Terraces",
-    desc: "Landscaping in Islamabad F and E sectors: lawn renovation, drainage, terraces, winter-hardy planting, rooftop gardens and maintenance. Project discussion.",
+    desc: "Landscaping in Islamabad F and E sectors: lawn renovation, drainage, terraces, winter-hardy planting, rooftop gardens and maintenance. Free site visit.",
     badge: "📍 F & E Sectors", h1a: "Landscaping in", h1b: "F and E Sectors Islamabad",
     lead: "F-6, F-7, F-8, F-10, F-11 aur E-11 ke gharon ke liye lawn ki nayi shakl, drainage aur aise paude jo barish aur sardi dono jhel sakein.",
     image: "images/projects/villa-landscaping.jpg",

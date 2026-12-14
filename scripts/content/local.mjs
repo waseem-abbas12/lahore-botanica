@@ -17,7 +17,7 @@ export const LOCAL_PAGES = {
     ]
   },
   'lawn-grass-installation-islamabad': {
-    desc: 'Lawn grass in Islamabad: clay and stony soil preparation, slope drainage, spring laying and winter dormancy care. Project discussion.',
+    desc: 'Lawn grass in Islamabad: clay and stony soil preparation, slope drainage, spring laying and winter dormancy care. Free site visit.',
     lead: 'Islamabad me lawn ko barish ka bahao aur sardi ka kora, dono jhelne parte hain.',
     facts: [['Laying window', 'March to April; monsoon-end also works if roots have time before frost'], ['Cold behaviour', 'Warm-season grasses turn brown in winter and green up in spring'], ['Main risk', 'Slopes washing out and water trapped over clay']],
     sections: [
@@ -77,7 +77,7 @@ export const LOCAL_PAGES = {
     ]
   },
   'rooftop-terrace-gardens-islamabad': {
-    desc: 'Rooftop and terrace gardens in Islamabad: waterproofing, rain drainage, wind-stable planters and frost-tolerant plants. Project discussion.',
+    desc: 'Rooftop and terrace gardens in Islamabad: waterproofing, rain drainage, wind-stable planters and frost-tolerant plants. Free site visit.',
     lead: 'Islamabad ki chhat par tez barish, hawa aur sardi teeno ka hisab rakhna parta hai.',
     facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; cost depends on scope'], ['Watch for', 'Blocked outlets in heavy rain and frost on exposed pots'], ['Hardy picks', 'Rosemary, dwarf conifers, ornamental grasses, winter pansies']],
     sections: [

@@ -1,4 +1,5 @@
 // Service pages for The Living Garden. Costs depend on the scope and area.
+// everything else is quoted after a free site visit.
 export const SERVICES = [
   {
     slug: 'landscape-design',
@@ -7,7 +8,7 @@ export const SERVICES = [
     tag: 'Design Studio',
     image: 'images/projects/zen-japanese-garden.jpg',
     metaTitle: 'Landscape Design & 3D Garden Planning in Pakistan | The Living Garden',
-    metaDesc: 'Professional landscape design in Pakistan: site survey, zoning, planting plans, hardscape layout and 3D visuals for homes, farmhouses and commercial sites. Project discussion.',
+    metaDesc: 'Professional landscape design in Pakistan: site survey, zoning, planting plans, hardscape layout and 3D visuals for homes, farmhouses and commercial sites. Free site visit.',
     intro: [
       'Har acha garden ek ache plan se shuru hota hai. Our design team visits the site, measures it, checks sun direction, soil, drainage and water source, and then turns your wish-list into a clear landscape master plan.',
       'You see the layout, the plant palette and the hardscape in a 3D view first, so changes happen on screen and not after the concrete has set. The same drawings guide our build team, which keeps cost and scope under control.'
@@ -56,7 +57,7 @@ export const SERVICES = [
       { name: 'Royal Zoysia (Korean)', rate: 'Installed, cost depends on scope and area', note: 'Very dense, carpet-like and slow growing, so less mowing. Handles light shade better.' }
     ],
     bestFor: ['New house lawns', 'Replacing a patchy or weedy lawn', 'Farmhouse lawns and event areas', 'Play areas and backyards'],
-    price: 'Installed cost covers old grass and debris removal, leveling, sweet soil and compost, grass laying, rolling, first deep watering and edging. It depends on lawn area, grass type, soil work and site access, and is confirmed once we agree on your project. Artificial grass is scoped separately.',
+    price: 'Installed cost covers old grass and debris removal, leveling, sweet soil and compost, grass laying, rolling, first deep watering and edging. It depends on lawn area, grass type, soil work and site access, and is confirmed after a free site visit. Artificial grass is scoped separately.',
     faqs: [
       { q: 'How should I mow and feed a lawn in Lahore summer and monsoon?', a: 'In peak summer, mow higher and less often, and water early so the grass recovers between cuts. Feed when the grass is actively growing, not in the midday heat. In monsoon, skip heavy feeding while the ground is waterlogged, keep drains clear and mow only when the blades are dry. Our lawn care calendar guide lists the month-by-month steps.' },
       { q: 'What are termite and fungus signs in a lawn, and what should I check?', a: 'Look for patches that lift like a loose mat, soft or hollow soil under the turf, and fine soil tunnels or mounds. Fungus shows as rings or patches of discoloured, wet-looking blades, most often in humid monsoon weather. Find the cause before treating, because extra water or fertiliser can make fungus worse. For termite signs near the house, a pest control specialist should inspect first.' },
@@ -217,7 +218,7 @@ export const SERVICES = [
     tag: 'Rooftop',
     image: 'images/projects/rooftop-terrace.jpg',
     metaTitle: 'Rooftop Garden Design in Pakistan | Waterproof Terrace Gardens',
-    metaDesc: 'Rooftop and terrace garden design in Pakistan with waterproofing, drainage, lightweight soil, planters, pergolas and drip irrigation. Project discussion.',
+    metaDesc: 'Rooftop and terrace garden design in Pakistan with waterproofing, drainage, lightweight soil, planters, pergolas and drip irrigation. Free site visit.',
     intro: [
       'Chhat par garden ka sab se bara dar seelan (seepage) hai. A rooftop garden is safe only when waterproofing, drainage and load are planned first, and plants come last.',
       'We check the slab, add or test waterproofing, lay drainage and protection layers, and use lightweight soil mixes and raised planters so the roof stays dry and the garden stays green.'
