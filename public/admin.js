@@ -21,7 +21,7 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = v => String(v === null || v === undefined ? '' : v)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-  const rs = n => `Rs. ${Number(n || 0).toLocaleString('en-PK')}`;
+  const rs = n => Number(n || 0).toLocaleString('en-PK');
   const fmtDate = d => {
     if (!d) return '';
     const dt = new Date(d);

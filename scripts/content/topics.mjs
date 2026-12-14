@@ -1,58 +1,58 @@
-// Keyword landing pages (Muzzayan-style): price pages, area pages, farmhouse pages, niche services.
+// Keyword landing pages (Muzzayan-style): cost pages, area pages, farmhouse pages, niche services.
 // Target keyword noted per page. Claims stay general: we "serve" areas, no invented project counts.
 export const TOPICS = [
-  // ---------- PRICE KEYWORDS ----------
+  // ---------- COST KEYWORDS ----------
   {
-    slug: 'landscaping-price-pakistan', kw: 'landscaping price in Pakistan / landscaping rates per sq ft',
-    title: 'Landscaping Price in Pakistan 2026 | Rates per Sq Ft & Packages',
-    desc: 'Landscaping price in Pakistan: lawn rates per sq ft, 5 marla to 1 kanal packages, rooftop, sprinkler, lighting and rockery costs. Indicative 2026 rates from The Living Garden.',
-    badge: '💰 Rate List 2026', h1a: 'Landscaping Price', h1b: 'in Pakistan (2026)',
-    lead: 'Garden banwane me kitna kharcha aata hai? Yahan hamare indicative rates hain: per sq ft, package aur add-on. Final rate free site visit ke baad milta hai.',
+    slug: 'landscaping-price-pakistan', kw: 'landscaping price in Pakistan / landscaping cost guide',
+    title: 'Landscaping Cost in Pakistan 2026 | What Affects Cost',
+    desc: 'Landscaping cost in Pakistan: what sets the cost of lawns, grass, rooftops, sprinklers, lighting and rockeries, and how the scope is agreed for each project.',
+    badge: '💰 Cost Guide 2026', h1a: 'Landscaping Cost', h1b: 'in Pakistan (2026)',
+    lead: 'Garden banwane me kitna kharcha aata hai? Yahan dekhein ke cost kin cheezon par depend karta hai: lawn, grass, chhat, paani aur raushni. Final cost project ke scope ke hisab se tay hota hai.',
     image: 'images/projects/villa-landscaping.jpg',
-    table: { head: ['Item', 'Indicative price', 'Notes'], rows: [
-      ['5 to 10 marla front lawn', 'Rs. 45,000 – 85,000', 'Soil prep, grass, basic beds'],
-      ['1 kanal luxury garden', 'Rs. 140,000 – 260,000', 'Lawn, palms, beds, pathway'],
-      ['Modern rooftop garden', 'Rs. 65,000 – 150,000', 'Waterproofing quoted separately'],
-      ['American Bermuda grass', 'Rs. 45 / sq ft', 'Installed, with standard soil prep'],
-      ['Fine Dhaka grass', 'Rs. 55 / sq ft', 'Installed, with standard soil prep'],
-      ['Royal Zoysia (Korean) grass', 'Rs. 75 / sq ft', 'Installed, with standard soil prep'],
-      ['Date palm (installed)', 'From Rs. 18,000 each', 'Size decides price'],
-      ['Automatic sprinkler system', 'From Rs. 35,000', 'Standard home lawn'],
-      ['Garden lighting set', 'From Rs. 25,000', 'Warm LED, weatherproof'],
-      ['Rockery waterfall', 'From Rs. 45,000', 'Recirculating pump'],
-      ['Farmhouse (2–8 kanal+)', 'Custom quote', 'After site visit']
+    table: { head: ['Item', 'What sets the cost', 'Notes'], rows: [
+      ['5 to 10 marla front lawn', 'Area, soil work, grass', 'Soil prep, grass, basic beds'],
+      ['1 kanal luxury garden', 'Lawn, palms, hardscape, water', 'Lawn, palms, beds, pathway'],
+      ['Modern rooftop garden', 'Roof load, waterproofing', 'Waterproofing scoped separately'],
+      ['American Bermuda grass', 'Area and soil preparation', 'Installed, with standard soil prep'],
+      ['Fine Dhaka grass', 'Area and soil preparation', 'Installed, with standard soil prep'],
+      ['Royal Zoysia (Korean) grass', 'Area and soil preparation', 'Installed, with standard soil prep'],
+      ['Date palm (installed)', 'Palm size and access', 'Size decides the cost'],
+      ['Automatic sprinkler system', 'Zones, pump, pipe run', 'Standard home lawn'],
+      ['Garden lighting set', 'Fixtures and cable run', 'Warm LED, weatherproof'],
+      ['Rockery waterfall', 'Rock work and pump size', 'Recirculating pump'],
+      ['Farmhouse (2–8 kanal+)', 'Custom scope', 'After site visit']
     ]},
     sections: [
-      { h: 'Supply-only vs installed rates', p: ['Market me grass ke jo rates (Rs. 8 se 25 per sq ft) nazar aate hain woh aam tor par sirf grass ki supply ke hote hain. Our rates are installed rates: old soil and debris removal, sweet soil and compost layer, leveling, laying, rolling and first watering are included. Always compare like with like.'] },
+      { h: 'Supply-only vs installed work', p: ['Market me grass ki supply aur installed kaam ka scope alag hota hai. Online listings aksar sirf grass ki supply dikhati hain. Our scope is for installed work: old soil and debris removal, sweet soil and compost layer, leveling, laying, rolling and first watering are included. Always compare like with like.'] },
       { h: 'What changes the price', list: ['Condition of the plot: construction debris or rubble adds cost', 'How much new sweet soil (bhal mitti) is needed', 'Grass type and lawn area', 'Hardscape: stone paths, patios, pergolas', 'Irrigation, lighting and water features', 'Mature vs young plants', 'Access: rooftops and narrow lanes need more labour', 'Distance from Lahore for out-of-city projects'] },
-      { h: 'How to keep cost under control', list: ['Get one master plan, then build in phases', 'Lay sprinkler pipes before the grass', 'Spend on soil and leveling, save on decorative extras first', 'Use hardy local plants and young hedges', 'Ask for an itemised quote, not a lump sum'] }
+      { h: 'How to keep cost under control', list: ['Get one master plan, then build in phases', 'Lay sprinkler pipes before the grass', 'Spend on soil and leveling, save on decorative extras first', 'Use hardy local plants and young hedges', 'Ask for a clear scope, not a lump sum'] }
     ],
     faqs: [
-      { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'The Living Garden ke 1 kanal luxury garden packages Rs. 140,000 se 260,000 tak hain. Asal rate mitti ki halat, grass type aur hardscape par depend karta hai.' },
-      { q: 'What is the landscaping rate per square foot in Pakistan?', a: 'For lawns, our indicative installed rates are Rs. 45 (Bermuda), Rs. 55 (Dhaka) and Rs. 75 (Zoysia) per sq ft. Complete gardens with hardscape are priced as a package or itemised quote.' },
-      { q: 'Is the site visit free?', a: 'Yes. The first site visit and consultation are free, and you get an itemised quotation afterwards.' }
+      { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
+      { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
+      { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
     ],
     services: ['lawn-grass-installation', 'villa-farmhouse-landscaping', 'landscape-design']
   },
   {
     slug: 'lawn-grass-price-pakistan', kw: 'grass price in Pakistan / American grass price / Korean grass price',
-    title: 'Lawn Grass Price in Pakistan | American, Dhaka & Korean Grass per Sq Ft',
-    desc: 'Lawn grass price in Pakistan per square foot: American (Bermuda), Fine Dhaka and Korean (Zoysia) grass, supply-only vs installed rates, and how to choose.',
-    badge: '🌱 Grass Rate Guide', h1a: 'Lawn Grass Price', h1b: 'in Pakistan per Sq Ft',
-    lead: 'American, Dhaka ya Korean grass: kis ka kya rate hai, supply aur installation me kya farq hai, aur aap ke lawn ke liye konsi theek hai.',
+    title: 'Lawn Grass Cost in Pakistan | American, Dhaka & Korean Grass',
+    desc: 'Lawn grass cost in Pakistan: American (Bermuda), Fine Dhaka and Korean (Zoysia) grass compared, supply-only vs installed work, and how to choose.',
+    badge: '🌱 Grass Guide', h1a: 'Lawn Grass Cost', h1b: 'in Pakistan',
+    lead: 'American, Dhaka ya Korean grass: kaun si grass kis kaam ki hai, supply aur installation me kya farq hai, aur aap ke lawn ke liye konsi theek hai.',
     image: 'images/projects/carpet-grass-turf.jpg',
-    table: { head: ['Grass', 'Installed rate (The Living Garden)', 'Best for'], rows: [
-      ['American Bermuda', 'Rs. 45 / sq ft', 'Full sun, heavy use, farmhouses'],
-      ['Fine Dhaka', 'Rs. 55 / sq ft', 'Soft formal front lawns'],
-      ['Royal Zoysia (Korean)', 'Rs. 75 / sq ft', 'Dense carpet, less mowing, light shade']
+    table: { head: ['Grass', 'Installed scope (The Living Garden)', 'Best for'], rows: [
+      ['American Bermuda', 'Installed, cost set by lawn area', 'Full sun, heavy use, farmhouses'],
+      ['Fine Dhaka', 'Installed, cost set by lawn area', 'Soft formal front lawns'],
+      ['Royal Zoysia (Korean)', 'Installed, cost set by lawn area', 'Dense carpet, less mowing, light shade']
     ]},
     sections: [
-      { h: 'Why installed prices are higher than market grass rates', p: ['Property portals list supply-only grass prices that are much lower, for example Korean grass at around Rs. 15–20 and Fine Dhaka at around Rs. 8–10 per sq ft, and American grass at around Rs. 20–25 per sq ft. Installed rates also cover removing old soil and debris, adding sweet soil and compost, leveling with a drainage slope, laying, rolling and first watering. Bad soil prep is the main reason new lawns fail.'] },
+      { h: 'Why installed work costs more than grass supply', p: ['Property portals list supply-only grass prices, which cover the grass alone and are usually much lower. Installed work also covers removing old soil and debris, adding sweet soil and compost, leveling with a drainage slope, laying, rolling and first watering. Bad soil prep is the main reason new lawns fail.'] },
       { h: 'Which grass should you buy?', list: ['Full sun and kids or pets: American Bermuda', 'Neat front lawn with regular mowing: Fine Dhaka', 'Light shade or low mowing: Korean (Zoysia)', 'Salty water near the coast (Karachi): Paspalum or salt-tolerant Bermuda', 'Deep shade: ground covers or paving instead of grass'] },
       { h: 'Best time to lay grass', p: ['Late February to April and late summer to early autumn are the best windows. Grass laid in peak winter roots slowly because warm-season grasses go dormant.'] }
     ],
     faqs: [
-      { q: 'Korean grass ka rate kya hai?', a: 'Market me Korean (Zoysia) grass ki supply aam tor par Rs. 15–20 per sq ft ke qareeb milti hai. Hamara installed rate, mitti ki tayyari samet, taqreeban Rs. 75 per sq ft hai.' },
+      { q: 'Korean grass ka kharcha kitna hai?', a: 'Market me Korean (Zoysia) grass aksar sirf supply ke taur par bikti hai, jis me installation shamil nahi hota. Hamara installed cost mitti ki tayyari, lawn ke area aur leveling par depend karta hai.' },
       { q: 'Which grass is cheapest to maintain?', a: 'Once established, Zoysia needs the least mowing. Bermuda is the toughest under heat and foot traffic but needs frequent mowing in summer.' }
     ],
     sources: [['Graana: Lawn grass in Pakistan', 'https://graana.com/blog/lawn-grass'], ['Zameen: Types of lawn grass in Pakistan', 'https://www.zameen.com/blog/types-lawn-grass-pakistan.html']],
@@ -62,7 +62,7 @@ export const TOPICS = [
   // ---------- NICHE SERVICE KEYWORDS ----------
   {
     slug: 'artificial-grass-installation', kw: 'artificial grass Lahore / artificial grass price Pakistan / rooftop artificial grass',
-    title: 'Artificial Grass in Lahore: Price Factors & Installation',
+    title: 'Artificial Grass in Lahore: Cost Factors & Installation',
     desc: 'Artificial grass installation in Lahore, Islamabad, Karachi and across Pakistan for rooftops, balconies, play areas and shaded lawns, with proper base, drainage and edging.',
     badge: '🟩 Artificial Turf', h1a: 'Artificial Grass', h1b: 'Installation',
     lead: 'Jahan asli grass nahi lag sakti (chhat, balcony, ghani chhaon, kam paani) wahan artificial grass behtar option hai. Hum sahi base aur drainage ke saath lagate hain.',
@@ -75,9 +75,9 @@ export const TOPICS = [
       { h: 'What decides the price in Lahore and Islamabad', list: ['Total area and shape, including cut-outs and corners', 'Base work: clean soil with compacted crush, or protecting an existing roof', 'Turf quality: pile height, density and UV stability', 'Infill, edging and joins', 'Drainage slope and how materials reach the roof or upper floor', 'Site visit to measure, because every site is different'] }
     ],
     faqs: [
-      { q: 'Artificial grass ka rate kya hai?', a: 'Rate quality (pile height, density, UV protection) aur area par depend karta hai. Karachi me listed supply rates kuch suppliers ke paas Rs. 50–60 per sq ft se shuru hote hain; installation aur base ka kaam alag hota hai. Hum site dekh kar itemised quote dete hain.' },
+      { q: 'Artificial grass ka kharcha kis par depend karta hai?', a: 'Quality (pile height, density, UV protection) aur area par depend karta hai. Supplier ki listed rate aksar sirf turf ki supply hoti hai; installation aur base ka kaam alag hota hai. Hum aapke location aur requirements ke hisab se scope tay karte hain.' },
       { q: 'Does artificial grass get hot?', a: 'Yes, it can get hot in direct summer sun. Lighter colours, shade from pergolas and a quick water spray help. This is why we prefer real grass for big sunny lawns.' },
-      { q: 'Lahore aur Islamabad me artificial grass ka rate kis par depend karta hai?', a: 'Area, base ka kaam (zameen ya chhat), turf ki quality (pile height, density, UV), infill, edging aur site tak saman pahunchne ka access sab rate ko asar karte hain. Hum site visit ke baad itemised quote dete hain, taake aap ko pehle se pata ho ke paisa kis kaam par lag raha hai.' }
+      { q: 'Lahore aur Islamabad me artificial grass ka cost kis par depend karta hai?', a: 'Area, base ka kaam (zameen ya chhat), turf ki quality (pile height, density, UV), infill, edging aur site tak saman pahunchne ka access sab rate ko asar karte hain. Hum scope saaf karte hain, taake aap ko pata ho ke paisa kis kaam par lag raha hai.' }
     ],
     sources: [['Graana: Artificial grass in Karachi', 'https://www.graana.com/blog/premium-artificial-grass-in-karachi-elevate-your-space/']],
     services: ['rooftop-terrace-gardens', 'pergolas-gazebos', 'lawn-grass-installation']
@@ -95,7 +95,7 @@ export const TOPICS = [
       { h: 'Why a managed service beats a casual mali', p: ['Ek team calendar ke hisab se kaam karti hai: kab khaad deni hai, kab scarify karna hai, garmi aur sardi me paani kaise badalna hai. You get consistent results and one number to call.'] }
     ],
     faqs: [
-      { q: 'Mali service ka monthly kharcha kitna hai?', a: 'Garden ke size aur visits ki tadaad par depend karta hai. Site visit ke baad fixed monthly plan diya jata hai.' },
+      { q: 'Mali service ka monthly kharcha kitna hai?', a: 'Garden ke size aur visits ki tadaad par depend karta hai. Monthly plan aapki zaroorat ke hisab se diya jata hai.' },
       { q: 'Do you bring your own tools and mowers?', a: 'Yes. The team brings mowers, trimmers and tools. Fertiliser and plant replacements are charged as agreed in the plan.' }
     ],
     services: ['garden-maintenance', 'irrigation-sprinkler-systems', 'lawn-grass-installation']
@@ -145,7 +145,7 @@ export const TOPICS = [
   {
     slug: 'landscaping-dha-lahore', kw: 'landscaping DHA Lahore / lawn design DHA / garden DHA Phase 6', city: 'lahore',
     title: 'Landscaping in DHA Lahore | Lawns & Gardens for Phase 1–9, Prism & Raya',
-    desc: 'Landscaping in DHA Lahore for 5 marla to 2 kanal homes in Phase 1–9, Prism and Raya: front lawns, back gardens, rooftops, sprinklers and lighting. Free site visit.',
+    desc: 'Landscaping in DHA Lahore for 5 marla to 2 kanal homes in Phase 1–9, Prism and Raya: front lawns, back gardens, rooftops, sprinklers and lighting. Project discussion.',
     badge: '📍 DHA Lahore', h1a: 'Landscaping in', h1b: 'DHA Lahore',
     lead: 'DHA Phase 1 se 9, Prism aur Raya ke gharon ke liye front lawn, back garden, rooftop aur boundary greening, DHA ke design ke mutabiq.',
     image: 'images/projects/villa-landscaping.jpg',
@@ -156,7 +156,7 @@ export const TOPICS = [
     ],
     areas: ['Phase 1 – 4', 'Phase 5 & 6', 'Phase 7 & 8', 'Phase 9 Prism', 'Phase 9 Town', 'DHA Raya', 'DHA Rahbar (Phase 11)'],
     faqs: [
-      { q: 'DHA Lahore me 1 kanal front lawn ka kitna kharcha hai?', a: 'Hamare 1 kanal luxury garden packages Rs. 140,000 se 260,000 tak hain. Sirf front lawn ho to kam bhi ho sakta hai. Site visit ke baad itemised quote milta hai.' },
+      { q: 'DHA Lahore me 1 kanal front lawn ka kitna kharcha hai?', a: 'Kharcha lawn ke area, mitti ki tayyari aur kitne kaam (palms, beds, lighting) shamil hain us par depend karta hai. Sirf front lawn ho to scope chhota hota hai. Cost project ke scope ke hisab se tay hota hai.' },
       { q: 'Do you work on DHA rooftops?', a: 'Yes. Rooftop gardens in DHA are built with waterproofing checks, drainage and lightweight planters.' }
     ],
     services: ['lawn-grass-installation', 'rooftop-terrace-gardens', 'landscape-lighting']
@@ -174,7 +174,7 @@ export const TOPICS = [
     ],
     areas: ['Bahria Town sectors A to F', 'Bahria Orchard', 'Bahria Nasheman', 'Nearby: Lake City, Valencia, Wapda Town'],
     faqs: [
-      { q: '5 marla ghar me garden kaise banayen?', a: 'Chhote ghar me patli lawn strip, gamle, ek vertical garden aur ek focal plant kaafi hota hai. 5 se 10 marla front lawn packages Rs. 45,000 se 85,000 tak hain.' },
+      { q: '5 marla ghar me garden kaise banayen?', a: 'Chhote ghar me patli lawn strip, gamle, ek vertical garden aur ek focal plant kaafi hota hai. Kharcha scope par depend karta hai, is liye cost project ke hisab se tay hota hai.' },
       { q: 'Do you provide monthly maintenance in Bahria Town?', a: 'Yes, weekly, fortnightly or monthly gardener plans are available.' }
     ],
     services: ['vertical-gardens', 'rooftop-terrace-gardens', 'garden-maintenance']
@@ -211,7 +211,7 @@ export const TOPICS = [
     areas: ['DHA Phase 1', 'DHA Phase 2', 'DHA Phase 3', 'DHA Phase 4', 'DHA Phase 5', 'DHA Valley'],
     faqs: [
       { q: 'Islamabad me sardi me grass ka kya hota hai?', a: 'Bermuda aur Dhaka sardi me dormant ho kar halki peeli parti hain aur bahar me dobara hari ho jati hain. Sardi me paani kam dena chahiye.' },
-      { q: 'Do you serve DHA Islamabad from Lahore?', a: 'We take projects across Pakistan, including Islamabad and Rawalpindi. Book a site visit and we schedule the team.' }
+      { q: 'Do you serve DHA Islamabad from Lahore?', a: 'We take projects across Pakistan, including Islamabad and Rawalpindi. Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
     ],
     services: ['lawn-grass-installation', 'hardscape-paving', 'irrigation-sprinkler-systems']
   },
@@ -268,7 +268,7 @@ export const TOPICS = [
     ],
     areas: ['Canal Road', 'Peoples Colony', 'Madina Town', 'Susan Road', 'D Ground', 'Wapda City', 'Citi Housing', 'Jaranwala Road'],
     faqs: [
-      { q: 'Faisalabad me lawn banwane ka kharcha kitna hai?', a: 'Hamare 5 se 10 marla front lawn packages Rs. 45,000 se 85,000 aur 1 kanal garden Rs. 140,000 se 260,000 tak hain. Lahore se bahar ke projects me transport shamil ho sakta hai.' },
+      { q: 'Faisalabad me lawn banwane ka kharcha kitna hai?', a: 'Kharcha lawn ke area, grass type aur mitti ki tayyari par depend karta hai. Lahore se bahar ke projects me transport shamil ho sakta hai, is liye cost project ke hisab se tay hota hai.' },
       { q: 'Do you landscape factories in Faisalabad?', a: 'Yes. We design and maintain factory frontages, green belts and office grounds, with annual maintenance contracts available.' }
     ],
     services: ['lawn-grass-installation', 'commercial-society-landscaping', 'irrigation-sprinkler-systems']
@@ -305,7 +305,7 @@ export const TOPICS = [
     areas: ['Hayatabad Phase 1 – 7', 'University Town', 'DHA Peshawar', 'Regi Model Town', 'Cantt', 'Warsak Road'],
     faqs: [
       { q: 'Peshawar me sardi me grass kyun peeli hoti hai?', a: 'Warm-season grasses thand me dormant ho jati hain. Bahar me dhoop aur garmi ke saath dobara hari ho jati hain. Sardi me paani kam dein.' },
-      { q: 'Do you take projects in Peshawar?', a: 'Yes. We work across Pakistan. Book a site visit and we schedule the team for your location.' }
+      { q: 'Do you take projects in Peshawar?', a: 'Yes. We work across Pakistan. Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
     ],
     services: ['lawn-grass-installation', 'hardscape-paving', 'garden-maintenance']
   },
@@ -340,28 +340,28 @@ export const TOPICS = [
     ],
     areas: ['DHA Gujranwala', 'Citi Housing', 'Model Town', 'Satellite Town', 'Peoples Colony', 'Wapda Town', 'GT Road farmhouses'],
     faqs: [
-      { q: 'Gujranwala Lahore ke qareeb hai, kya site visit jaldi ho sakti hai?', a: 'Ji haan. Lahore se qareeb hone ki wajah se Gujranwala ki site visits aasani se schedule ho jati hain.' },
+      { q: 'Gujranwala ke liye project kaise shuru karein?', a: 'Lahore se qareeb hone ki wajah se Gujranwala ke projects ke liye rabta aasan hai.' },
       { q: 'Which grass is best in Gujranwala?', a: 'Bermuda for sunny lawns and heavy use, Dhaka for soft front lawns, and Zoysia for lightly shaded areas.' }
     ],
     services: ['lawn-grass-installation', 'rooftop-terrace-gardens', 'vertical-gardens']
   },
   {
     slug: "korean-grass-price-pakistan", kw: "korean grass price",
-    title: "Korean Grass Price in Pakistan | Zoysia Rate per Sq Ft",
-    desc: "Korean (Zoysia) grass price in Pakistan: supply-only market rate vs installed rate with soil preparation, where it works in Lahore and Islamabad, and care.",
-    badge: "🌱 Grass Price", h1a: "Korean Grass Price", h1b: "in Pakistan",
-    lead: "Korean (Zoysia) grass: market me supply aam tor par Rs. 15–20 per sq ft ke qareeb, aur hamara installed rate (mitti ki tayyari samet) taqreeban Rs. 75 per sq ft. Final rate site visit ke baad.",
+    title: "Korean Grass Cost in Pakistan | Zoysia Cost Factors",
+    desc: "Korean (Zoysia) grass cost in Pakistan: supply-only listings vs installed work with soil preparation, where it works in Lahore and Islamabad, and care.",
+    badge: "🌱 Grass Cost", h1a: "Korean Grass Cost", h1b: "in Pakistan",
+    lead: "Korean (Zoysia) grass: market me aksar sirf supply bikti hai, aur hamara installed kaam (mitti ki tayyari samet) lawn ke area aur site ke hisab se tay hota hai. Final cost project ke scope ke hisab se tay hota hai.",
     image: "images/projects/royal-bermuda-turf.jpg",
-    sections: [{"h": "Why supply and installed rates differ", "p": ["Supply rate sirf ghaas ka hota hai. Installed rate me purani ghaas ya malba hatana, leveling, mitti aur khaad, lagana aur pehli watering shamil hoti hai. Exact items aap ko itemised quote me likh kar milte hain."]}, {"h": "When Korean grass is a good choice", "list": ["Dense, carpet-like front lawn", "Less mowing than Bermuda", "Lawns with light shade", "Homes where heavy play is not the main use"]}, {"h": "What changes your final price", "list": ["Lawn area in square feet", "Current soil and level", "Drainage work", "Water source and sprinkler lines", "Distance and site access"]}],
+    sections: [{"h": "Why supply and installed rates differ", "p": ["Supply rate sirf ghaas ka hota hai. Installed rate me purani ghaas ya malba hatana, leveling, mitti aur khaad, lagana aur pehli watering shamil hoti hai. Exact items scope me likhe jate hain."]}, {"h": "When Korean grass is a good choice", "list": ["Dense, carpet-like front lawn", "Less mowing than Bermuda", "Lawns with light shade", "Homes where heavy play is not the main use"]}, {"h": "What changes your final price", "list": ["Lawn area in square feet", "Current soil and level", "Drainage work", "Water source and sprinkler lines", "Distance and site access"]}],
     faqs: [{"q": "Korean grass ya American Bermuda, kaun sa behtar?", "a": "Poori dhoop aur bachon ke khelne wale lawn ke liye Bermuda behtar hai. Kam mowing aur ghane, naram lawn ke liye Korean (Zoysia)."}, {"q": "Can Korean grass grow in shade?", "a": "It tolerates light shade better than Bermuda, but heavy shade is not suitable for any lawn grass."}, {"q": "Lahore me Korean grass kab lagayen?", "a": "Garam mausam me lagane se jaldi jamti hai: spring se monsoon tak. Sakht sardi me growth ruk jati hai."}],
     services: ["lawn-grass-installation", "irrigation-sprinkler-systems", "garden-maintenance"]
   },
   {
     slug: "sprinkler-system-price-pakistan", kw: "sprinkler system price in pakistan",
-    title: "Sprinkler System Price in Pakistan | Lawn Irrigation Cost",
-    desc: "Sprinkler system price in Pakistan: home lawn systems from Rs. 35,000, what changes the cost, pop-up vs drip irrigation, and what to check before buying.",
-    badge: "💧 Irrigation Cost", h1a: "Sprinkler System Price", h1b: "in Pakistan",
-    lead: "Standard home lawn ke liye automatic sprinkler system Rs. 35,000 se shuru hota hai. Final price lawn ke size, heads ki tadaad, pump aur pipe run par depend karti hai.",
+    title: "Sprinkler System Cost in Pakistan | What Affects Cost",
+    desc: "Sprinkler system cost in Pakistan: what changes the cost of home lawn systems, pop-up vs drip irrigation, and what to check before buying.",
+    badge: "💧 Irrigation Cost", h1a: "Sprinkler System Cost", h1b: "in Pakistan",
+    lead: "Standard home lawn ke liye automatic sprinkler system ka cost lawn ke size, heads ki tadaad, pump aur pipe run par depend karta hai. Final cost project ke scope ke hisab se tay hota hai.",
     image: "images/projects/turf-maintenance.jpg",
     sections: [{"h": "What decides the cost", "list": ["Lawn size and shape", "Number of pop-up heads and zones", "Existing pump pressure and tank", "Pipe length and digging", "Timer or manual control"]}, {"h": "Pop-up sprinklers or drip?", "p": ["Pop-up sprinklers lawn ke liye hain. Drip lines beds, hedges, pots aur rooftop planters ke liye behtar hain kyun ke paani seedha jarr tak jata hai. Aksar ghar me dono ek saath lagte hain."]}, {"h": "Install before the grass", "p": ["Pipes ghaas lagane se pehle bichhaye jayen to lawn dobara khodna nahi parta."]}],
     faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
@@ -369,10 +369,10 @@ export const TOPICS = [
   },
   {
     slug: "gazebo-pergola-price-pakistan", kw: "gazebo price in pakistan / pergola price",
-    title: "Gazebo & Pergola Price in Pakistan | What Decides the Cost",
-    desc: "What decides gazebo and pergola price in Pakistan: size, wood or steel, roofing, foundation and site. How to get an itemised quote in Lahore and Islamabad.",
-    badge: "🏡 Cost Guide", h1a: "Gazebo & Pergola", h1b: "Price Guide",
-    lead: "Gazebo ya pergola ki koi ek fixed price nahi hoti: size, material, chhat aur foundation se rate banta hai. Free site visit ke baad itemised quote milta hai.",
+    title: "Gazebo & Pergola Cost in Pakistan | What Decides the Cost",
+    desc: "What decides gazebo and pergola price in Pakistan: size, wood or steel, roofing, foundation and site. How the cost is worked out in Lahore and Islamabad.",
+    badge: "🏡 Cost Guide", h1a: "Gazebo & Pergola", h1b: "Cost Guide",
+    lead: "Gazebo ya pergola ki koi ek fixed price nahi hoti: size, material, chhat aur foundation se rate banta hai. Cost project ke scope ke hisab se tay hota hai.",
     image: "images/projects/pergola-gazebo.jpg",
     sections: [{"h": "Pergola or gazebo?", "p": ["Pergola ki chhat khuli slats wali hoti hai aur halka saya deti hai. Gazebo ki poori chhat hoti hai aur barish me bhi baitha ja sakta hai, is liye aam tor par us par material zyada lagta hai."]}, {"h": "What changes the price", "list": ["Size and height", "Steel, treated wood or a mix", "Roof type: slats, sheet, shingles or fabric", "Foundation on soil, paving or rooftop", "Lighting, fans, seating and paint finish"]}, {"h": "Before you order", "list": ["Ask for a drawing with sizes", "Check the steel gauge or wood type in writing", "Ask how posts are anchored", "Plan wiring before the floor is finished"]}],
     faqs: [{"q": "Lakri ya steel, kaun sa behtar?", "a": "Steel kam maintenance mangta hai; lakri garam aur qudrati lagti hai lekin waqtan fa waqtan polish ya treatment chahiye."}, {"q": "Can a pergola go on a rooftop?", "a": "Yes, after checking the slab load and waterproofing. Anchoring must not break the waterproof layer."}],
@@ -381,7 +381,7 @@ export const TOPICS = [
   {
     slug: "landscaping-johar-town-wapda-town-lahore", kw: "landscaping Johar Town / Wapda Town Lahore", city: 'lahore',
     title: "Landscaping in Johar Town & Wapda Town Lahore",
-    desc: "Landscaping in Johar Town and Wapda Town, Lahore: small-lawn design, rooftop gardens, sprinklers, vertical greenery and garden maintenance. Free site visit.",
+    desc: "Landscaping in Johar Town and Wapda Town, Lahore: small-lawn design, rooftop gardens, sprinklers, vertical greenery and garden maintenance. Project discussion.",
     badge: "📍 Johar Town & Wapda Town", h1a: "Landscaping in", h1b: "Johar Town Lahore",
     lead: "Johar Town aur Wapda Town ke 5 se 10 marla gharon ke liye chhote lawn, rooftop aur boundary wall greenery jo kam jagah me achi lage.",
     image: "images/projects/carpet-grass-turf.jpg",
@@ -392,12 +392,12 @@ export const TOPICS = [
   {
     slug: "landscaping-f-e-sectors-islamabad", kw: "landscaping F-6 F-7 F-10 F-11 E-11 Islamabad", city: 'islamabad',
     title: "Landscaping in F & E Sectors Islamabad | Lawns and Terraces",
-    desc: "Landscaping in Islamabad F and E sectors: lawn renovation, drainage, terraces, winter-hardy planting, rooftop gardens and maintenance. Free site visit.",
+    desc: "Landscaping in Islamabad F and E sectors: lawn renovation, drainage, terraces, winter-hardy planting, rooftop gardens and maintenance. Project discussion.",
     badge: "📍 F & E Sectors", h1a: "Landscaping in", h1b: "F and E Sectors Islamabad",
     lead: "F-6, F-7, F-8, F-10, F-11 aur E-11 ke gharon ke liye lawn ki nayi shakl, drainage aur aise paude jo barish aur sardi dono jhel sakein.",
     image: "images/projects/villa-landscaping.jpg",
     sections: [{"h": "What to check first", "list": ["Where rain water goes", "Shade from mature trees", "Uneven level near boundary walls", "Old soil compaction"]}, {"h": "Renovating an old lawn", "p": ["Purane lawn me sirf nayi ghaas lagana kaafi nahi hota. Pehle level, drainage aur mitti theek ki jati hai, phir shade ke hisaab se ghaas ya ground cover chuna jata hai."]}],
-    faqs: [{"q": "Barre darakhton ke neeche ghaas kyun nahi ugti?", "a": "Kam dhoop aur jarron ke paani ke muqable ki wajah se. Aise hisson me shade-loving paude, mulch ya paving behtar hain."}, {"q": "Do you work in Islamabad from Lahore?", "a": "We take projects in Islamabad and Rawalpindi. Book a site visit and we schedule the team."}],
+    faqs: [{"q": "Barre darakhton ke neeche ghaas kyun nahi ugti?", "a": "Kam dhoop aur jarron ke paani ke muqable ki wajah se. Aise hisson me shade-loving paude, mulch ya paving behtar hain."}, {"q": "Do you work in Islamabad from Lahore?", "a": "We take projects in Islamabad and Rawalpindi. Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project."}],
     services: ["landscape-design", "lawn-grass-installation", "garden-maintenance"]
   },
 ];

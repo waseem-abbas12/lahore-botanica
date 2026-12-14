@@ -1,8 +1,8 @@
 // Hand-written content for the Lahore and Islamabad service pages (keyed by URL slug).
-// General horticulture guidance plus prices already published on the site.
+// General horticulture guidance plus local cost drivers. No figures: costs depend on scope and area.
 export const LOCAL_PAGES = {
   'lawn-grass-installation-lahore': {
-    desc: 'Lawn grass in Lahore: soil and drainage preparation, spring or monsoon-end laying, summer watering. Bermuda Rs. 45, Dhaka Rs. 55, Zoysia Rs. 75/sq ft.',
+    desc: 'Lawn grass in Lahore: soil and drainage preparation, spring or monsoon-end laying, summer watering. Grass choice and cost depend on area and soil work.',
     lead: 'Lahore ki garmi me lawn tabhi ghana rehta hai jab neeche ki mitti, dhalwaan aur paani ka schedule sahi ho.',
     facts: [['Laying window', 'Late February to April, or August to early October'], ['Full-sun choice', 'American Bermuda; Fine Dhaka for a softer front lawn'], ['Main risk', 'Buried rubble and water standing after monsoon rain']],
     sections: [
@@ -17,7 +17,7 @@ export const LOCAL_PAGES = {
     ]
   },
   'lawn-grass-installation-islamabad': {
-    desc: 'Lawn grass in Islamabad: clay and stony soil preparation, slope drainage, spring laying and winter dormancy care. Free site visit and itemised quote.',
+    desc: 'Lawn grass in Islamabad: clay and stony soil preparation, slope drainage, spring laying and winter dormancy care. Project discussion.',
     lead: 'Islamabad me lawn ko barish ka bahao aur sardi ka kora, dono jhelne parte hain.',
     facts: [['Laying window', 'March to April; monsoon-end also works if roots have time before frost'], ['Cold behaviour', 'Warm-season grasses turn brown in winter and green up in spring'], ['Main risk', 'Slopes washing out and water trapped over clay']],
     sections: [
@@ -32,9 +32,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'villa-farmhouse-landscaping-lahore': {
-    desc: 'Villa and farmhouse landscaping in Lahore: kanal lawns, west-side shade, privacy hedges and water planning. 1 kanal packages Rs. 140,000 to 260,000.',
+    desc: 'Villa and farmhouse landscaping in Lahore: kanal lawns, west-side shade, privacy hedges and water planning. Cost depends on scope and area.',
     lead: 'Kanal ghar se Bedian belt ke farmhouse tak: shaam ki dhoop, privacy aur paani ko pehle plan karein.',
-    facts: [['1 kanal garden packages', 'Rs. 140,000 to 260,000'], ['Palms', 'Date palms from Rs. 18,000 each, installed'], ['Plan first for', 'West sun, boundary privacy and summer water demand']],
+    facts: [['Cost drivers', 'Lawn area, palms, hardscape, water and lighting scope'], ['Palms', 'Date palms, installed to suit size and access'], ['Plan first for', 'West sun, boundary privacy and summer water demand']],
     sections: [
       { h: 'Layout for a Lahore summer', p: ['Seating ko aisi jagah rakhein jahan dopahar ke baad saya ho. West boundary par ghane darakht ya pergola shaam ko lawn istemal ke qabil banate hain.', 'Keep broad paving out of the hottest corner or break it with planting; large sunlit hard surfaces radiate heat towards the house well into the evening.'] },
       { h: 'Phasing a farmhouse', list: ['Phase 1: levels, boring and tank position, drains and pipe sleeves', 'Phase 2: windbreak and boundary trees, which need the most time to grow', 'Phase 3: lawns and beds in a spring or post-monsoon window', 'Phase 4: water features, lighting and seating'] }
@@ -62,9 +62,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'rooftop-terrace-gardens-lahore': {
-    desc: 'Rooftop gardens in Lahore: slab check, waterproofing, heat-tolerant plants, shade and drip irrigation. Modern packages Rs. 65,000 to 150,000.',
+    desc: 'Rooftop gardens in Lahore: slab check, waterproofing, heat-tolerant plants, shade and drip irrigation. Cost depends on roof load, waterproofing and planters.',
     lead: 'Lahore ki chhat garmiyon me zameen se kahin zyada tapti hai, is liye saya aur waterproofing pehle.',
-    facts: [['Package range', 'Rs. 65,000 to 150,000; waterproofing quoted separately if needed'], ['Hardest months', 'May and June heat, then monsoon downpours'], ['Sunny-roof plants', 'Bougainvillea, portulaca, succulents, lemongrass']],
+    facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; cost depends on scope'], ['Hardest months', 'May and June heat, then monsoon downpours'], ['Sunny-roof plants', 'Bougainvillea, portulaca, succulents, lemongrass']],
     sections: [
       { h: 'Heat on the slab', p: ['Seedhi dhoop me chhote gamle jaldi sookhte aur jarein garam hoti hain. Gehre, halke rang ke planters aur mulch behtar rehte hain.', 'A pergola or shade cloth over seating, fixed without puncturing the membrane, extends the hours you can use the roof. Check that artificial turf is not left as the only surface where children walk at midday; it gets very hot.'] },
       { h: 'Monsoon on the roof', list: ['Roof drains kept clear and reachable under decking', 'Planters raised so water can flow beneath', 'Filter fabric so soil does not wash into outlets', 'Light furniture secured before storms'] }
@@ -77,9 +77,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'rooftop-terrace-gardens-islamabad': {
-    desc: 'Rooftop and terrace gardens in Islamabad: waterproofing, rain drainage, wind-stable planters and frost-tolerant plants. Free site visit and quote.',
+    desc: 'Rooftop and terrace gardens in Islamabad: waterproofing, rain drainage, wind-stable planters and frost-tolerant plants. Project discussion.',
     lead: 'Islamabad ki chhat par tez barish, hawa aur sardi teeno ka hisab rakhna parta hai.',
-    facts: [['Package range', 'Rs. 65,000 to 150,000; waterproofing quoted separately if needed'], ['Watch for', 'Blocked outlets in heavy rain and frost on exposed pots'], ['Hardy picks', 'Rosemary, dwarf conifers, ornamental grasses, winter pansies']],
+    facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; cost depends on scope'], ['Watch for', 'Blocked outlets in heavy rain and frost on exposed pots'], ['Hardy picks', 'Rosemary, dwarf conifers, ornamental grasses, winter pansies']],
     sections: [
       { h: 'Rain, wind and anchoring', p: ['Barish me sab se pehle drain band hote hain. Planters ko outlets se door rakhein aur har outlet tak haath pohanchna chahiye.', 'Tall pots, screens and umbrellas can topple in gusty weather. Use wide, weighted containers and check that any structure is fixed to a suitable part of the building.'] },
       { h: 'Protecting plants from frost', list: ['Move tender plants next to a wall or under cover', 'Water in the morning in winter, not late evening', 'Keep pots off standing water', 'Expect summer flowers to be replaced with winter annuals'] }
@@ -92,9 +92,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'vertical-gardens-lahore': {
-    desc: 'Vertical gardens in Lahore: green walls matched to sun direction, drip timers for summer and dust cleaning in smog season. Quoted per square foot.',
+    desc: 'Vertical gardens in Lahore: green walls matched to sun direction, drip timers for summer and dust cleaning in smog season. Cost depends on scope and area.',
     lead: 'Lahore me deewar ka rukh tay karta hai ke green wall khilegi ya jhulsegi.',
-    facts: [['Easiest wall', 'East-facing, or bright shade'], ['Hardest wall', 'West-facing masonry in May and June'], ['Pricing', 'Per square foot, depending on system and plants']],
+    facts: [['Easiest wall', 'East-facing, or bright shade'], ['Hardest wall', 'West-facing masonry in May and June'], ['Cost drivers', 'Wall area, system and plants; cost depends on scope']],
     sections: [
       { h: 'Read the wall first', p: ['West deewar dopahar ke baad garmi jama karti hai. Wahan sirf sakht-jaan paude, hawa ke liye gap aur zyada baar chalne wala drip kaam karta hai.', 'Damp or peeling plaster should be repaired before a frame goes up. A green wall hides a seepage problem; it does not cure it.'] },
       { h: 'Dust and smog care', list: ['Rinse foliage gently in the dry, dusty months', 'Flush drip emitters so salts and grit do not block them', 'Trim before upper plants shade the lower rows', 'Keep spare plants for replacements after peak summer'] }
@@ -122,9 +122,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'irrigation-sprinkler-systems-lahore': {
-    desc: 'Sprinkler and drip irrigation in Lahore: pressure check, lawn and bed zones, summer and monsoon timer settings. Home lawn add-on from Rs. 35,000.',
+    desc: 'Sprinkler and drip irrigation in Lahore: pressure check, lawn and bed zones, summer and monsoon timer settings. Cost depends on lawn area, zones and pump.',
     lead: 'Lahore ki garmi me paani subah dein, aur monsoon me system ko rokna na bhoolein.',
-    facts: [['Starting price', 'From Rs. 35,000 for a standard home lawn'], ['Best run time', 'Early morning'], ['Check first', 'Pump pressure, tank size and hours of electricity']],
+    facts: [['Cost drivers', 'Lawn area, zones, pump and pipe run'], ['Best run time', 'Early morning'], ['Check first', 'Pump pressure, tank size and hours of electricity']],
     sections: [
       { h: 'Designing around the water supply', p: ['WASA line ya boring, dono me pressure ghar ghar mukhtalif hota hai. Zones ki tadaad flow dekh kar tay hoti hai, warna door wale sprinkler tak paani kamzor pohanchta hai.', 'Where the pump draws from a tank shared with the house, size the watering cycle so the family does not run short on a summer morning.'] },
       { h: 'Season settings', list: ['Spring: deep watering a few times a week', 'May and June: increase frequency, early morning; add a short evening cycle only for new planting', 'Monsoon: rain sensor or manual pause', 'Smog-season and winter: long gaps; water only when the soil is dry'] }
@@ -137,9 +137,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'irrigation-sprinkler-systems-islamabad': {
-    desc: 'Irrigation in Islamabad: zones for sloped plots, drip to limit runoff, rain pauses and winter drain-down. System add-on from Rs. 35,000.',
+    desc: 'Irrigation in Islamabad: zones for sloped plots, drip to limit runoff, rain pauses and winter drain-down. Cost depends on zones, slope and pipe run.',
     lead: 'Dhalwaan wale plot par ek hi timer setting se upar sookha aur neeche keechar ho jata hai.',
-    facts: [['Starting price', 'From Rs. 35,000 for a standard home lawn'], ['Zone by', 'Slope level, sun and plant type'], ['Seasonal need', 'Rain pauses in monsoon, very little water in mid-winter']],
+    facts: [['Cost drivers', 'Zones, slope, pump and pipe run'], ['Zone by', 'Slope level, sun and plant type'], ['Seasonal need', 'Rain pauses in monsoon, very little water in mid-winter']],
     sections: [
       { h: 'Irrigating slopes and terraces', p: ['Upar aur neeche ke terrace ko alag zone dein. Valve band hone ke baad neeche wale head se paani tapakta rehta ho to check-valve wale heads lagaye jate hain.', 'Use cycle and soak on clay: two or three short runs with a break let water sink in instead of running down the slope.'] },
       { h: 'Cold-weather care', list: ['Switch to a manual or occasional schedule when growth stops', 'Drain exposed pipes and fittings before hard frost', 'Protect above-ground valves and the pump', 'In spring, flush lines before restarting'] }
@@ -154,7 +154,7 @@ export const LOCAL_PAGES = {
   'garden-maintenance-lahore': {
     desc: 'Garden maintenance in Lahore: a season-by-season calendar for mowing, feeding, pruning, monsoon fungus and smog dust. Monthly plans after a site visit.',
     lead: 'Lahore ke garden ko har mausam me alag kaam chahiye. Yeh hai saal bhar ka andaza.',
-    facts: [['Busiest period', 'Spring growth and the monsoon'], ['Summer priority', 'Water and mulch, not hard pruning'], ['Plan price', 'By garden size and visit frequency']],
+    facts: [['Busiest period', 'Spring growth and the monsoon'], ['Summer priority', 'Water and mulch, not hard pruning'], ['Plan cost', 'By garden size and visit frequency']],
     sections: [
       { h: 'Lahore maintenance calendar', list: ['February to April: scarify, top-dress, begin feeding, prune after frost risk passes', 'May and June: deep early watering, higher mowing, mulch beds, watch for mites and mealybug', 'July to September: frequent mowing, clear drains, check fungus, remove weeds before they seed', 'October and November: overdue pruning, sow winter annuals, reduce water as it cools', 'December and January: rinse smog dust off leaves, little water, service tools and irrigation'] },
       { h: 'What to check between visits', p: ['Patto ka peela hona, mitti me paani khara rehna aur keeron ke chipchipe nishan jaldi batayein. Photo WhatsApp karne se agli visit par sahi samaan saath aa sakta hai.'] }
@@ -169,7 +169,7 @@ export const LOCAL_PAGES = {
   'garden-maintenance-islamabad': {
     desc: 'Garden maintenance in Islamabad: frost protection, monsoon drainage and weed control, spring pruning and lawn recovery. Monthly plans after a site visit.',
     lead: 'Islamabad me maintenance ka asal imtehan monsoon ki growth aur January ka kora hai.',
-    facts: [['Winter job', 'Frost cover and leaf clearing'], ['Monsoon job', 'Drains, weeds and erosion'], ['Plan price', 'By garden size and visit frequency']],
+    facts: [['Winter job', 'Frost cover and leaf clearing'], ['Monsoon job', 'Drains, weeds and erosion'], ['Plan cost', 'By garden size and visit frequency']],
     sections: [
       { h: 'Islamabad maintenance calendar', list: ['March and April: remove winter damage, scarify as grass greens up, feed and plant', 'May and June: deep watering, mulch, check young trees during dry hot spells', 'July to September: mow often, clear drains, repair washed soil, weed regularly', 'October and November: rake fallen leaves, sow winter annuals, last light trim', 'December to February: protect tender plants, water sparingly in the morning, stay off frosted turf'] },
       { h: 'Frost damage: wait before cutting', p: ['Kora lage patte bhoore dikhte hain, lekin unhe foran na kaatein. Woh andar ki shaakh ko kuch hifazat dete hain. Sardi guzarne par jo hissa sookha nikle usay kaatein.'] }
