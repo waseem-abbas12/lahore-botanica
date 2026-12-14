@@ -1,8 +1,8 @@
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
-- [ ] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
-- [ ] (TOP) service pages: FAQ "Do you sell plants?" answering only the confirmed fact: turnkey projects, no retail plant sales
-- [ ] (TOP) homepage and city hubs: check title <=65 and description <=160 chars, one H1, and that no ranking or "#1" claim appears
+- [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
+- [x] (TOP) service pages: FAQ "Do you sell plants?" answering only the confirmed fact: turnkey projects, no retail plant sales
+- [x] (TOP) homepage and city hubs: check title <=65 and description <=160 chars, one H1, and that no ranking or "#1" claim appears
 - [x] (TOP) /lahore: answer-first lead for "landscaping company in lahore", local FAQ, links to Lahore service pages
 - [x] (TOP) /islamabad: same for "landscaping company in islamabad" (F/E/G sectors, DHA, Bahria)
 - [x] lawn grass price page: natural vs artificial separate, say what the installed rate includes
@@ -27,9 +27,15 @@
 - [x] low-maintenance front garden for 10 marla house
 - [x] winter frost protection for plants in Islamabad
 - [x] manual free-listings checklist for owner to submit: seo/backlink-listings.md
-- [ ] /lahore: FAQ "Do you work outside Lahore?" answering only: based in Lahore, projects across Pakistan (link to /islamabad for the Islamabad team)
-- [ ] /islamabad: FAQ "Do you visit the site before quoting?" answering only: free site visit, then itemised quote
-- [ ] /garden-maintenance-lahore: FAQ "Who waters the garden after handover?" answering with the agreed watering and mowing routine from the aftercare step
-- [ ] /rooftop-terrace-gardens-islamabad: FAQ "Can a rooftop garden be built on any roof?" answering with the load and waterproofing checks from the site visit
-- [ ] /landscaping-price-pakistan: FAQ "What does the quote include?" answering with the itemised quote list (soil, grass, plants, hardscape, irrigation)
-- [ ] /contact: FAQ "When can I reach you?" answering with WhatsApp/phone and 8 AM-9 PM daily hours
+- [x] /lahore: FAQ "Do you work outside Lahore?" answering only: based in Lahore, projects across Pakistan (link to /islamabad for the Islamabad team)
+- [x] /islamabad: FAQ "Do you visit the site before quoting?" answering only: free site visit, then itemised quote
+- [x] /garden-maintenance-lahore: FAQ "Who waters the garden after handover?" answering with the agreed watering and mowing routine from the aftercare step
+- [x] /rooftop-terrace-gardens-islamabad: FAQ "Can a rooftop garden be built on any roof?" answering with the load and waterproofing checks from the site visit
+- [x] /landscaping-price-pakistan: FAQ "What does the quote include?" answering with the itemised quote list (soil, grass, plants, hardscape, irrigation)
+- [x] /contact: FAQ "When can I reach you?" answering with WhatsApp/phone and 8 AM-9 PM daily hours
+- [ ] /services/commercial-society-landscaping: FAQ on phasing work so an office or plaza stays usable
+- [ ] /villa-farmhouse-landscaping-lahore: FAQ on what to share before the free site visit
+- [ ] /villa-farmhouse-landscaping-islamabad: FAQ on slope and drainage checks for a farmhouse plot
+- [ ] /rooftop-terrace-gardens-lahore: FAQ on summer heat and watering for rooftop plants
+- [ ] /garden-maintenance-islamabad: FAQ on winter garden care
+- [ ] /vertical-gardens-lahore: FAQ on watering and drainage for a wall garden

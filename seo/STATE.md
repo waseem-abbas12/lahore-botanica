@@ -4,6 +4,7 @@ Owner: Waseem Abbas (reply in Roman Urdu, never Hindi script). Goal: #1 in Lahor
 Facts (only these): phone/WhatsApp +92 309 4720705 (owner confirmed 2026-12-12) · 8 AM-9 PM daily · turnkey landscaping projects, no retail plant sales · based in Lahore, serves Pakistan.
 Not confirmed: street address, Islamabad office. No real project photos or reviews yet: never add ratings, project counts, before/after or portfolio claims; gallery is "design ideas".
 Hard rules: keep the existing design/fonts · no invented projects, reviews, facts or prices · no doorway/near-duplicate pages · no link buying/exchanges/automation · never mention the owner's other sites.
+Owner rule (2026-12-14): never write any price, rate figure, rupee amount or price range anywhere (pages, meta, structured data, posts). Where cost comes up, explain the factors and write "Free Site Visit" (confirmed by owner).
 ## Code map
 scripts/build-pages.mjs builds service, city-service, blog pages + sitemap, robots, llms (title<=65, desc<=160 enforced). City hubs public/<city>.html and public/index.html are hand-edited. Build: npm ci && npm run build.
 ## Baseline 2026-12-13 (Google PK, CrakSEO SERP + Search Console 2026-11-14..12-11)
