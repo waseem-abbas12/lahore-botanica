@@ -1,19 +1,13 @@
 // ==================== SITE SETTINGS (from admin panel) ====================
 window.SITE_SETTINGS = {
   store_name: 'The Living Garden', whatsapp: '923094720705',
-  phone: '+92 309 4720705', delivery_fee: '250', free_delivery_min: '3500'
+  phone: '+92 309 4720705'
 };
 const DEFAULT_WHATSAPP = '923094720705';
 const DEFAULT_PHONE_DISPLAY = '+92 309 4720705';
 
 function waNumber() {
   return String(window.SITE_SETTINGS.whatsapp || DEFAULT_WHATSAPP).replace(/\D/g, '');
-}
-function deliveryFeeFor(subtotal) {
-  if (!subtotal) return 0;
-  const min = parseInt(window.SITE_SETTINGS.free_delivery_min, 10) || 3500;
-  const fee = parseInt(window.SITE_SETTINGS.delivery_fee, 10);
-  return subtotal >= min ? 0 : (Number.isNaN(fee) ? 250 : fee);
 }
 function escapeHtml(v) {
   return String(v === null || v === undefined ? '' : v)
@@ -58,7 +52,7 @@ async function loadSiteSettings() {
 }
 document.addEventListener('DOMContentLoaded', loadSiteSettings);
 
-// app.js - Fast Storefront, Multi-Angle Shopify-Style Modal, Cart & Landscaping Slider
+// app.js - Fast Storefront, Multi-Angle Shopify-Style Modal & Landscaping Slider
 const FALLBACK_PLANTS = [
   {
     id: 1,
@@ -358,12 +352,6 @@ const FALLBACK_PLANTS = [
 ];
 
 let allPlants = [];
-let cart = [];
-try {
-  cart = JSON.parse(localStorage.getItem('lahore_botanica_cart') || '[]');
-} catch (e) {
-  cart = [];
-}
 
 let currentModalPlant = null;
 let currentAngleIndex = 0;
@@ -460,7 +448,7 @@ function navigateToPage(pageId, updateHash = true) {
 
 }
 
-// Opens the home page and scrolls to the free site visit form
+// Opens the home page and scrolls to the contact form
 function goToConsultation() {
   const form = document.getElementById('lead-form-page');
   if (!form) { window.location.href = '/#consultation'; return; }
@@ -562,64 +550,6 @@ function calculatePlantCare() {
   resultBox.classList.remove('hidden');
 }
 
-async function checkOrderStatus() {
-  const input = document.getElementById('track-order-input')?.value.trim() || '';
-  const phoneInput = document.getElementById('track-phone-input')?.value.trim() || '';
-  const box = document.getElementById('track-result-box');
-  if (!box) return;
-  if (!input && !phoneInput) {
-    alert('Order number ya phone number likhein.');
-    return;
-  }
-  const looksLikeOrder = /^LB-/i.test(input);
-  const params = new URLSearchParams();
-  if (looksLikeOrder) params.set('q', input);
-  const phone = looksLikeOrder ? phoneInput : (input || phoneInput);
-  if (phone) params.set('phone', phone);
-
-  box.classList.remove('hidden');
-  box.innerHTML = '<div class="p-4 text-center text-charcoal-500">Searching...</div>';
-
-  const STEPS = ['Pending', 'Confirmed', 'Dispatched', 'Delivered'];
-  const STEP_LABELS = {
-    Pending: 'Order received', Confirmed: 'Confirmed & plants being prepared',
-    Dispatched: 'Out for delivery', Delivered: 'Delivered'
-  };
-  try {
-    const res = await fetch(`/api/orders/track?${params}`);
-    const data = await res.json();
-    if (!res.ok || !data.success) throw new Error(data.error || 'Tracking unavailable');
-    if (!data.orders.length) {
-      box.innerHTML = `<div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-800">Is number se koi order nahi mila. Order # check karein ya <a class="underline font-bold" target="_blank" href="https://wa.me/${waNumber()}?text=${encodeURIComponent('Mera order track karna hai: ' + (input || phoneInput))}">WhatsApp par poochein</a>.</div>`;
-      return;
-    }
-    box.innerHTML = data.orders.map(o => {
-      const cancelled = o.status === 'Cancelled';
-      const reached = STEPS.indexOf(o.status);
-      const timeline = cancelled
-        ? '<div class="text-red-700 font-bold">✕ Order cancel ho gaya</div>'
-        : STEPS.map((st, i) => {
-            const h = (o.history || []).filter(x => x.status === st).pop();
-            const done = i <= reached;
-            return `<div class="flex items-start gap-2 ${done ? 'text-emerald-700 font-bold' : 'text-charcoal-400'}">
-              <span>${done ? '✓' : '○'}</span>
-              <span>${STEP_LABELS[st]}${h ? `<span class="block text-[10px] font-normal text-charcoal-500">${new Date(h.at).toLocaleString('en-PK')}${h.note ? ' • ' + escapeHtml(h.note) : ''}</span>` : ''}</span>
-            </div>`;
-          }).join('');
-      return `<div class="p-4 rounded-2xl bg-cream-50 border border-cream-200 space-y-3">
-        <div class="flex items-center justify-between pb-2 border-b border-cream-200">
-          <span class="font-bold text-forest-900">${escapeHtml(o.order_number)}</span>
-          <span class="font-bold px-2.5 py-0.5 rounded-full ${cancelled ? 'bg-red-100 text-red-700' : 'bg-emerald-100 text-emerald-700'}">${escapeHtml(o.status)}</span>
-        </div>
-        <div class="text-charcoal-600">${o.items.map(i => `${i.quantity}x ${escapeHtml(i.name)}`).join(', ')}</div>
-        <div class="space-y-2">${timeline}</div>
-      </div>`;
-    }).join('');
-  } catch (err) {
-    box.innerHTML = `<div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-800">Tracking abhi available nahi. <a class="underline font-bold" target="_blank" href="https://wa.me/${waNumber()}?text=${encodeURIComponent('Mera order track karna hai: ' + (input || phoneInput))}">WhatsApp par status poochein</a>.</div>`;
-  }
-}
-
 // Fetch Plants with fallback to embedded data
 async function fetchPlants() {
   const grid = document.getElementById('plants-grid');
@@ -681,13 +611,7 @@ async function fetchPlants() {
       filtered = filtered.filter(p => p.pet_friendly === 1);
     }
 
-    if (sort === 'price_asc') {
-      filtered.sort((a, b) => a.price - b.price);
-    } else if (sort === 'price_desc') {
-      filtered.sort((a, b) => b.price - a.price);
-    } else {
-      filtered.sort((a, b) => b.featured - a.featured);
-    }
+    filtered.sort((a, b) => b.featured - a.featured);
 
     allPlants = filtered;
     renderPlantsGrid(allPlants);
@@ -775,9 +699,6 @@ function renderPlantsGrid(plants) {
             <div class="flex items-center gap-1">
               <button onclick="openProductModal(${plant.id})" class="p-1.5 sm:p-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-forest-900 transition" title="View Angles & Options">
                 <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
-              </button>
-              <button onclick="quickAddToCart(${plant.id})" class="bg-forest-800 hover:bg-forest-700 text-white text-[10px] sm:text-xs font-bold px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl transition shadow-sm flex items-center gap-1">
-                <span>+ Add</span>
               </button>
             </div>
           </div>
@@ -921,7 +842,6 @@ function openProductModal(id) {
   `).join('');
 
   renderModalOptions(plant);
-  calculateModalPrice();
 }
 
 function setModalAngle(index) {
@@ -995,7 +915,7 @@ function renderModalOptions(plant) {
     <label class="p-2.5 rounded-xl border-2 ${idx === selectedSizeIndex ? 'border-forest-800 bg-forest-800/5 text-forest-900 font-bold' : 'border-cream-200 text-charcoal-700'} flex items-center justify-between cursor-pointer transition">
       <input type="radio" name="variant_size" value="${idx}" ${idx === selectedSizeIndex ? 'checked' : ''} onchange="onSizeSelect(${idx})" class="hidden">
       <span>${s.name}</span>
-      <span class="text-xs text-charcoal-500">${s.price_delta > 0 ? 'Optional upgrade' : 'Included'}</span>
+      <span class="text-xs text-charcoal-500">Included</span>
     </label>
   `).join('');
 
@@ -1006,7 +926,7 @@ function renderModalOptions(plant) {
         <input type="radio" name="variant_pot" value="${idx}" ${idx === selectedPotIndex ? 'checked' : ''} onchange="onPotSelect(${idx})" class="hidden">
         <span>🪴 ${p.name}</span>
       </div>
-      <span class="text-xs font-semibold text-terracotta-dark">${p.price_delta > 0 ? 'Optional upgrade' : 'Standard'}</span>
+      <span class="text-xs font-semibold text-terracotta-dark">Standard</span>
     </label>
   `).join('');
 }
@@ -1014,29 +934,16 @@ function renderModalOptions(plant) {
 function onSizeSelect(index) {
   selectedSizeIndex = index;
   renderModalOptions(currentModalPlant);
-  calculateModalPrice();
 }
 
 function onPotSelect(index) {
   selectedPotIndex = index;
   renderModalOptions(currentModalPlant);
-  calculateModalPrice();
 }
 
 function adjustModalQty(delta) {
   modalQty = Math.max(1, modalQty + delta);
   document.getElementById('modal-qty').innerText = modalQty;
-  calculateModalPrice();
-}
-
-function calculateModalPrice() {
-  if (!currentModalPlant) return 0;
-  const basePrice = currentModalPlant.price;
-  const sizeDelta = currentModalPlant.variants?.sizes?.[selectedSizeIndex]?.price_delta || 0;
-  const potDelta = currentModalPlant.variants?.pots?.[selectedPotIndex]?.price_delta || 0;
-  
-  const unitPrice = basePrice + sizeDelta + potDelta;
-  return unitPrice;
 }
 
 function closeProductModal() {
@@ -1044,108 +951,7 @@ function closeProductModal() {
   currentModalPlant = null;
 }
 
-function addModalItemToCart() {
-  if (!currentModalPlant) return;
-
-  const unitPrice = calculateModalPrice() / modalQty;
-  const sizeName = currentModalPlant.variants?.sizes?.[selectedSizeIndex]?.name || 'Standard';
-  const potName = currentModalPlant.variants?.pots?.[selectedPotIndex]?.name || 'Nursery Pot';
-
-  const cartItem = {
-    id: currentModalPlant.id,
-    name: currentModalPlant.name,
-    urdu_name: currentModalPlant.urdu_name || '',
-    image: currentModalPlant.images[0],
-    price: unitPrice,
-    size: sizeName,
-    pot: potName,
-    quantity: modalQty
-  };
-
-  const existingIdx = cart.findIndex(c => c.id === cartItem.id && c.size === cartItem.size && c.pot === cartItem.pot);
-  if (existingIdx > -1) {
-    cart[existingIdx].quantity += modalQty;
-  } else {
-    cart.push(cartItem);
-  }
-
-  saveCart();
-  closeProductModal();
-  toggleCartDrawer(true);
-}
-
-function quickAddToCart(id) {
-  const plant = allPlants.find(p => p.id === id) || FALLBACK_PLANTS.find(p => p.id === id);
-  if (!plant) return;
-
-  const cartItem = {
-    id: plant.id,
-    name: plant.name,
-    urdu_name: plant.urdu_name || '',
-    image: plant.images[0],
-    price: plant.price,
-    size: plant.variants?.sizes?.[0]?.name || 'Standard',
-    pot: plant.variants?.pots?.[0]?.name || 'Nursery Pot',
-    quantity: 1
-  };
-
-  const existingIdx = cart.findIndex(c => c.id === cartItem.id && c.size === cartItem.size && c.pot === cartItem.pot);
-  if (existingIdx > -1) {
-    cart[existingIdx].quantity += 1;
-  } else {
-    cart.push(cartItem);
-  }
-
-  saveCart();
-  toggleCartDrawer(true);
-}
-
-function orderModalItemViaWhatsApp() {
-  if (!currentModalPlant) return;
-  const unitPrice = calculateModalPrice() / modalQty;
-  const sizeName = currentModalPlant.variants?.sizes?.[selectedSizeIndex]?.name || 'Standard';
-  const potName = currentModalPlant.variants?.pots?.[selectedPotIndex]?.name || 'Nursery Pot';
-
-  const text = `🌿 *Order Inquiry - The Living Garden*
--------------------------
-*Plant:* ${currentModalPlant.name} (${currentModalPlant.urdu_name || ''})
-*Size:* ${sizeName}
-*Pot:* ${potName}
-*Quantity:* ${modalQty}
--------------------------
-Please confirm stock availability and delivery schedule in Lahore.`;
-
-  const url = `https://wa.me/${waNumber()}?text=${encodeURIComponent(text)}`;
-  window.open(url, '_blank');
-}
-
 // ==================== CART DRAWER OPERATIONS ====================
-function toggleCartDrawer(open) {
-  const drawer = document.getElementById('cart-drawer');
-  if (open) {
-    renderCart();
-    drawer.classList.remove('hidden');
-  } else {
-    drawer.classList.add('hidden');
-  }
-}
-
-function saveCart() {
-  try {
-    localStorage.setItem('lahore_botanica_cart', JSON.stringify(cart));
-  } catch (e) {}
-  updateCartBadge();
-}
-
-function updateCartBadge() {
-  const totalCount = cart.reduce((sum, item) => sum + item.quantity, 0);
-  const badge = document.getElementById('cart-count-badge');
-  if (badge) badge.innerText = totalCount;
-  const mobileBadge = document.getElementById('cart-count-badge-mobile');
-  if (mobileBadge) mobileBadge.innerText = totalCount;
-  const menuBadge = document.getElementById('menu-cart-badge');
-  if (menuBadge) menuBadge.innerText = totalCount;
-}
 
 // Mobile Filter Drawer Handlers
 function openMobileFilterDrawer() {
@@ -1180,174 +986,6 @@ function syncMobileFilter(type, value) {
     const check = document.getElementById('lahore-hardy-check');
     if (check) check.checked = !!value;
   }
-}
-
-function renderCart() {
-  const container = document.getElementById('cart-items-container');
-  if (!container) return;
-
-  if (cart.length === 0) {
-    container.innerHTML = `
-      <div class="text-center py-12 space-y-3">
-        <div class="text-4xl">🪴</div>
-        <div class="font-serif-luxury text-lg font-bold text-forest-900">Your Cart is Empty</div>
-        <p class="text-xs text-charcoal-500">Pick beautiful healthy plants to green up your space.</p>
-        <button onclick="toggleCartDrawer(false); if (!document.getElementById('plants-grid')) location.href='/shop';" class="text-xs font-bold text-terracotta underline">Explore Nursery Catalog</button>
-      </div>
-    `;
-    return;
-  }
-
-  container.innerHTML = cart.map((item, idx) => `
-    <div class="flex items-center gap-3 p-3 bg-cream-50 rounded-2xl border border-cream-200">
-      <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover bg-white">
-      <div class="flex-grow">
-        <div class="font-serif-luxury font-bold text-sm text-forest-900">${item.name}</div>
-        <div class="text-[10px] text-charcoal-500">${item.size} • ${item.pot}</div>
-      </div>
-      <div class="flex flex-col items-end gap-1.5">
-        <button onclick="removeCartItem(${idx})" class="text-xs text-red-500 hover:text-red-700 p-1">✕</button>
-        <div class="flex items-center border border-cream-200 bg-white rounded-lg text-xs">
-          <button onclick="updateCartItemQty(${idx}, -1)" class="px-2 py-0.5 font-bold">-</button>
-          <span class="px-1.5 font-bold">${item.quantity}</span>
-          <button onclick="updateCartItemQty(${idx}, 1)" class="px-2 py-0.5 font-bold">+</button>
-        </div>
-      </div>
-    </div>
-  `).join('');
-
-}
-
-function updateCartItemQty(index, delta) {
-  if (cart[index]) {
-    cart[index].quantity += delta;
-    if (cart[index].quantity <= 0) {
-      cart.splice(index, 1);
-    }
-    saveCart();
-    renderCart();
-  }
-}
-
-function removeCartItem(index) {
-  cart.splice(index, 1);
-  saveCart();
-  renderCart();
-}
-
-async function placeOnlineOrder() {
-  const name = document.getElementById('cust-name').value.trim();
-  const phone = document.getElementById('cust-phone').value.trim();
-  const area = document.getElementById('cust-area').value;
-  const address = document.getElementById('cust-address').value.trim();
-  const payment = document.getElementById('cust-payment').value;
-
-  if (!name || !phone || !address) {
-    alert('Please enter your Name, Phone Number, and Complete Address for delivery.');
-    return;
-  }
-
-  if (cart.length === 0) {
-    alert('Your cart is empty.');
-    return;
-  }
-
-  const btn = document.getElementById('place-order-btn');
-  if (btn) { btn.disabled = true; btn.dataset.label = btn.innerHTML; btn.innerHTML = 'Placing order...'; }
-  let res;
-  try {
-    res = await fetch('/api/orders', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        customer_name: name,
-        customer_phone: phone,
-        customer_address: address,
-        lahore_area: area,
-        payment_method: payment,
-        notes: document.getElementById('cust-notes')?.value.trim() || '',
-        items: cart.map(i => ({ id: i.id, size: i.size, pot: i.pot, quantity: i.quantity }))
-      })
-    });
-  } catch (err) {
-    res = null;
-  } finally {
-    if (btn) { btn.disabled = false; btn.innerHTML = btn.dataset.label || btn.innerHTML; }
-  }
-
-  // Server unreachable (static preview / offline): fall back to WhatsApp ordering
-  if (!res || res.status === 404 || res.status >= 500) {
-    checkoutViaWhatsApp();
-    return;
-  }
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok || !data.success) {
-    alert(data.error || 'Order place nahi ho saka. Dobara try karein.');
-    if (res.status === 400 || res.status === 409) fetchPlants();
-    return;
-  }
-  cart = [];
-  saveCart();
-  toggleCartDrawer(false);
-  showOrderConfirmation(data, { name, phone, address, area, payment });
-}
-
-function showOrderConfirmation(order, customer) {
-  const itemsText = order.items.map(i => `• ${i.quantity}x ${i.name} (${i.size})`).join('\n');
-  const waText = `🌿 *Order Confirmation - ${window.SITE_SETTINGS.store_name}*\n*Order #:* ${order.order_number}\n*Name:* ${customer.name}\n*Phone:* ${customer.phone}\n*Address:* ${customer.address}, ${customer.area}\n${itemsText}\n*Payment:* ${customer.payment.toUpperCase()}`;
-  let modal = document.getElementById('order-confirm-modal');
-  if (!modal) {
-    modal = document.createElement('div');
-    modal.id = 'order-confirm-modal';
-    modal.className = 'fixed inset-0 z-[60] bg-black/60 flex items-center justify-center p-4';
-    document.body.appendChild(modal);
-  }
-  modal.innerHTML = `
-    <div class="bg-white rounded-3xl max-w-md w-full p-6 text-center shadow-2xl space-y-3">
-      <div class="text-4xl">🎉</div>
-      <h3 class="font-serif-luxury text-xl font-bold text-forest-900">Order Confirmed!</h3>
-      <p class="text-xs text-charcoal-600">Aapka order number:</p>
-      <div class="font-mono text-lg font-bold text-forest-900 bg-cream-100 rounded-xl py-2 select-all">${escapeHtml(order.order_number)}</div>
-      <p class="text-[11px] text-charcoal-500">Hamari team jald call karke confirm karegi. Is number se aap "Track Order" page par status dekh sakte hain.</p>
-      <div class="flex flex-col gap-2 pt-2">
-        <a target="_blank" rel="noopener" href="https://wa.me/${waNumber()}?text=${encodeURIComponent(waText)}" class="btn-whatsapp px-4 py-3 rounded-xl text-xs font-bold">WhatsApp par confirm karein</a>
-        <button onclick="document.getElementById('order-confirm-modal').remove(); navigateToPage('track-order'); document.getElementById('track-order-input').value='${escapeHtml(order.order_number)}'; checkOrderStatus();" class="px-4 py-2.5 rounded-xl border border-cream-200 text-xs font-bold text-forest-900">Order track karein</button>
-        <button onclick="document.getElementById('order-confirm-modal').remove()" class="text-xs text-charcoal-500 py-1">Close</button>
-      </div>
-    </div>`;
-}
-
-function checkoutViaWhatsApp() {
-  const name = document.getElementById('cust-name')?.value.trim() || 'Customer';
-  const phone = document.getElementById('cust-phone')?.value.trim() || 'N/A';
-  const area = document.getElementById('cust-area')?.value || 'Lahore';
-  const address = document.getElementById('cust-address')?.value.trim() || 'Lahore';
-
-  if (cart.length === 0) {
-    alert('Your cart is empty.');
-    return;
-  }
-
-  const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
-  const delivery = deliveryFeeFor(subtotal);
-  const total = subtotal + delivery;
-
-  let itemsText = cart.map(item => `• ${item.quantity}x ${item.name} (${item.size}, ${item.pot})`).join('\n');
-
-  const text = `🌿 *New Plant Order - The Living Garden*
--------------------------
-*Customer:* ${name}
-*Phone:* ${phone}
-*Address:* ${address}, ${area}
--------------------------
-*Ordered Plants:*
-${itemsText}
--------------------------
-*Payment:* Cash on Delivery in Lahore
--------------------------
-Please confirm order dispatch.`;
-
-  window.open(`https://wa.me/${waNumber()}?text=${encodeURIComponent(text)}`, '_blank');
 }
 
 // ==================== INTERACTIVE BEFORE / AFTER SLIDER ====================
@@ -1542,28 +1180,12 @@ function renderWishlistItems() {
         <div class="font-bold text-xs text-forest-900 line-clamp-1">${plant.name}</div>
       </div>
       <div class="flex flex-col gap-1.5 items-end">
-        <button onclick="quickAddToCart(${plant.id}); toggleWishlist(${plant.id});" class="bg-forest-800 hover:bg-forest-700 text-white text-[10px] font-bold px-2.5 py-1 rounded-lg transition" title="Move to Cart">
-          + Cart
-        </button>
         <button onclick="toggleWishlist(${plant.id})" class="text-[10px] text-charcoal-400 hover:text-rose-600 transition" title="Remove">
           ✕ Remove
         </button>
       </div>
     </div>
   `).join('');
-}
-
-function moveAllWishlistToCart() {
-  if (wishlist.length === 0) return;
-  wishlist.forEach(id => {
-    quickAddToCart(id);
-  });
-  wishlist = [];
-  localStorage.setItem('lb_wishlist', JSON.stringify(wishlist));
-  updateWishlistBadges();
-  renderWishlistItems();
-  toggleWishlistDrawer(false);
-  toggleCartDrawer(true);
 }
 
 function showWishlistToast(msg) {
@@ -1656,7 +1278,7 @@ function diagnosePlantIssue(key) {
       <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
         <span class="text-[11px] text-charcoal-500 italic">Kya pauday ki halat mazeed kharab ho rahi hai?</span>
         <a href="https://wa.me/${waNumber()}?text=${encodeURIComponent(issue.whatsappMsg)}" target="_blank" class="btn-whatsapp px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm">
-          <span>Consult Dr. Botanica on WhatsApp (Free)</span>
+          <span>Consult Dr. Botanica on WhatsApp</span>
         </a>
       </div>
     </div>
@@ -2107,7 +1729,7 @@ function renderCityDetailPage(slug) {
         <div class="text-center max-w-2xl mx-auto mb-6">
           <span class="text-xs font-bold text-terracotta uppercase tracking-widest">Coverage Areas</span>
           <h3 class="font-serif-luxury text-2xl font-bold text-white mt-1">Housing Societies & Sectors in ${city.name}</h3>
-          <p class="text-xs text-cream-100/70 mt-1">In ilaqon ke liye site visit request ki ja sakti hai:</p>
+          <p class="text-xs text-cream-100/70 mt-1">In ilaqon ke liye WhatsApp par project ki baat ki ja sakti hai:</p>
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">

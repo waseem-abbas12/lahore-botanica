@@ -1,5 +1,5 @@
 // Hand-written content for the Lahore and Islamabad service pages (keyed by URL slug).
-// General horticulture guidance plus local cost drivers. No figures: costs are quoted after a site visit.
+// General horticulture guidance plus local cost drivers. No figures: costs depend on scope and area.
 export const LOCAL_PAGES = {
   'lawn-grass-installation-lahore': {
     desc: 'Lawn grass in Lahore: soil and drainage preparation, spring or monsoon-end laying, summer watering. Grass choice and cost depend on area and soil work.',
@@ -17,7 +17,7 @@ export const LOCAL_PAGES = {
     ]
   },
   'lawn-grass-installation-islamabad': {
-    desc: 'Lawn grass in Islamabad: clay and stony soil preparation, slope drainage, spring laying and winter dormancy care. Free site visit and itemised quote.',
+    desc: 'Lawn grass in Islamabad: clay and stony soil preparation, slope drainage, spring laying and winter dormancy care. Project discussion.',
     lead: 'Islamabad me lawn ko barish ka bahao aur sardi ka kora, dono jhelne parte hain.',
     facts: [['Laying window', 'March to April; monsoon-end also works if roots have time before frost'], ['Cold behaviour', 'Warm-season grasses turn brown in winter and green up in spring'], ['Main risk', 'Slopes washing out and water trapped over clay']],
     sections: [
@@ -32,7 +32,7 @@ export const LOCAL_PAGES = {
     ]
   },
   'villa-farmhouse-landscaping-lahore': {
-    desc: 'Villa and farmhouse landscaping in Lahore: kanal lawns, west-side shade, privacy hedges and water planning. Cost depends on scope, quoted after a site visit.',
+    desc: 'Villa and farmhouse landscaping in Lahore: kanal lawns, west-side shade, privacy hedges and water planning. Cost depends on scope and area.',
     lead: 'Kanal ghar se Bedian belt ke farmhouse tak: shaam ki dhoop, privacy aur paani ko pehle plan karein.',
     facts: [['Cost drivers', 'Lawn area, palms, hardscape, water and lighting scope'], ['Palms', 'Date palms, installed to suit size and access'], ['Plan first for', 'West sun, boundary privacy and summer water demand']],
     sections: [
@@ -64,7 +64,7 @@ export const LOCAL_PAGES = {
   'rooftop-terrace-gardens-lahore': {
     desc: 'Rooftop gardens in Lahore: slab check, waterproofing, heat-tolerant plants, shade and drip irrigation. Cost depends on roof load, waterproofing and planters.',
     lead: 'Lahore ki chhat garmiyon me zameen se kahin zyada tapti hai, is liye saya aur waterproofing pehle.',
-    facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; quoted after a site visit'], ['Hardest months', 'May and June heat, then monsoon downpours'], ['Sunny-roof plants', 'Bougainvillea, portulaca, succulents, lemongrass']],
+    facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; cost depends on scope'], ['Hardest months', 'May and June heat, then monsoon downpours'], ['Sunny-roof plants', 'Bougainvillea, portulaca, succulents, lemongrass']],
     sections: [
       { h: 'Heat on the slab', p: ['Seedhi dhoop me chhote gamle jaldi sookhte aur jarein garam hoti hain. Gehre, halke rang ke planters aur mulch behtar rehte hain.', 'A pergola or shade cloth over seating, fixed without puncturing the membrane, extends the hours you can use the roof. Check that artificial turf is not left as the only surface where children walk at midday; it gets very hot.'] },
       { h: 'Monsoon on the roof', list: ['Roof drains kept clear and reachable under decking', 'Planters raised so water can flow beneath', 'Filter fabric so soil does not wash into outlets', 'Light furniture secured before storms'] }
@@ -77,9 +77,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'rooftop-terrace-gardens-islamabad': {
-    desc: 'Rooftop and terrace gardens in Islamabad: waterproofing, rain drainage, wind-stable planters and frost-tolerant plants. Free site visit and quote.',
+    desc: 'Rooftop and terrace gardens in Islamabad: waterproofing, rain drainage, wind-stable planters and frost-tolerant plants. Project discussion.',
     lead: 'Islamabad ki chhat par tez barish, hawa aur sardi teeno ka hisab rakhna parta hai.',
-    facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; quoted after a site visit'], ['Watch for', 'Blocked outlets in heavy rain and frost on exposed pots'], ['Hardy picks', 'Rosemary, dwarf conifers, ornamental grasses, winter pansies']],
+    facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; cost depends on scope'], ['Watch for', 'Blocked outlets in heavy rain and frost on exposed pots'], ['Hardy picks', 'Rosemary, dwarf conifers, ornamental grasses, winter pansies']],
     sections: [
       { h: 'Rain, wind and anchoring', p: ['Barish me sab se pehle drain band hote hain. Planters ko outlets se door rakhein aur har outlet tak haath pohanchna chahiye.', 'Tall pots, screens and umbrellas can topple in gusty weather. Use wide, weighted containers and check that any structure is fixed to a suitable part of the building.'] },
       { h: 'Protecting plants from frost', list: ['Move tender plants next to a wall or under cover', 'Water in the morning in winter, not late evening', 'Keep pots off standing water', 'Expect summer flowers to be replaced with winter annuals'] }
@@ -92,9 +92,9 @@ export const LOCAL_PAGES = {
     ]
   },
   'vertical-gardens-lahore': {
-    desc: 'Vertical gardens in Lahore: green walls matched to sun direction, drip timers for summer and dust cleaning in smog season. Quoted after a site visit.',
+    desc: 'Vertical gardens in Lahore: green walls matched to sun direction, drip timers for summer and dust cleaning in smog season. Cost depends on scope and area.',
     lead: 'Lahore me deewar ka rukh tay karta hai ke green wall khilegi ya jhulsegi.',
-    facts: [['Easiest wall', 'East-facing, or bright shade'], ['Hardest wall', 'West-facing masonry in May and June'], ['Cost drivers', 'Wall area, system and plants, quoted after a site visit']],
+    facts: [['Easiest wall', 'East-facing, or bright shade'], ['Hardest wall', 'West-facing masonry in May and June'], ['Cost drivers', 'Wall area, system and plants; cost depends on scope']],
     sections: [
       { h: 'Read the wall first', p: ['West deewar dopahar ke baad garmi jama karti hai. Wahan sirf sakht-jaan paude, hawa ke liye gap aur zyada baar chalne wala drip kaam karta hai.', 'Damp or peeling plaster should be repaired before a frame goes up. A green wall hides a seepage problem; it does not cure it.'] },
       { h: 'Dust and smog care', list: ['Rinse foliage gently in the dry, dusty months', 'Flush drip emitters so salts and grit do not block them', 'Trim before upper plants shade the lower rows', 'Keep spare plants for replacements after peak summer'] }
