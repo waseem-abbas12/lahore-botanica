@@ -234,12 +234,13 @@ for (const s of SERVICES) {
           <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">${s.grassTable.map(g => `
             <div class="bg-white rounded-2xl border border-cream-200 p-5 card-elevation"><h3 class="font-serif-luxury text-lg font-bold text-forest-900">${esc(g.name)}</h3><div class="text-terracotta font-bold text-sm mt-1">${esc(g.rate)}</div><p class="text-xs text-charcoal-500 mt-2 leading-relaxed">${esc(g.note)}</p></div>`).join('')}
           </div>` : '';
+  const svcFaqs = [...s.faqs, { q: 'Do you sell plants?', a: 'No retail plant sales. The Living Garden takes on turnkey landscaping projects, and planting is part of the project. Book a free site visit on WhatsApp or call +92 309 4720705.' }];
   page({
     url, active: 'services', image: '/' + s.image, priority: 0.85,
     title: s.metaTitle, desc: s.metaDesc,
     ld: [crumbs([['Home', '/'], ['Services', '/services'], [s.name, url]]),
       { '@type': 'Service', '@id': SITE + url + '#service', name: s.name, serviceType: s.name, description: s.metaDesc, image: SITE + '/' + s.image, provider: { '@id': SITE + '/#business' }, areaServed: { '@type': 'Country', name: 'Pakistan' }, url: SITE + url },
-      faqLd(s.faqs)],
+      faqLd(svcFaqs)],
     body: hero({ list: [['Home', '/'], ['Services', '/services'], [s.name, url]], badge: esc(s.tag) + ' • Nationwide', h1a: s.name.split(' ').slice(0, -2).join(' ') || s.name, h1b: s.name.split(' ').slice(-2).join(' '), lead: esc(s.short) })
       + wrap(`
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
@@ -247,7 +248,7 @@ for (const s of SERVICES) {
             <span class="text-terracotta text-[10px] sm:text-xs font-bold uppercase tracking-widest">Overview</span>
             <h2 class="font-serif-luxury text-2xl sm:text-3xl font-bold text-forest-900 leading-snug">How We Deliver <span class="italic font-normal text-terracotta">${esc(s.name)}</span></h2>
             ${s.intro.map(p => `<p class="text-sm text-charcoal-700 leading-relaxed">${esc(p)}</p>`).join('')}
-            <div class="bg-terracotta-light border border-terracotta/30 rounded-2xl p-4 text-xs sm:text-sm text-charcoal-900 leading-relaxed"><strong class="text-terracotta-dark">Cost:</strong> ${esc(s.price)}</div>
+            <div class="bg-terracotta-light border border-terracotta/30 rounded-2xl p-4 text-xs sm:text-sm text-charcoal-900 leading-relaxed"><strong class="text-terracotta-dark">Cost:</strong> ${esc(s.price)} <strong>Free Site Visit.</strong></div>
           </div>
           <div class="rounded-3xl overflow-hidden card-elevation border border-cream-200"><img src="/${s.image}" alt="${esc(s.name)}" class="w-full h-64 sm:h-96 object-cover"></div>
         </div>${grass}`)
@@ -257,7 +258,7 @@ for (const s of SERVICES) {
           <div class="bg-cream-50 rounded-3xl border border-cream-200 p-5 sm:p-7"><h2 class="font-serif-luxury text-xl sm:text-2xl font-bold text-forest-900 mb-4">Best <span class="italic font-normal text-terracotta">Suited For</span></h2>${ticks(s.bestFor)}</div>
         </div>
         ${processSteps()}`, 'bg-white')
-      + faqBlock(s.faqs)
+      + faqBlock(svcFaqs)
       + wrap(sectionHead('Explore More', 'Related', 'Services') + `
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">${s.related.map(r => serviceCard(svcBy[r])).join('')}</div>
         ${s.links ? linkPills('Compare Options', s.links) : ''}${cityLinks.length ? linkPills('Available Locally', cityLinks) : ''}${cityPills()}`)
@@ -287,7 +288,7 @@ for (const c of CITY_SERVICE_CITIES) for (const ss of CITY_SERVICE_SLUGS) {
   const local = LOCAL_PAGES[`${ss}-${c}`];
   const short = shortName(ss);
   const title = `${short} in ${city.name} | ${BRAND}`;
-  const desc = local ? local.desc : `${s.name} in ${city.name} by ${BRAND}. Call or WhatsApp +92 309 4720705 to discuss your project.`;
+  const desc = local ? local.desc : `${s.name} in ${city.name} by ${BRAND}. Free site visit. Call or WhatsApp +92 309 4720705.`;
   const faqs = local ? local.faqs : [
     { q: `Do you provide ${short.toLowerCase()} in ${city.name}?`, a: `Yes. ${BRAND} provides ${s.name.toLowerCase()} in ${city.name}, including ${ang.areas}. Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.` },
     { q: `What should I keep in mind for ${city.name}'s climate?`, a: ang.challenge + ' ' + ang.water },

@@ -86,6 +86,7 @@ export const LOCAL_PAGES = {
     ],
     checkTitle: 'Before Waterproofing', check: ['Cracks around parapets and drain pipes', 'Load the slab can safely carry', 'North-side shade that stays damp', 'Access for carrying soil and planters upstairs'],
     faqs: [
+      { q: 'Can a rooftop garden be built on any roof?', a: 'No. The slab load, waterproofing and roof drainage are checked at the free site visit first, and a structural engineer should confirm heavy features.' },
       { q: 'Kya sardi me chhat ke paudon ko paani dena band kar dein?', a: 'Band nahi, kam karein. Mitti check kar ke subah paani dein. Geeli aur thandi mitti me jarein gal sakti hain.' },
       { q: 'Is wooden decking suitable for an open terrace?', a: 'It can be, if treated and laid on supports that let water drain and air move underneath. It needs periodic sealing; composite boards or outdoor tiles need less.' },
       { q: 'Which plants handle a windy top floor?', a: 'Low, flexible or small-leaved plants such as rosemary and ornamental grasses usually cope better than broad-leaved tropicals.' }
@@ -161,6 +162,7 @@ export const LOCAL_PAGES = {
     ],
     checkTitle: 'First Visit Review', check: ['Bare or compacted lawn areas', 'Hedges that have thinned at the base', 'Leaking or blocked irrigation points', 'Plants sited in the wrong light'],
     faqs: [
+      { q: 'Who waters the garden after handover?', a: 'Watering and mowing follow the routine agreed at handover. It says who does the watering, how often and when the first mowing is due. A maintenance plan can take this over after a free site visit.' },
       { q: 'June me paude murjha jayein to kya zyada paani dein?', a: 'Pehle mitti check karein. Dopahar me patte dhalak sakte hain jabke mitti geeli ho. Sookhi ho to subah gehra paani dein aur mulch bichayein.' },
       { q: 'When should bougainvillea and hedges be pruned?', a: 'Trim hedges lightly and often in the growing season. Give bougainvillea a firmer cut after a flowering flush, and avoid heavy cutting in peak heat.' },
       { q: 'How often should a gardener visit a home lawn?', a: 'Weekly visits suit most lawns from spring to the end of the monsoon; fortnightly can be enough in winter.' }

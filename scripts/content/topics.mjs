@@ -28,6 +28,7 @@ export const TOPICS = [
       { h: 'How to keep cost under control', list: ['Get one master plan, then build in phases', 'Lay sprinkler pipes before the grass', 'Spend on soil and leveling, save on decorative extras first', 'Use hardy local plants and young hedges', 'Ask for a clear scope, not a lump sum'] }
     ],
     faqs: [
+      { q: 'What is covered after the free site visit?', a: 'Soil work, grass, plants, hardscape and irrigation are discussed as separate parts of the scope. Book a free site visit on WhatsApp or call +92 309 4720705.' },
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
