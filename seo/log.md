@@ -62,3 +62,14 @@
 2026-12-15 NEW /graveyard-boundary-greenery
 2026-12-15 FAQ /services/commercial-society-landscaping
 2026-12-15 FAQ /villa-farmhouse-landscaping-lahore
+2026-12-15 NEW /villa-swimming-pool-surround
+2026-12-15 NEW /house-front-garden-small-plot
+2026-12-15 NEW /family-house-backyard-design
+2026-12-15 NEW /bungalow-driveway-greenery
+2026-12-15 NEW /home-kitchen-garden-beds
+2026-12-15 NEW /shop-frontage-planters
+2026-12-15 NEW /commercial-entrance-lighting
+2026-12-15 NEW /gym-outdoor-training-zone
+2026-12-15 NEW /gated-community-gate-landscaping
+2026-12-15 NEW /tree-pruning-home-garden
+2026-12-15 NEW /car-showroom-frontage-greenery
