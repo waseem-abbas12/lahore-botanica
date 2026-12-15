@@ -27,17 +27,28 @@
 - [ ] NEW PAGE /water-saving-garden-pakistan: plants and drip layout for low water
 - [ ] NEW PAGE /shade-garden-plants-pakistan: what grows in shaded courtyards
 - [ ] NEW PAGE /courtyard-garden-design-pakistan: drainage and light in internal courtyards
-- [ ] NEW PAGE /villa-swimming-pool-surround: pool-edge planting, non-slip paving and shade for a villa pool
-- [ ] NEW PAGE /house-front-garden-small-plot: front lawn, parking edge and planters for a small house plot
-- [ ] NEW PAGE /family-house-backyard-design: backyard for play, laundry, seating and a kitchen garden
-- [ ] NEW PAGE /bungalow-driveway-greenery: driveway edges and planting strips that keep the car path clear
-- [ ] NEW PAGE /home-kitchen-garden-beds: raised vegetable and herb beds for a family home
-- [ ] NEW PAGE /shop-frontage-planters: retail shop frontage planters that keep the signboard and doorway visible
-- [ ] NEW PAGE /commercial-entrance-lighting: lighting for commercial frontages, car parks and walkways
-- [ ] NEW PAGE /gym-outdoor-training-zone: outdoor training area with shade, turf and drainage
-- [ ] NEW PAGE /gated-community-gate-landscaping: entry gate greenery and a welcoming approach road
-- [ ] NEW PAGE /tree-pruning-home-garden: safe pruning and shaping of mature trees around a home
-- [ ] NEW PAGE /car-showroom-frontage-greenery: showroom frontage greenery that leaves display bays and test-drive routes clear
+- [ ] NEW PAGE /corporate-office-roof-terrace: staff terrace garden on an office roof, with load and waterproofing checks
+- [ ] NEW PAGE /plot-development-site-clearing: landscaping after construction, with levelling, topsoil and first planting
+- [ ] NEW PAGE /rental-property-low-maintenance-garden: easy garden for landlords, with low-water planting and simple upkeep
+- [ ] NEW PAGE /commercial-plot-boundary-screen: boundary screening for commercial plots, with dust and noise buffer planting
+- [ ] NEW PAGE /pharmacy-frontage-planters: pharmacy entrance planters that keep the sign and the door clear
+- [ ] NEW PAGE /community-hall-garden: community hall lawn and shaded seating for family events
+- [ ] NEW PAGE /farmhouse-pond-edge-planting: pond edge planting, bank stability and safe paths for a farmhouse
+- [ ] NEW PAGE /coworking-space-terrace-garden: shared terrace garden for a coworking space, with shade and seating
+- [ ] NEW PAGE /townhouse-front-court: small shared front court for townhouses, with planting and parking edge
+- [ ] NEW PAGE /bungalow-parking-court: parking court with grass pavers, planting edge and drainage for a bungalow
+- [ ] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines
+- [x] NEW PAGE /villa-swimming-pool-surround: pool-edge planting, non-slip paving and shade for a villa pool
+- [x] NEW PAGE /house-front-garden-small-plot: front lawn, parking edge and planters for a small house plot
+- [x] NEW PAGE /family-house-backyard-design: backyard for play, laundry, seating and a kitchen garden
+- [x] NEW PAGE /bungalow-driveway-greenery: driveway edges and planting strips that keep the car path clear
+- [x] NEW PAGE /home-kitchen-garden-beds: raised vegetable and herb beds for a family home
+- [x] NEW PAGE /shop-frontage-planters: retail shop frontage planters that keep the signboard and doorway visible
+- [x] NEW PAGE /commercial-entrance-lighting: lighting for commercial frontages, car parks and walkways
+- [x] NEW PAGE /gym-outdoor-training-zone: outdoor training area with shade, turf and drainage
+- [x] NEW PAGE /gated-community-gate-landscaping: entry gate greenery and a welcoming approach road
+- [x] NEW PAGE /tree-pruning-home-garden: safe pruning and shaping of mature trees around a home
+- [x] NEW PAGE /car-showroom-frontage-greenery: showroom frontage greenery that leaves display bays and test-drive routes clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
