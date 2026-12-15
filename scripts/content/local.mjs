@@ -43,7 +43,8 @@ export const LOCAL_PAGES = {
     faqs: [
       { q: '1 kanal ghar me lawn kitna rakhna chahiye?', a: 'Iska ek jawab nahi. Bachon aur mehmanon ke liye khula hissa chahiye to lawn bara rakhein; paani aur mali ka kharcha kam karna ho to beds, paving aur darakht barhayein.' },
       { q: 'Which boundary planting gives privacy?', a: 'Clipped ficus hedging is a common choice for a dense screen, but its roots are vigorous, so keep it away from foundations, drains and water tanks. Bougainvillea on a frame is a lighter option for sunny walls.' },
-      { q: 'Should farmhouse trees go in before the lawn?', a: 'Yes. Digging tree pits and moving heavy rootballs across a finished lawn damages it, so trees and buried services come first.' }
+      { q: 'Should farmhouse trees go in before the lawn?', a: 'Yes. Digging tree pits and moving heavy rootballs across a finished lawn damages it, so trees and buried services come first.' },
+      { q: 'What should I share before the free site visit?', a: 'Share the plot or lawn size with a rough sketch or photos, the water source and whether it has been tested, the power supply, the areas you want first, and how the garden will be used. Send these on WhatsApp or call +92 309 4720705 to book a Free Site Visit.' }
     ]
   },
   'villa-farmhouse-landscaping-islamabad': {
