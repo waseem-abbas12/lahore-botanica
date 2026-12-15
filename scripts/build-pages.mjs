@@ -459,6 +459,7 @@ for (const t of TOPICS) {
       + `
     <section class="py-10 sm:py-14 bg-white px-4 sm:px-6 lg:px-8 border-b border-cream-200">
       <div class="max-w-4xl mx-auto">${table}
+        ${t.answer ? `<p class="text-base sm:text-lg text-charcoal-800 font-semibold leading-relaxed mb-6">${esc(t.answer)}</p>` : ''}
         <img src="/${t.image}" alt="${esc(t.h1a + ' ' + t.h1b)}" class="w-full h-56 sm:h-80 object-cover rounded-3xl card-elevation mb-6">
         ${t.sections.map(sec => `
         <h2 class="font-serif-luxury text-xl sm:text-2xl font-bold text-forest-900 mt-8 mb-3">${esc(sec.h)}</h2>
