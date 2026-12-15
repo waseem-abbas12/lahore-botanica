@@ -62,3 +62,4 @@
 2026-12-15 NEW /graveyard-boundary-greenery
 2026-12-15 FAQ /services/commercial-society-landscaping
 2026-12-15 FAQ /villa-farmhouse-landscaping-lahore
+2026-12-15 keyword check skipped: no Pakistan landscaping keyword could be verified top-3 with free checks (WebSearch on 3 queries: landscaping company Lahore, landscaping company Islamabad, the living garden landscaping Pakistan; thelivinggarden.online not in returned results; Search Console baseline pos 18-33). No content work today; segment rotation not advanced.
