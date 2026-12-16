@@ -4,8 +4,8 @@ export const TOPICS = [
   // ---------- COST KEYWORDS ----------
   {
     slug: 'landscaping-price-pakistan', kw: 'landscaping price in Pakistan / landscaping cost guide',
-    title: 'Landscaping Cost in Pakistan 2026 | What Affects Cost',
-    desc: 'Landscaping cost in Pakistan: what sets the cost of lawns, grass, rooftops, sprinklers, lighting and rockeries, and how the scope is agreed for each project.',
+    title: 'Landscaping Price in Pakistan: What Sets It | Free Site Visit',
+    desc: 'Landscaping price in Pakistan depends on lawn area, grass type, rooftop work, sprinklers and lighting. Book a Free Site Visit to get your scope.',
     badge: '💰 Cost Guide 2026', h1a: 'Landscaping Cost', h1b: 'in Pakistan (2026)',
     lead: 'Garden banwane me kitna kharcha aata hai? Yahan dekhein ke cost kin cheezon par depend karta hai: lawn, grass, chhat, paani aur raushni. Final cost project ke scope ke hisab se tay hota hai.',
     image: 'images/projects/villa-landscaping.jpg',
@@ -37,8 +37,8 @@ export const TOPICS = [
   },
   {
     slug: 'lawn-grass-price-pakistan', kw: 'grass price in Pakistan / American grass price / Korean grass price',
-    title: 'Lawn Grass Cost in Pakistan | American, Dhaka & Korean Grass',
-    desc: 'Lawn grass cost in Pakistan: American (Bermuda), Fine Dhaka and Korean (Zoysia) grass compared, supply-only vs installed work, and how to choose.',
+    title: 'Lawn Grass Price in Pakistan: American, Dhaka, Korean',
+    desc: 'Compare American, Fine Dhaka and Korean lawn grass in Pakistan: what each suits, why installation depends on scope, and a Free Site Visit.',
     badge: '🌱 Grass Guide', h1a: 'Lawn Grass Cost', h1b: 'in Pakistan',
     lead: 'American, Dhaka ya Korean grass: kaun si grass kis kaam ki hai, supply aur installation me kya farq hai, aur aap ke lawn ke liye konsi theek hai.',
     image: 'images/projects/carpet-grass-turf.jpg',

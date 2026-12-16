@@ -132,3 +132,6 @@
 - [ ] NEW PAGE /balcony-railing-planters: railing planters with wind, load and drainage limits
 - [ ] NEW PAGE /terrace-privacy-screening: privacy screen planting between neighbouring terraces or balconies
 - [ ] NEW PAGE /bungalow-side-lane-greenery: side lane planting for a bungalow, with access and drainage kept clear
+- [ ] OWNER DECISION: consolidate or differentiate about 30 service-city pages (same template, only the city changes) and about 20 thin single-sector pages (doorway risk, flagged by the 2026-12-16 review)
+- [ ] OWNER DECISION: confirm or remove the "12-acre mother nursery, Bedian Road" claim (about page) and "Coastal Paspalum" grass mention; neither is in the confirmed facts
+- [ ] Google Business Profile: set up as a service-area business (no street address), add Islamabad as a service area, never a second profile
