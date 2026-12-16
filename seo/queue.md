@@ -8,18 +8,18 @@
 - [x] NEW PAGE /daycare-montessori-garden: child-safe small outdoor learning garden
 - [x] NEW PAGE /apartment-building-common-areas: podium, entrance and rooftop greenery
 - [x] NEW PAGE /graveyard-boundary-greenery: low-water boundary planting and paths
-- [ ] NEW PAGE /roadside-green-belt-median: hardy planting and sightlines
-- [ ] NEW PAGE /warehouse-logistics-frontage: dust screening without blocking trucks
-- [ ] NEW PAGE /guest-house-garden: low-upkeep lawn and sitting areas
-- [ ] NEW PAGE /museum-library-grounds: quiet courtyards and seating
-- [ ] NEW PAGE /club-resort-landscape-care: large lawn zones and maintenance planning
-- [ ] NEW PAGE /5-marla-front-garden: small-space greenery ideas
-- [ ] NEW PAGE /farmhouse-orchard-planning: fruit tree spacing and watering
-- [ ] NEW PAGE /indoor-office-plant-care: light, watering and replacement
-- [ ] NEW PAGE /lawn-renovation-after-construction: clearing rubble and rebuilding soil
-- [ ] NEW PAGE /rain-garden-drainage: handling standing water with planting
-- [ ] NEW PAGE /10-marla-house-garden-design: front and side garden layout ideas
-- [ ] NEW PAGE /1-kanal-house-lawn-design: lawn, beds, pathway and irrigation layout
+- [x] NEW PAGE /roadside-green-belt-median: hardy planting and sightlines
+- [x] NEW PAGE /warehouse-logistics-frontage: dust screening without blocking trucks
+- [x] NEW PAGE /guest-house-garden: low-upkeep lawn and sitting areas
+- [x] NEW PAGE /museum-library-grounds: quiet courtyards and seating
+- [x] NEW PAGE /club-resort-landscape-care: large lawn zones and maintenance planning
+- [x] NEW PAGE /5-marla-front-garden: SKIPPED 2026-12-16, near-duplicate of /house-front-garden-small-plot small-space greenery ideas
+- [x] NEW PAGE /farmhouse-orchard-planning: fruit tree spacing and watering
+- [x] NEW PAGE /indoor-office-plant-care: light, watering and replacement
+- [x] NEW PAGE /lawn-renovation-after-construction: clearing rubble and rebuilding soil
+- [x] NEW PAGE /rain-garden-drainage: handling standing water with planting
+- [x] NEW PAGE /10-marla-house-garden-design: SKIPPED 2026-12-16, near-duplicate of /house-front-garden-small-plot front and side garden layout ideas
+- [x] NEW PAGE /1-kanal-house-lawn-design: lawn, beds, pathway and irrigation layout
 - [ ] NEW PAGE /terrace-seating-garden-ideas: load, shade and planters for terraces
 - [ ] NEW PAGE /new-house-garden-checklist: what to settle before construction ends
 - [ ] NEW PAGE /commercial-garden-maintenance-contract: what a maintenance plan should cover
@@ -38,6 +38,18 @@
 - [ ] NEW PAGE /townhouse-front-court: small shared front court for townhouses, with planting and parking edge
 - [ ] NEW PAGE /bungalow-parking-court: parking court with grass pavers, planting edge and drainage for a bungalow
 - [ ] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines
+- [ ] NEW PAGE /bakery-cafe-outdoor-seating: outdoor seating planters and shade for a bakery or cafe frontage
+- [ ] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
+- [ ] NEW PAGE /student-hostel-courtyard: hostel courtyard with shaded seating and wear-resistant lawn
+- [ ] NEW PAGE /bus-terminal-forecourt: forecourt planting that keeps bus bays and pedestrian lines clear
+- [ ] NEW PAGE /commercial-parking-lot-greenery: tree shade and planting islands for an office or mall car park
+- [ ] NEW PAGE /community-park-walking-track: walking track edge planting, benches and drainage for a public park
+- [ ] NEW PAGE /funeral-hall-garden: quiet, low-maintenance garden and entrance planting for a funeral hall
+- [ ] NEW PAGE /police-station-compound: compound planting that keeps sightlines and gate access clear
+- [ ] NEW PAGE /urban-pocket-park: small pocket park in a dense area with seating and shade planting
+- [ ] NEW PAGE /home-dog-friendly-lawn: lawn and planting for a home with pets, with tough grass and safe plants
+- [ ] NEW PAGE /home-cooling-garden-design: planting on the west wall and shade layout to cut heat on a home
+- [ ] NEW PAGE /farmhouse-entrance-avenue: avenue trees and entrance drive planting for a farmhouse
 - [x] NEW PAGE /villa-swimming-pool-surround: pool-edge planting, non-slip paving and shade for a villa pool
 - [x] NEW PAGE /house-front-garden-small-plot: front lawn, parking edge and planters for a small house plot
 - [x] NEW PAGE /family-house-backyard-design: backyard for play, laundry, seating and a kitchen garden
@@ -86,7 +98,13 @@
 - [x] /contact: FAQ "When can I reach you?" answering with WhatsApp/phone and 8 AM-9 PM daily hours
 - [x] /services/commercial-society-landscaping: FAQ on phasing work so an office or plaza stays usable
 - [x] /villa-farmhouse-landscaping-lahore: FAQ on what to share before the free site visit
-- [ ] /villa-farmhouse-landscaping-islamabad: FAQ on slope and drainage checks for a farmhouse plot
-- [ ] /rooftop-terrace-gardens-lahore: FAQ on summer heat and watering for rooftop plants
+- [x] /villa-farmhouse-landscaping-islamabad: FAQ on slope and drainage checks for a farmhouse plot
+- [x] /rooftop-terrace-gardens-lahore: FAQ on summer heat and watering for rooftop plants
 - [ ] /garden-maintenance-islamabad: FAQ on winter garden care
 - [ ] /vertical-gardens-lahore: FAQ on watering and drainage for a wall garden
+- [ ] /landscaping-price-pakistan: FAQ "Why do two quotes for the same garden differ?" answering with scope, specification and site-condition differences (no numbers)
+- [ ] /lawn-grass-price-pakistan: FAQ "Can grass be laid in summer?" answering with the planting seasons and watering needs (no numbers)
+- [ ] /sprinkler-system-price-pakistan: FAQ "Can a sprinkler system be added to an existing lawn?" answering with pipe routing and head layout checks (no numbers)
+- [ ] /services/rooftop-terrace-gardens: FAQ "How is the weight of a rooftop garden checked?" answering with the structural check and load planning from the site visit
+- [ ] /services/commercial-society-landscaping: FAQ "What should a society committee approve before work starts?" answering with the plan, phasing and approval steps
+- [ ] /garden-maintenance-lahore: FAQ "Can you maintain a garden you did not design?" answering with the site review and routine agreed before handover

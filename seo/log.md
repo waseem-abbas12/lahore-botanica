@@ -73,3 +73,16 @@
 2026-12-15 NEW /gated-community-gate-landscaping
 2026-12-15 NEW /tree-pruning-home-garden
 2026-12-15 NEW /car-showroom-frontage-greenery
+2026-12-16 NEW /roadside-green-belt-median
+2026-12-16 NEW /warehouse-logistics-frontage
+2026-12-16 NEW /guest-house-garden
+2026-12-16 NEW /museum-library-grounds
+2026-12-16 NEW /club-resort-landscape-care
+2026-12-16 NEW /farmhouse-orchard-planning
+2026-12-16 NEW /indoor-office-plant-care
+2026-12-16 NEW /lawn-renovation-after-construction
+2026-12-16 NEW /rain-garden-drainage
+2026-12-16 NEW /1-kanal-house-lawn-design
+2026-12-16 FAQ /villa-farmhouse-landscaping-islamabad
+2026-12-16 FAQ /rooftop-terrace-gardens-lahore
+2026-12-16 SKIPPED /5-marla-front-garden, /10-marla-house-garden-design (near-duplicates); owner photo item left open (needs owner photos)
