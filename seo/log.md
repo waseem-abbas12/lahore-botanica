@@ -86,3 +86,6 @@
 2026-12-16 FAQ /villa-farmhouse-landscaping-islamabad
 2026-12-16 FAQ /rooftop-terrace-gardens-lahore
 2026-12-16 SKIPPED /5-marla-front-garden, /10-marla-house-garden-design (near-duplicates); owner photo item left open (needs owner photos)
+2026-12-16 FIX removed unconfirmed claims on /faisalabad (3-4C cooling, 7-10 day turf) and /gujranwala (24-hour delivery, nursery drive time)
+2026-12-16 FIX titles/descriptions with Free Site Visit: /lahore /islamabad /multan /faisalabad /gujranwala /landscaping-price-pakistan /lawn-grass-price-pakistan
+2026-12-16 FIX services schema image pointed to an existing file; llms wording "based in Lahore"

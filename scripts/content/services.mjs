@@ -5,7 +5,7 @@ export const SERVICES = [
     name: 'Landscape Design & 3D Master Planning',
     short: 'Site survey, zoning, planting plan and 3D visuals before a single tile is laid.',
     tag: 'Design Studio',
-    image: 'images/projects/zen-japanese-garden.jpg',
+    image: 'images/projects/villa-landscaping.jpg',
     metaTitle: 'Landscape Design & 3D Garden Planning in Pakistan | The Living Garden',
     metaDesc: 'Professional landscape design in Pakistan: site survey, zoning, planting plans, hardscape layout and 3D visuals for homes, farmhouses and commercial sites. Project discussion.',
     intro: [

@@ -108,3 +108,6 @@
 - [ ] /services/rooftop-terrace-gardens: FAQ "How is the weight of a rooftop garden checked?" answering with the structural check and load planning from the site visit
 - [ ] /services/commercial-society-landscaping: FAQ "What should a society committee approve before work starts?" answering with the plan, phasing and approval steps
 - [ ] /garden-maintenance-lahore: FAQ "Can you maintain a garden you did not design?" answering with the site review and routine agreed before handover
+- [ ] OWNER DECISION: consolidate or differentiate about 30 service-city pages (same template, only the city changes) and about 20 thin single-sector pages (doorway risk, flagged by the 2026-12-16 review)
+- [ ] OWNER DECISION: confirm or remove the "12-acre mother nursery, Bedian Road" claim (about page) and "Coastal Paspalum" grass mention; neither is in the confirmed facts
+- [ ] Google Business Profile: set up as a service-area business (no street address), add Islamabad as a service area, never a second profile
