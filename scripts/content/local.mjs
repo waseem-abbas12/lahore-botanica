@@ -49,14 +49,18 @@ export const LOCAL_PAGES = {
   },
   'villa-farmhouse-landscaping-islamabad': {
     desc: 'Villa and farmhouse landscaping in Islamabad: terraced slopes, retaining walls, drainage and frost-hardy planting from the sectors to Chak Shahzad.',
-    lead: 'Islamabad ke ghar aur farmhouse par zameen ki dhalwaan hi design tay karti hai.',
+    lead: 'Slope and drainage checks decide a farmhouse plot design before any lawn or planting goes in. We walk the plot with levels, mark where water enters and leaves, and fix the drainage route first, then terraces, walls and planting follow.',
     facts: [['First job', 'Levels and a route for monsoon water'], ['Structure planting', 'Conifers, silver oak and other frost-tolerant trees, with space to mature'], ['Cost drivers', 'Retaining walls, earthwork, access and plant size']],
     sections: [
       { h: 'Working with a slope', p: ['Har dhalwaan ko flat karna mehnga hota hai aur mitti ka bahao barhata hai. Do ya teen terraces, pathar ki retaining wall aur steps se istemal ke qabil hisse ban jate hain.', 'Retaining walls need weep holes and drainage fill behind them. Without that, water pressure builds up in the rains and pushes the wall.'] },
+      { h: 'Slope and drainage checks on a farmhouse plot', p: ['On the Free Site Visit we check the levels across the plot, the direction of rain runoff and any low corners where water collects. Filled ground, old drains and boundary walls are noted, because they change where water can safely go.', 'The drainage route is drawn first: outlets, a fall to the lowest corner and pipe or gravel runs under the paths. Terraces, retaining walls and planting are placed after that, so monsoon water does not undo the work.'] },
       { h: 'A garden that still looks good in January', list: ['Evergreen framework so beds are not bare in winter', 'Winter-flowering annuals near the entrance', 'Tender tropical plants only in sheltered spots or movable pots', 'Stone textures and lighting that do not depend on leaf cover'] }
     ],
     checkTitle: 'Site Visit Questions', check: ['Where does water enter and leave the plot?', 'Is there filled ground that may still settle?', 'Which views should stay open?', 'Do housing authority rules limit boundary work?'],
     faqs: [
+      { q: 'Farmhouse plot par dhalaao aur paani ka nikas kaise check hota hai?', a: 'Site visit par pehle zameen ka dhalaao dekha jata hai, phir barish ka paani kis raste se aata aur kahan jama hota hai, ye note kiya jata hai. Is ke baad hi raste, nalian aur terraces ka naqsha banta hai, taake paani ghar ya lawn ke neeche jama na ho.' },
+      { q: 'How do you check slope and drainage on a farmhouse plot?', a: 'We walk the plot with levels, note where water enters and where it collects, and draw the outlet route before any lawn, bed or tree is planned. Filled ground is checked for settling so walls and paths are not built on soft soil.' },
+      { q: 'Can a farmhouse plot be planted before drainage is fixed?', a: 'It is better to fix the main drainage route first. Planting placed before that can be washed out or waterlogged in the monsoon, so drains and outlets come before beds and trees.' },
       { q: 'Kya Chak Shahzad jaise bare plot par saara kaam ek saath zaroori hai?', a: 'Nahi. Pehle drainage, raaste aur darakht, phir lawn aur beds, aur aakhir me lighting aur seating. Is tarah kharcha phases me hota hai aur kaam dobara nahi todna parta.' },
       { q: 'Are palms a good idea in Islamabad?', a: 'Some, such as date palms, cope with cool winters better than tender tropical palms. Cold pockets matter, so choose the species after seeing the site rather than copying a Karachi or Lahore planting list.' },
       { q: 'What should be settled before the house boundary is finished?', a: 'Drain outlets, pipe and cable sleeves under paving, the water point, and access wide enough to bring soil and trees in.' }
@@ -64,14 +68,18 @@ export const LOCAL_PAGES = {
   },
   'rooftop-terrace-gardens-lahore': {
     desc: 'Rooftop gardens in Lahore: slab check, waterproofing, heat-tolerant plants, shade and drip irrigation. Cost depends on roof load, waterproofing and planters.',
-    lead: 'Lahore ki chhat garmiyon me zameen se kahin zyada tapti hai, is liye saya aur waterproofing pehle.',
+    lead: 'Rooftop plants in Lahore need shade, deep planters and a timed drip line in May and June, because the slab heats up faster than the ground. Water early in the morning and again after sunset, and check the soil with a finger before each watering.',
     facts: [['Cost drivers', 'Roof load, waterproofing needs, planters and finishes; cost depends on scope'], ['Hardest months', 'May and June heat, then monsoon downpours'], ['Sunny-roof plants', 'Bougainvillea, portulaca, succulents, lemongrass']],
     sections: [
       { h: 'Heat on the slab', p: ['Seedhi dhoop me chhote gamle jaldi sookhte aur jarein garam hoti hain. Gehre, halke rang ke planters aur mulch behtar rehte hain.', 'A pergola or shade cloth over seating, fixed without puncturing the membrane, extends the hours you can use the roof. Check that artificial turf is not left as the only surface where children walk at midday; it gets very hot.'] },
+      { h: 'Summer heat and watering on a Lahore roof', p: ['Planters on the slab lose water faster than beds in the ground, so the top few centimetres can dry out within hours in May and June. Mulch, light-coloured pots and shade cloth slow this down.', 'Water in the early morning and again after sunset, not at midday when the soil and pot walls are hottest. A drip line on a timer with a pressure regulator keeps each pot at a steady level and avoids the wash-out that hand watering causes.'] },
       { h: 'Monsoon on the roof', list: ['Roof drains kept clear and reachable under decking', 'Planters raised so water can flow beneath', 'Filter fabric so soil does not wash into outlets', 'Light furniture secured before storms'] }
     ],
     checkTitle: 'Roof Inspection', check: ['Existing damp marks on the ceiling below', 'Slope towards drain outlets', 'Where water and power are available', 'Position of the overhead tank and solar panels'],
     faqs: [
+      { q: 'How do you water rooftop plants in Lahore summer?', a: 'Water early in the morning and again after sunset, and check the top layer of soil before each watering. In peak heat, larger planters on a drip line are steadier than small pots watered by hand.' },
+      { q: 'Chhat par garmi mein paudon ko kitni baar paani dein?', a: 'Chhoti gamlon ko garmi mein roz ya din mein do baar paani chahiye ho sakta hai. Bari planters aur timer wali drip line behtar hai, lekin mitti ko ungli se check karke hi paani dein, kyunki zyada paani bhi jadon ko nuqsan deta hai.' },
+      { q: 'Do rooftop plants need shade in June?', a: 'Most rooftop plants, especially those in small pots, benefit from shade during the hottest afternoon hours. A pergola, shade cloth or planters placed by a wall give partial shade without blocking the roof drains.' },
       { q: 'Solar panels wali chhat par garden ban sakta hai?', a: 'Aksar haan. Panels ke neeche ya paas shade wale pots rakhe ja sakte hain, lekin safai ka raasta, wiring aur drains khule rehne chahiye aur paani ka spray panels par na jaye.' },
       { q: 'Can I grow vegetables on a Lahore roof?', a: 'Yes, in deep containers with good drainage. The cool season from about October to March is the easier time; summer crops need shade and frequent watering.' },
       { q: 'How often do rooftop pots need water in June?', a: 'Small pots may need it daily or twice daily. Larger planters and drip lines on a timer keep moisture far steadier.' }
