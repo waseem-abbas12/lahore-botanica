@@ -30,19 +30,19 @@
 - [x] NEW PAGE /corporate-office-roof-terrace: staff terrace garden on an office roof, with load and waterproofing checks
 - [x] NEW PAGE /plot-development-site-clearing: landscaping after construction, with levelling, topsoil and first planting
 - [x] NEW PAGE /rental-property-low-maintenance-garden: easy garden for landlords, with low-water planting and simple upkeep
-- [ ] NEW PAGE /commercial-plot-boundary-screen: boundary screening for commercial plots, with dust and noise buffer planting
-- [ ] NEW PAGE /pharmacy-frontage-planters: pharmacy entrance planters that keep the sign and the door clear
-- [ ] NEW PAGE /community-hall-garden: community hall lawn and shaded seating for family events
-- [ ] NEW PAGE /farmhouse-pond-edge-planting: pond edge planting, bank stability and safe paths for a farmhouse
-- [ ] NEW PAGE /coworking-space-terrace-garden: shared terrace garden for a coworking space, with shade and seating
-- [ ] NEW PAGE /townhouse-front-court: small shared front court for townhouses, with planting and parking edge
-- [ ] NEW PAGE /bungalow-parking-court: parking court with grass pavers, planting edge and drainage for a bungalow
-- [ ] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines
+- [x] NEW PAGE /commercial-plot-boundary-screen: SKIPPED 2026-12-17, near-duplicate of /warehouse-logistics-frontage dust screening
+- [x] NEW PAGE /pharmacy-frontage-planters: SKIPPED 2026-12-17, near-duplicate of /clinic-small-frontage-garden and /bank-branch-landscaping entrance planters
+- [x] NEW PAGE /community-hall-garden: community hall lawn and shaded seating for family events
+- [x] NEW PAGE /farmhouse-pond-edge-planting: pond edge planting, bank stability and safe paths for a farmhouse
+- [x] NEW PAGE /coworking-space-terrace-garden: SKIPPED 2026-12-17, near-duplicate of /corporate-office-roof-terrace
+- [x] NEW PAGE /townhouse-front-court: small shared front court for townhouses, with planting and parking edge
+- [x] NEW PAGE /bungalow-parking-court: parking court with grass pavers, planting edge and drainage for a bungalow
+- [x] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines
 - [ ] NEW PAGE /bakery-cafe-outdoor-seating: outdoor seating planters and shade for a bakery or cafe frontage
-- [ ] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
+- [x] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
 - [ ] NEW PAGE /student-hostel-courtyard: hostel courtyard with shaded seating and wear-resistant lawn
 - [ ] NEW PAGE /bus-terminal-forecourt: forecourt planting that keeps bus bays and pedestrian lines clear
-- [ ] NEW PAGE /commercial-parking-lot-greenery: tree shade and planting islands for an office or mall car park
+- [x] NEW PAGE /commercial-parking-lot-greenery: tree shade and planting islands for an office or mall car park
 - [ ] NEW PAGE /community-park-walking-track: walking track edge planting, benches and drainage for a public park
 - [ ] NEW PAGE /funeral-hall-garden: quiet, low-maintenance garden and entrance planting for a funeral hall
 - [ ] NEW PAGE /police-station-compound: compound planting that keeps sightlines and gate access clear
@@ -121,3 +121,7 @@
 - [ ] OWNER DECISION: consolidate or differentiate about 30 service-city pages (same template, only the city changes) and about 20 thin single-sector pages (doorway risk, flagged by the 2026-12-16 review)
 - [ ] OWNER DECISION: confirm or remove the "12-acre mother nursery, Bedian Road" claim (about page) and "Coastal Paspalum" grass mention; neither is in the confirmed facts
 - [ ] Google Business Profile: set up as a service-area business (no street address), add Islamabad as a service area, never a second profile
+- [ ] NEW PAGE /university-campus-walkway-planting: shaded walkways and lawn edges for a university campus
+- [ ] NEW PAGE /school-playground-shade-planting: shade trees and safe planting for a school playground
+- [ ] NEW PAGE /mosque-courtyard-greenery: shaded courtyard planting and clean paths for a mosque compound
+- [ ] NEW PAGE /bus-stop-planters-roadside: hardy planters at roadside bus stops, with sightlines kept clear

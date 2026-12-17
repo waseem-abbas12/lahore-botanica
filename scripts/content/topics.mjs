@@ -28,6 +28,7 @@ export const TOPICS = [
       { h: 'How to keep cost under control', list: ['Get one master plan, then build in phases', 'Lay sprinkler pipes before the grass', 'Spend on soil and leveling, save on decorative extras first', 'Use hardy local plants and young hedges', 'Ask for a clear scope, not a lump sum'] }
     ],
     faqs: [
+      { q: 'What should I send to get a cost estimate?', a: 'Send the plot or lawn size, photos of the site, the grass or surface you prefer, and whether lighting or sprinklers are included. The Free Site Visit turns these into a written scope, and the cost is then given for that scope only. WhatsApp or call +92 309 4720705.' },
       { q: 'What is covered after the free site visit?', a: 'Soil work, grass, plants, hardscape and irrigation are discussed as separate parts of the scope. Book a free site visit on WhatsApp or call +92 309 4720705.' },
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
@@ -53,6 +54,7 @@ export const TOPICS = [
       { h: 'Best time to lay grass', p: ['Late February to April and late summer to early autumn are the best windows. Grass laid in peak winter roots slowly because warm-season grasses go dormant.'] }
     ],
     faqs: [
+      { q: 'Can new grass be laid over an existing lawn?', a: 'Usually not as a shortcut. The old lawn is cleared, the soil is checked and levelled, and then new turf is laid. A Free Site Visit shows whether the existing soil can be reused.' },
       { q: 'Korean grass ka kharcha kitna hai?', a: 'Market me Korean (Zoysia) grass aksar sirf supply ke taur par bikti hai, jis me installation shamil nahi hota. Hamara installed cost mitti ki tayyari, lawn ke area aur leveling par depend karta hai.' },
       { q: 'Which grass is cheapest to maintain?', a: 'Once established, Zoysia needs the least mowing. Bermuda is the toughest under heat and foot traffic but needs frequent mowing in summer.' }
     ],
@@ -681,5 +683,183 @@ export const TOPICS = [
       { q: 'Do you give a handover guide?', a: 'Yes, the handover can include a written routine for watering, mowing and fault reporting, agreed after the project is complete.' }
     ],
     services: ['landscape-design', 'irrigation-sprinkler-systems', 'garden-maintenance']
+  },
+  {
+    slug: 'community-hall-garden', kw: 'community hall garden landscaping Pakistan / lawn for community hall / garden for family events hall',
+    title: 'Community Hall Garden Landscaping | Free Site Visit',
+    desc: 'Community hall garden planning: durable lawn, shaded seating, paths and drainage for family events. Book a Free Site Visit to plan the space.',
+    badge: '🏛️ Community Halls', h1a: 'Community Hall', h1b: 'Garden Landscaping',
+    answer: 'A community hall garden works best with a durable lawn for gatherings, shaded seating under trees or a pergola, firm paths from the gate to the entrance and a drainage plan for rain days. Plan the traffic, the shade and the upkeep before you choose plants or features.',
+    lead: 'Shaadi, mehfil aur khandani taqreeb ke liye hall ka bagh aisa ho jo bheed bhi jhel sake aur saaf bhi nazar aaye.',
+    image: 'images/projects/resort-patio.jpg',
+    sections: [
+      { h: 'Plan the space around how people move', p: ['Most community halls follow the same pattern: guests arrive at the gate, wait near the entrance, then move to seating or the lawn. Map these routes first. Paths should connect the gate, the entrance, the parking and the toilets, so that people do not walk across soft lawn during a function.', 'Keep the main lawn away from the busiest entrance. Grass wears out fastest where guests stand, queue and carry food, so the lawn works best as a space that is reached by a path rather than crossed on foot.'] },
+      { h: 'Choose a lawn that can take events', p: ['A hall lawn gets heavy use over a few hours and then needs a long rest. Warm-season grasses such as Bermuda and Zoysia are usually considered first in Pakistan\u2019s heat, because they recover from wear better than many cool-season types. The right choice depends on sun, shade and how often the lawn is used.', 'Ask for a soil test before turf is laid, and plan a rest period after large events. Worn patches can be repaired with fresh sod or overseeding, but only once the repaired area has time to root before the next function.'] },
+      { h: 'Shade for seating and guests', list: ['Large trees planted well away from the hall wall and drains', 'A pergola with climbing plants over one row of seats', 'Fixed benches on hard paving rather than on soft lawn', 'Shade placed where the afternoon sun falls on the seating'] },
+      { h: 'Drainage and rain days', p: ['Event lawns collect water from tents, foot traffic and roof runoff. Make sure the ground falls gently away from the hall, and add a channel drain or soakpit where water would otherwise pool beside the entrance or the steps.', 'Downpipes should discharge onto paving or into a drain, not onto the lawn edge, because a constant splash line kills grass and softens the path.'] },
+      { h: 'Lighting and safety after dark', p: ['Evening functions need low, shielded lights along paths and steps. Set path lights so that they light the ground rather than the eyes of guests, and keep cables in conduit where they cannot be reached by water or by children.'] },
+      { h: 'Upkeep after an event', list: ['Clear litter and food waste on the same day', 'Check lawn edges and water the worn areas', 'Inspect benches, steps and lights for loose fittings', 'Log each event so rest periods can be planned'] },
+      { h: 'What to share before the visit', list: ['Plot size and the lawn area used for events', 'Number of events in a typical month', 'Photos of the entrance, parking and seating', 'Water supply and power points'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the plot size, event photos and a rough count of functions on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to suggest a layout and an upkeep routine that suits the hall.'] }
+    ],
+    faqs: [
+      { q: 'What grass works for a community hall lawn?', a: 'Warm-season grasses such as Bermuda and Zoysia are usually the first options to consider in Pakistan\u2019s climate, because they handle heat and recover from wear. The right choice depends on sun, shade and how often the lawn is used. A Free Site Visit confirms it.' },
+      { q: 'Hall ke saamne ghaas kharab ho jaye to kya karein?', a: 'Pehle kharab hisse ki ghaas hata kar mitti theek karein, phir fresh sod ya overseeding karein. Function ke baad kuch din rest dena zaroori hai taake ghaas dobara jad pakray.' },
+      { q: 'Can you plan a garden for events and daily use together?', a: 'Yes. We plan paths, seating and shade so the garden works for functions and for everyday use of the hall. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['landscape-design', 'lawn-grass-installation', 'garden-maintenance']
+  },
+  {
+    slug: 'farmhouse-pond-edge-planting', kw: 'farmhouse pond edge planting Pakistan / pond bank planting / water garden edge farmhouse',
+    title: 'Farmhouse Pond Edge Planting Ideas | Free Site Visit',
+    desc: 'Farmhouse pond edge planting: bank stability, safe paths and water-loving plants that suit Pakistan. Book a Free Site Visit before you dig.',
+    badge: '🌿 Farmhouse Ponds', h1a: 'Farmhouse Pond', h1b: 'Edge Planting',
+    answer: 'Pond edge planting holds the bank in place, filters runoff and makes the water look settled. Use a mix of shallow-water and damp-soil plants placed in zones, keep planting off the dam wall and leave a safe walking edge that does not block the outlet or the pump.',
+    lead: 'Farm ke talaab ke kinare par sahi paudon se mitti bhi bachti hai aur manzar bhi achha banta hai.',
+    image: 'images/projects/villa-landscaping.jpg',
+    sections: [
+      { h: 'Why the bank needs planting', p: ['A bare pond bank erodes after rain, and the soil washes into the water and clogs the outlet. Roots hold the soil in place. Plant the bank in a planned way, rather than filling the edge with whatever is available, so that roots do not crack the liner or the dam wall.'] },
+      { h: 'Zone the planting by water depth', list: ['Shallow zone: rush and sedge types that grow with wet feet', 'Damp bank: grasses and shrubs that tolerate periodic wet soil', 'Dry top bank: hardy shrubs and ground cover above the flood line', 'Deeper water only where the design and the pond depth allow it'] },
+      { h: 'Keep roots away from the dam and liner', p: ['Trees with aggressive roots should be planted well back from the dam wall and any liner. Large trees close to water are a common cause of cracked edges and blocked drains. Compact shrubs with fibrous roots are a safer choice on the bank itself.'] },
+      { h: 'Safe paths and edges', p: ['A path around the pond should be firm and level, with a clear edge that stops people stepping into soft mud. Use stone, brick or compacted gravel edged with kerb stones. Where children visit, add a railing or a clear barrier at the water line, and keep the walking edge away from steep slopes.'] },
+      { h: 'Keep the outlet and pump clear', p: ['Planting must not block the inlet, the outlet pipe or the pump intake. Leave a clear strip around these points so they can be checked and cleaned. Plants that drop many leaves into the water add to the cleaning work, so choose them with care.'] },
+      { h: 'Water quality and maintenance', list: ['Trim dead growth before it rots in the water', 'Check the bank after heavy rain for slumping', 'Remove weeds and algae at the edge by hand', 'Check the pump intake for debris every season'] },
+      { h: 'What to share before the visit', list: ['Pond size, depth and lining type', 'Photos of the bank and the outlet', 'Whether livestock or children use the edge', 'Water source and pump details'] },
+      { h: 'Booking a Free Site Visit', p: ['WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily) with photos of the pond and the bank. We arrange a Free Site Visit to suggest a planting plan and a safe edge for your farmhouse.'] }
+    ],
+    faqs: [
+      { q: 'Which plants go on a pond edge in Pakistan?', a: 'Plants that suit wet soil, such as rushes, sedges and some grasses, work well in the shallow and damp zones. Shrubs go on the dry top bank above the flood line. The exact list depends on water depth and sun.' },
+      { q: 'Talaab ke kinare par bade daraht laga sakte hain?', a: 'Bade daraht talaab ke dam aur liner se kafi door lagayein. Jadein deewar ya liner ko nuqsan pohanch sakti hain. Chhoti jhadiyan kinare ke liye behtar hoti hain.' },
+      { q: 'Does planting help stop bank erosion?', a: 'Yes. Roots hold the soil and reduce washing into the water, but planting works best with a firm edge, the right plant zones and a check after heavy rain.' }
+    ],
+    services: ['landscape-design', 'villa-farmhouse-landscaping', 'water-features-fountains']
+  },
+  {
+    slug: 'townhouse-front-court', kw: 'townhouse front court landscaping Pakistan / shared front garden townhouse / townhouse entrance planting',
+    title: 'Townhouse Shared Front Court Landscaping | Free Site Visit',
+    desc: 'Townhouse shared front court: planting, parking edge and clear entrances for small townhouse courts. Book a Free Site Visit for a shared layout.',
+    badge: '🏘️ Townhouse Courts', h1a: 'Townhouse Front', h1b: 'Court Landscaping',
+    answer: 'A townhouse front court is a shared open space that needs one planting plan, a clear entrance for each unit and a parking edge that stays neat. Agree the layout, who looks after each strip and how upkeep is split before any planting starts.',
+    lead: 'Ek hi court me kai ghar hon to plants, gaari ki jagah aur raasta sab ko sath mein sochna parta hai.',
+    image: 'images/projects/ficus-hedge-retaining.jpg',
+    sections: [
+      { h: 'Agree the shared layout first', p: ['Townhouses share a court, so the design should be one plan rather than a set of separate front gardens. Mark each entrance, each parking space and the common walkway on a plan. Once the plan is agreed, planting can run in matching bands that look orderly from the street.', 'Separate private strips from common areas on the drawing. Owners tend to plant and treat their own door area differently, and the plan avoids a patchwork look.'] },
+      { h: 'Planting that suits small spaces', list: ['A low hedge along the boundary wall', 'One or two shade trees placed away from walls and drains', 'Ground cover in the gaps between parking and paths', 'Potted plants at each door, kept to a consistent size and colour'] },
+      { h: 'Parking edge and vehicle wear', p: ['Cars turn in tight spaces and damage soft edges. Use a kerb or a firm paver edge along the parking bays, and plant only low growth near the wheel line. Shrubs that grow over a bay get cut back often, so keep them clear of the car door.'] },
+      { h: 'Entrances that are easy to find', p: ['Each unit should have a clear, lit path from the court to its door. Avoid planting that hides house numbers, letterboxes or bells. A change of paving at each entrance is often enough to show where one home ends and the next begins.'] },
+      { h: 'Drainage and water for shared areas', p: ['Shared courts collect rain from roofs and paving. The court needs a clear fall toward drains, and planting beds should not hold water against the walls of the townhouses. Where possible, run the irrigation on one timer with separate valves, so each bed gets the water it needs.'] },
+      { h: 'Who looks after the court', p: ['Write down who does the mowing, pruning, leaf clearing and watering, and how often. A shared plan that names the tasks prevents arguments later. A garden maintenance agreement can cover the common areas, while each owner looks after their own door area.'] },
+      { h: 'What to share before the visit', list: ['Number of units and the court size', 'Parking bays and the entrance positions', 'Photos of the boundary and the court', 'Who will manage the court after handover'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the court plan or photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to suggest a shared layout and an upkeep split that works for all the owners.'] }
+    ],
+    faqs: [
+      { q: 'Who looks after a shared townhouse front court?', a: 'The owners should agree this before planting. A written split of the common areas and upkeep tasks works better than an informal arrangement. Our garden maintenance service can cover the shared areas if the owners choose it.' },
+      { q: 'Court mein gaari ki jagah par ghaas lagayein ya nahi?', a: 'Gaari wali jagah par ghaas ki jagah grass pavers ya pakka paving behtar rehta hai, kyun ke gaadiyon se ghaas jaldi kharab hoti hai. Kinare par chhoti hedge rakhein.' },
+      { q: 'Do you plan shared courts for townhouse projects?', a: 'Yes. We plan shared courts as one layout, with clear entrances, parking edges and irrigation. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['landscape-design', 'hardscape-paving', 'garden-maintenance']
+  },
+  {
+    slug: 'bungalow-parking-court', kw: 'bungalow parking court landscaping Pakistan / grass pavers parking bungalow / driveway planting bungalow',
+    title: 'Bungalow Parking Court with Grass Pavers | Free Site Visit',
+    desc: 'Bungalow parking court with grass pavers, planting edge and drainage for a neat, durable parking area. Book a Free Site Visit before you pave.',
+    badge: '🚗 Bungalow Parking', h1a: 'Bungalow Parking', h1b: 'Court Landscaping',
+    answer: 'A bungalow parking court works best with a properly built base, grass pavers or firm paving for the bays, a planted edge kept out of the wheel line and drainage that moves water away from the house. Choose the surface by how often cars use it and how much green you want to keep.',
+    lead: 'Gaadi ki jagah bhi ghar ke bagh ka hissa hai; sahi surface se ghaas bhi bachti hai aur fisalan bhi kam hoti hai.',
+    image: 'images/projects/cobblestone-walkway.jpg',
+    sections: [
+      { h: 'Choose the surface by traffic', list: ['Occasional parking: grass pavers on a compacted base', 'Daily family cars: concrete or interlocking pavers', 'Frequent turning or heavier vehicles: a stronger base with paving'] },
+      { h: 'Grass pavers need the right use', p: ['Grass pavers suit a bay that is parked on now and then, not a route that cars cross every time. Cars turning on the same spot wear the grass quickly. Tell the designer which vehicles will use the court, so the base depth can be matched to them before work begins.'] },
+      { h: 'Base and compaction', p: ['Most parking surface failure starts below the surface. Excavate to the right level, add a compacted sub-base and a layer of graded aggregate, then lay the surface. A weak base shows up over time as ruts, sinking and standing water.'] },
+      { h: 'Planting edge without blocking the door', p: ['Keep planting a safe distance from the car door and the wheel line. Low ground cover and compact shrubs along the wall look neat and will not be run over. Avoid trees with roots that lift paving, and keep tall plants clear of the gate sight line.'] },
+      { h: 'Drainage that moves water away', list: ['A fall on the paving away from the house wall', 'A channel drain at the gate or the lowest point', 'A soakpit or outlet to a drain where the site allows', 'Planting beds that do not hold water against the wall'] },
+      { h: 'Lighting and safety', p: ['Parking areas need enough light to see steps, the gate and the bays after dark. Place low lights so they do not shine into the house or into car windows, and keep the cables in conduit away from water.'] },
+      { h: 'Keeping grass pavers green', p: ['Pavers with grass need mowing at the right height and occasional top-up of soil in the joints. Avoid parking on the same bay for long periods, so the grass can recover. In dry months, water with a light drip line rather than a heavy spray.'] },
+      { h: 'What to share before the visit', list: ['Car types and number of vehicles', 'Parking size and the gate position', 'Photos of the current driveway and drainage', 'Water supply near the parking bays'] },
+      { h: 'Booking a Free Site Visit', p: ['WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily) with photos and the vehicle details. We arrange a Free Site Visit to suggest a surface and layout that suits the bungalow.'] }
+    ],
+    faqs: [
+      { q: 'Can grass pavers handle a car every day?', a: 'Grass pavers work best where cars park on the same bay occasionally rather than turning every day. For daily use, a paved surface or interlocking pavers on a strong base is usually the better choice.' },
+      { q: 'Gaari ki jagah par ghaas kaise bachayein?', a: 'Ghaas ke pavers aur sahi base lagayein, gaari ko bar bar ek hi jagah khari na karein, aur sukhe mausam mein halka paani dein. Tyres ke raste mein paudey na lagayein.' },
+      { q: 'Do you handle drainage for a bungalow parking court?', a: 'Yes. We plan the fall, the drain position and the planting edge as one design. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['hardscape-paving', 'landscape-design', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'country-club-golf-edge-planting', kw: 'golf course edge planting Pakistan / country club boundary planting / low water planting club edge',
+    title: 'Country Club Golf Edge Planting Ideas | Free Site Visit',
+    desc: 'Golf edge planting for a country club: low-water shrubs, clear sightlines and easy upkeep along fairway and car park edges. Book a Free Site Visit.',
+    badge: '⛳ Club Edges', h1a: 'Golf Course Edge', h1b: 'Planting for Clubs',
+    answer: 'Golf course edge planting uses low-water shrubs and grasses in a defined band that keeps sightlines clear, stops mower and foot wear from spreading into the course and needs little trimming. Agree the band with the course and club managers before any plant is bought.',
+    lead: 'Fairway ke kinare par sahi planting se course bhi saaf dikhta hai aur paani bhi kam lagta hai.',
+    image: 'images/projects/turf-maintenance.jpg',
+    sections: [
+      { h: 'Set the edge line before planting', p: ['A clear edge is the first job. Mark a planting band wide enough for the mower and the trimmer along the course boundary, so machines can run along a firm line without cutting into shrubs. The line should be agreed with the course and club managers, because play and safety depend on it.'] },
+      { h: 'Sightlines and safety', p: ['Planting near tees, greens and paths must not block the view of players or staff. Keep growth low close to the course and place taller shrubs further back. Check the sightline from the walking path and the car park before final planting, not only on the drawing.'] },
+      { h: 'Low-water planting choices', list: ['Hardy shrubs with deep roots that handle dry months', 'Well-adapted grasses for the rough edge', 'Ground cover that suppresses weeds within the bands', 'Compact flowering plants near club entrances rather than on the course'] },
+      { h: 'Irrigation zones', p: ['Group plants by water need. The shrub bands, the grass edge and the entrance beds should run on separate valves, so water is not spent on plants that need less. Drip lines suit the shrub bands, while the grass edge needs its own zone set to avoid spraying the play surface.'] },
+      { h: 'Stop wear and spill into the course', p: ['Mower and cart traffic damages edges quickly. A low kerb, a stone strip or a line of compact shrubs helps define where people and machines can go. Keep mulch and loose compost away from the fairway edge, so weeds and debris do not spread into the turf.'] },
+      { h: 'Upkeep that fits club operations', list: ['Trim shrub bands outside peak play hours', 'Check irrigation zones before each season', 'Remove leaf litter from the edge every week', 'Review sightlines after new growth each year'] },
+      { h: 'What to share before the visit', list: ['Course map and the length of the boundary', 'Positions of tees, greens and paths', 'Water source and irrigation layout', 'Who approves changes at the club'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the course map or photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to suggest a planting plan that keeps the course and the sightlines in order.'] }
+    ],
+    faqs: [
+      { q: 'What height should planting be next to a fairway?', a: 'Low growth is the safer choice close to the course, with taller shrubs set further back. The exact height depends on sightlines to tees, greens and paths, so it is checked on site before final planting.' },
+      { q: 'Club ke kinare par kaunse paudey kam paani mein chalte hain?', a: 'Gehri jadon wali jhariyan, mazboot shrubs aur ground cover kam paani mein achha chalte hain. Entrance par rangeen paudey rakhein, lekin course ke kinare par nahi. Final list site visit ke baad tay hoti hai.' },
+      { q: 'Can you work with a club maintenance team?', a: 'Yes. We plan the edge, planting and irrigation zones so they can be handed over to the club team with a clear routine. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['commercial-society-landscaping', 'irrigation-sprinkler-systems', 'garden-maintenance']
+  },
+  {
+    slug: 'commercial-parking-lot-greenery', kw: 'commercial parking lot greenery Pakistan / office car park planting / mall parking tree shade',
+    title: 'Office Car Park Greenery and Shade Planting | Free Site Visit',
+    desc: 'Office and mall car park greenery: tree shade islands, planting that keeps driver sightlines clear and easy upkeep. Book a Free Site Visit.',
+    badge: '🅿️ Car Parks', h1a: 'Commercial Car Park', h1b: 'Greenery and Shade',
+    answer: 'Car park greenery works best with shade islands set into the paving, low planting at the bay ends that keeps driver sightlines clear and tree pits sized for root growth. Plan the islands with the parking layout, drainage and lighting before any tree is chosen.',
+    lead: 'Office ya mall ki car park par chhaon aur hariyali ho to gaari garam bhi kam hoti hai aur rasta bhi saaf nazar aata hai.',
+    image: 'images/projects/commercial-park.jpg',
+    sections: [
+      { h: 'Start with the parking layout', p: ['Shade islands should follow the parking layout, not cut across it. Mark the lanes, the bays and the pedestrian routes on a plan. Islands placed at the ends of rows and in the middle of long runs of bays break up the heat and give drivers a clear reference point when they reverse.', 'Check the turning circles of the largest vehicles that use the car park before any island is fixed. An island that is correct for cars can block the turn of a van or a delivery vehicle.'] },
+      { h: 'Tree islands and root space', p: ['A tree in a car park needs more root space than a tree in a bed. Cut-outs or raised islands should be wide enough for the tree to grow for years, with an edge kerb that keeps cars off the root zone. Compacted soil and tight pits are the most common reason car park trees struggle.'] },
+      { h: 'Sightlines for drivers and pedestrians', list: ['Low shrubs at lane corners and bay ends', 'Clear view at exits and pedestrian crossings', 'Trees with clean stems that lift the canopy above head height', 'Signs and wayfinding kept clear of planting'] },
+      { h: 'Shade without blocking lights and cameras', p: ['Trees over the bays should not cover the light poles or the camera views of the car park. Check the canopy at full size, not at planting, and keep branches clear of the lights. Ask the lighting designer to review the planting plan before it is finalised.'] },
+      { h: 'Drainage and water', p: ['Car park islands can be dry and hot. Irrigation should run on a timer with drip lines for each island. Check that the drainage around the islands carries water to the drains rather than pooling against the kerbs or under the trees.'] },
+      { h: 'Choosing trees that suit a car park', list: ['Hardy trees with a clean trunk and light litter', 'Avoid fruit trees that drop heavy fruit onto cars', 'Avoid shallow-rooting trees that lift the paving', 'Choose species that tolerate heat and dust'] },
+      { h: 'Upkeep and replacement', p: ['Plan pruning once or twice a year, clear leaf and fruit litter from the bays, and check kerb edges for damage from vehicles. Replace losses early so that the shade pattern stays even across the car park.'] },
+      { h: 'What to share before the visit', list: ['Car park size and number of bays', 'Drainage outlets and lighting positions', 'Photos of the parking layout', 'Water point and the hours the car park is in use'] },
+      { h: 'Booking a Free Site Visit', p: ['Send a plan or photos of the car park on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to suggest islands and planting that suit the layout.'] }
+    ],
+    faqs: [
+      { q: 'Which trees are best for a car park?', a: 'Hardy trees with a clean trunk, a manageable canopy and light litter are the usual choice. Avoid fruit trees that drop heavy fruit on cars and trees with shallow roots that lift paving. The final list depends on the site and the space available.' },
+      { q: 'Car park mein darakht ke neeche kya lagayein?', a: 'Neeche low ground cover ya chhoti jhadiyan rakhein jo gaadi ke darwazon aur mod ke liye jagah chhodein. Tez mod par ooncha paudha na lagayein, taake drivers ko raasta nazar aata rahe.' },
+      { q: 'Do you plan car park greenery with lighting and drainage?', a: 'Yes. We plan the islands with the layout, lighting and drainage as one design. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['commercial-society-landscaping', 'landscape-design', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'sales-gallery-show-garden', kw: 'property sales gallery garden Pakistan / show garden for housing project / entrance greenery sales office',
+    title: 'Sales Gallery Show Garden and Entrance Greenery | Free Site Visit',
+    desc: 'Show garden for a property sales gallery: entrance greenery, a clean lawn and evening lighting that match the finished project. Book a Free Site Visit.',
+    badge: '🏡 Sales Galleries', h1a: 'Sales Gallery', h1b: 'Show Garden',
+    answer: 'A sales gallery show garden needs a welcoming entrance, a clean lawn edge and a few planted beds that match the finished project plan, built so visitors can always get in. Plan it so the paths and main planting can stay after the sales period ends.',
+    lead: 'Sales gallery ke bahar ka bagh pehli nazar me project ki pehchan banta hai, is liye entrance aur lawn ko saaf aur tayyar dikhna chahiye.',
+    image: 'images/projects/villa-landscaping.jpg',
+    sections: [
+      { h: 'Decide what the show garden must show', p: ['A show garden explains the project to a visitor in a few steps. Decide the three or four things it must show, such as the entrance, the lawn, the type of planting and the lighting. Keep the garden close to what will be built, so the visit matches the finished site.'] },
+      { h: 'Entrance and first impression', p: ['The walk from the gate to the gallery door sets the tone. Use a clear path, a planted edge and one feature such as a pergola or a water point. Avoid clutter that blocks the view of the building or the signboard.'] },
+      { h: 'Lawn and hard surfaces', list: ['A level lawn with a clean edge', 'Paved paths on a firm base', 'Seating placed in shade for longer visits', 'Planting beds kept tidy with mulch'] },
+      { h: 'Planting that looks complete on day one', p: ['Visitors judge the garden by how full it looks now. Use established plants in good sizes where possible, and group them so each bed looks finished. Plants that suit the local climate handle summer heat better than tender species, and that matters when the gallery is open all day.'] },
+      { h: 'Lighting for evening visits', p: ['Many visits happen in the evening. Low lights on the path, a light on a tree or feature wall, and a warm light at the entrance show the garden well after dark. Keep light away from the eyes of visitors and of neighbours.'] },
+      { h: 'Keeping the garden useful after sales', p: ['Once sales end, the garden stays part of the project. Plan the paths, lawn and entrance so the society or project team can maintain them. Write down the watering and mowing routine as part of the handover.'] },
+      { h: 'Upkeep during the sales period', list: ['Litter and leaves cleared before opening', 'Watering timed away from visitor hours', 'Lawn edges and paths checked for damage', 'Wilted plants replaced quickly'] },
+      { h: 'What to share before the visit', list: ['Site plan and the gallery position', 'Entrance width and parking', 'Photos of the entrance and the lawn area', 'Opening hours and the planned handover date'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the plan or photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to plan a show garden that suits the project and can stay in place after sales.'] }
+    ],
+    faqs: [
+      { q: 'Should a sales gallery garden be temporary?', a: 'It can be planned to stay after the sales period. Paths, the lawn and the main planting are best built as permanent parts of the project, so the work still serves the site when the gallery closes.' },
+      { q: 'Sales gallery ke bahar garden kaisa ho?', a: 'Entrance saaf, lawn barabar aur kuch planted beds rakhein. Raat ki visit ke liye halki roshni lagayein. Garden project ke asal plan ke mutabiq ho, taake visitor ko jo dikhe wahi project mein bane.' },
+      { q: 'Do you design show gardens for housing projects?', a: 'Yes. We plan entrance gardens and show areas as part of the wider project design. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['landscape-design', 'lawn-grass-installation', 'landscape-lighting']
   },
 ];
