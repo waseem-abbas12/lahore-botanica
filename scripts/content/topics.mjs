@@ -442,4 +442,244 @@ export const TOPICS = [
   {"slug": "lawn-renovation-after-construction", "kw": "lawn renovation after construction / rubble clearing and soil rebuild Pakistan", "title": "Lawn Renovation After Construction in Pakistan | Soil Rebuild", "desc": "Lawn renovation after construction: clearing rubble and cement, rebuilding topsoil and reseeding so a damaged lawn can grow again. Free Site Visit.", "badge": "🧱 Renovation", "h1a": "Lawn Renovation", "h1b": "After Construction", "answer": "After construction, a lawn needs rubble, cement and paint removed, compacted soil loosened and a fresh topsoil layer added before seed or turf goes down. Test the soil, correct it, then sow or lay grass in the cooler months and water lightly but often until the roots settle.", "lead": "Nirmaan ke baad lawn par malba, sariya, cement aur mitti ka dabao aam baat hai. Pehle zameen theek karna hi grass ki wapsi ka raasta hai.", "image": "images/projects/turf-maintenance.jpg", "sections": [{"h": "What should be cleared first?", "p": ["Remove rubble, bricks, cement lumps and any paint or chemical spills before anything else. Metal and sharp pieces are taken out by hand, so they do not stay in the topsoil and cause trouble for mowers and feet later."]}, {"h": "How is compacted soil loosened?", "p": ["Heavy vehicles and foot traffic press soil into a hard layer. Loosen the top layer with a fork or a machine, then add compost or prepared topsoil to bring the structure back."]}, {"h": "Should the soil be tested?", "p": ["A simple soil test shows whether the ground is too alkaline, too salty or short of nutrients. Corrections are added before grass goes in, because fixing the soil under an established lawn is much harder."]}, {"h": "Seed or turf?", "list": ["Seed suits large areas but takes longer to cover", "Turf gives quicker cover on visible areas", "Both need even levels and steady watering", "Sowing in the cooler months helps roots establish"]}, {"h": "How is watering done after laying?", "p": ["Keep the top layer damp, not waterlogged, for the first weeks. Light, frequent watering helps the roots settle, and a sprinkler or drip line on a timer makes this easier once the lawn is established."]}, {"h": "What should you share before the visit?", "list": ["Lawn area and what was built", "Photos of the damaged areas", "Water supply and drainage", "Planned use of the lawn after the work"]}, {"h": "Booking a Free Site Visit", "p": ["Send the lawn area, photos of the damaged patches and the water supply on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit before giving any scope or quote."]}], "faqs": [{"q": "Can grass be laid right after construction ends?", "a": "Usually not. Debris, cement and compacted soil should be cleared and corrected first, then the lawn is laid once the ground is level and has settled."}, {"q": "Nirmaan ke baad lawn kab lagana chahiye?", "a": "Jab malba saaf ho jaye, mitti theek ho jaye aur zameen barabar ho jaye. Aksar nami aur thandi mausam mein kaam behtar hota hai."}, {"q": "How is the cost decided?", "a": "Cost depends on lawn area, soil correction, rubble removal, grass type and irrigation. It is discussed after a Free Site Visit. WhatsApp or call +92 309 4720705."}], "services": ["lawn-grass-installation", "landscape-design", "garden-maintenance"]},
   {"slug": "rain-garden-drainage", "kw": "rain garden design / planted basin for standing water Pakistan", "title": "Rain Garden Drainage in Pakistan | Planted Basins", "desc": "Rain garden drainage: a planted basin that catches runoff, soaks it into the soil and stops standing water near the house. Free Site Visit.", "badge": "🌧️ Drainage Gardens", "h1a": "Rain Garden", "h1b": "Drainage", "answer": "A rain garden is a shallow planted basin that catches roof and lawn runoff, lets it soak in over a day or two and stops standing water near the house. Set it at the lowest corner, size it to the area that drains into it, fill it with sandy topsoil and plant species that cope with both wet and dry spells.", "lead": "Barish ke baad jo paani kai din khada rehta hai, wahan rain garden ek planted basin bana kar paani ko zameen mein utarne deta hai.", "image": "images/projects/ficus-hedge-retaining.jpg", "sections": [{"h": "Where does a rain garden go?", "p": ["Place it at the lowest point that collects runoff from the roof, paths or lawn, and keep it a safe distance from the house foundation. Water should flow into it by gravity, so check the fall of the surrounding ground before digging."]}, {"h": "How big should it be?", "p": ["Size depends on the area that drains into it and on how deep the soil is. A shallow basin is easier to plant and keep, and it should empty within a day or two after rain so that water does not stand and breed mosquitoes."]}, {"h": "What soil and plants work in a basin?", "list": ["Sandy topsoil mixed with compost", "Plants that take wet and dry spells", "Grasses and rushes in the wetter centre", "Shrubs on the drier outer edge"]}, {"h": "How is an overflow handled?", "p": ["A rain garden needs a way out for heavy storms. Set a stone spillway or a pipe at one edge that carries extra water to a drain or a safe soak area, so water does not run toward doors or walls."]}, {"h": "How is it kept clean?", "p": ["Remove litter and silt after each monsoon and check that the inlet is not blocked. Renew a thin layer of mulch each season to keep the soil open and the basin draining well."]}, {"h": "What should you share before the visit?", "list": ["Plot levels and the lowest corner", "Roof and paving layout", "Where water currently collects", "Distance from walls and the house"]}, {"h": "Booking a Free Site Visit", "p": ["Send photos of the wet areas after rain and the roof or paving layout on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit before giving any scope or quote."]}], "faqs": [{"q": "Will a rain garden stop all waterlogging?", "a": "It reduces standing water on the surface but does not replace proper drains on a large site. On difficult plots it is combined with levels, pipes and outlets checked at the site visit."}, {"q": "Barish ka paani ghar ke paas jama ho to kya karein?", "a": "Pehle dekhein ke paani kis raste se aata hai aur kahan jama hota hai. Phir zameen ka dhalaao, nali aur ek planted basin mil kar mushkil ko kam karte hain."}, {"q": "How is the cost decided?", "a": "Cost depends on the catchment area, excavation, soil mix, plants, outlet and drainage work. It is discussed after a Free Site Visit. WhatsApp or call +92 309 4720705."}], "services": ["landscape-design", "irrigation-sprinkler-systems", "garden-maintenance"]},
   {"slug": "1-kanal-house-lawn-design", "kw": "1 kanal house lawn design / kanal house garden layout Pakistan", "title": "1 Kanal House Lawn Design in Pakistan | Layout Plan", "desc": "1 kanal house lawn design: lawn, beds, pathway and irrigation zones planned for a kanal plot, built in phases. Free Site Visit.", "badge": "🏡 Kanal Homes", "h1a": "1 Kanal House", "h1b": "Lawn Design", "answer": "A 1 kanal house lawn works best when the plot is split into zones: a main family lawn, planted beds along the boundary, a path from the gate to the door and an irrigation valve for each zone. Set the drains and water points first, then the lawn shape, so the layout can be built in phases without digging up finished work.", "lead": "Ek kanal ka ghar kaafi jagah deta hai, lekin lawn, beds aur raaste ka tawazun hi usay khoobsurat banata hai.", "image": "images/projects/villa-landscaping.jpg", "sections": [{"h": "How should the plot be zoned?", "p": ["Divide the plot into the front approach, the main lawn, the side service strip and the back family area. Each zone has its own use, so the lawn is kept where people sit and play, and beds sit where they are easy to reach."], "list": ["Front approach with a clear gate path", "Main lawn for family use", "Side strip for service and bins", "Back area for play or a kitchen garden"]}, {"h": "What lawn shape suits a kanal?", "p": ["Large, simple curves are easier to mow and irrigate than many small corners. Keep the lawn in one or two pieces, and use stone or steel edges so the grass does not spread into the beds."]}, {"h": "How should the pathway be laid?", "p": ["A path from the gate to the main door should be level, non-slip and wide enough for two people. Stepping stones across the lawn work well for shortcuts, spaced for an easy stride."]}, {"h": "How is irrigation split by zone?", "list": ["Separate valve for lawn and beds", "Drip line for shrubs and hedges", "Timer set for the cooler hours", "Tap points at each corner for hoses"]}, {"h": "What should be settled before work starts?", "p": ["Plan drains, pipe sleeves under paving, power points for lights and the water point before the first lawn goes in. These are costly to change once paving and turf are down."]}, {"h": "What should you share before the visit?", "list": ["Plot plan and orientation", "Gate, door and parking positions", "Water supply and tank location", "How the family uses the garden"]}, {"h": "Booking a Free Site Visit", "p": ["Send the plot plan, the gate and door positions and a short note on how the family uses the garden on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit before giving any scope or quote."]}], "faqs": [{"q": "Can a 1 kanal lawn be done in phases?", "a": "Yes. Drainage, pathways and irrigation go in first, then the lawn, beds and lighting in later stages, so each part can be finished without damaging earlier work."}, {"q": "1 kanal ghar ka lawn kitna bada hona chahiye?", "a": "Lawn ka size ghar ke naqshe, parking aur family ki zaroorat par depend karta hai. Site visit par pehle ye tay hota hai ke lawn ke liye kitni jagah chahiye."}, {"q": "How is the cost decided?", "a": "Cost depends on lawn area, grass type, beds, paths, irrigation and lighting. It is discussed after a Free Site Visit. WhatsApp or call +92 309 4720705."}], "services": ["landscape-design", "lawn-grass-installation", "irrigation-sprinkler-systems"]},
+  {
+    slug: 'terrace-seating-garden-ideas', kw: 'terrace seating garden ideas Pakistan / terrace garden seating Lahore',
+    title: 'Terrace Seating Garden Ideas in Pakistan | Free Site Visit',
+    desc: 'Terrace seating garden ideas: load limits, shade, wind, planters and drainage for a family terrace in Pakistan. Book a Free Site Visit before you build.',
+    badge: '🪑 Terrace Seating', h1a: 'Terrace Seating', h1b: 'Garden Ideas',
+    answer: 'A terrace seating garden works when the seats sit on a level, waterproofed slab, shade covers the main seating area and the planters are light enough for the roof to carry. Plan the drainage and the load first, then choose the furniture, the planters and the plants that suit the sun and wind on that terrace.',
+    lead: 'Chhat par baith kar chai peena ya shaam guzarna sab se achha lagta hai, lekin pehle dhoop, hawa aur weight ka hisab lagana zaroori hai.',
+    image: 'images/projects/rooftop-terrace.jpg',
+    sections: [
+      { h: 'Start with the load and waterproofing', p: ['Heavy stone seats, deep planters and filled beds add weight that the slab must carry. Before choosing them, check the roof with a structural engineer and confirm that the waterproofing is in good condition. Light containers and lightweight soil mixes reduce the load without losing the look.'] },
+      { h: 'Where should the shade go?', p: ['Seating needs shade in the afternoon more than in the morning. A pergola, a retractable canopy or a row of tall planters can give that cover. Place the seats so that people face the view or the greenery, not the glare of the western sun.'] },
+      { h: 'Planters that suit a roof', list: ['Lightweight fibre or treated wood planters', 'Drainage holes and a tray under each pot', 'Deep boxes along the parapet for privacy', 'Movable pots so the seating can be rearranged'] },
+      { h: 'Plants for wind and heat', p: ['A terrace is windier and hotter than ground level, so choose plants with tough leaves and a compact habit. Keep taller shrubs at the edge where they break the wind, and smaller plants near the seats where they are easy to water and check.'] },
+      { h: 'Water and drainage on the terrace', p: ['Every planter needs an outlet so that extra water does not stay on the slab or run into the walls. A simple drip line on a timer keeps the pots evenly watered during summer, and the tray under each pot catches the drips.'] },
+      { h: 'What should you share before the visit?', list: ['Roof size and the position of the stairs', 'Photos of the parapet and waterproofing', 'How many people use the terrace and when', 'Preferred furniture style'] },
+      { h: 'Booking a Free Site Visit', p: ['Share the roof size, photos and the way the family uses the terrace on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit before giving any scope or cost, because the load and waterproofing decide what is safe on your roof.'] }
+    ],
+    faqs: [
+      { q: 'Can I put heavy stone seating on any roof?', a: 'Not without checking. The roof structure and waterproofing decide the safe load. Light seating and planters are usually the safer start until the structure is confirmed.' },
+      { q: 'Chhat par shade kaise banayein?', a: 'Pergola, canopy ya lambe planters se shade banaya ja sakta hai. Shade wahan rakhein jahan dopahar ki dhoop seating par padti ho, taake ghar ke log garmi se bach sakein.' },
+      { q: 'Do you build terrace seating gardens?', a: 'Yes. We plan and build turnkey terrace gardens, including planters, seating areas, shade and irrigation. Call or WhatsApp +92 309 4720705 to arrange a Free Site Visit.' }
+    ],
+    services: ['rooftop-terrace-gardens', 'pergolas-gazebos', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'new-house-garden-checklist', kw: 'new house garden checklist Pakistan / garden planning before handover',
+    title: 'New House Garden Checklist in Pakistan | Free Site Visit',
+    desc: 'New house garden checklist: drains, pipe sleeves, power points, water and soil to settle before the lawn goes in. Book a Free Site Visit before handover.',
+    badge: '✅ Planning Checklist', h1a: 'New House Garden', h1b: 'Checklist',
+    answer: 'Before the garden is planted in a new house, settle the drains, pipe sleeves, power points, water supply and soil condition, because these are costly to change once paving and turf are laid. Walk the plot with the builder, mark each item on a plan, and only then start the lawn, planters and planting.',
+    lead: 'Naya ghar ban raha ho to bagh ka kaam aakhri lamha nahi, pehle se soch kar karne wali cheez hai.',
+    image: 'images/projects/villa-landscaping.jpg',
+    sections: [
+      { h: 'Drains and levels', p: ['Check the fall of the plot so that rain flows away from the house. Drain outlets, soak areas and the lowest corner should be marked before the topsoil goes down, because levels set after turf is laid are hard to correct.'] },
+      { h: 'Pipes, cables and sleeves', list: ['Pipe sleeves under future paving and driveways', 'Water line from the tank to each garden zone', 'Power points for lights, pumps and timers', 'Spare sleeves for later extensions'] },
+      { h: 'Water supply and storage', p: ['Note where the tank, pump and tap points will sit. A tap at each corner of the lawn saves hose work later, and a timer on the irrigation line keeps watering steady through the hot months.'] },
+      { h: 'Soil and construction debris', p: ['After construction, cement, bricks and paint often remain in the soil. Remove them and loosen compacted ground before adding topsoil. A simple soil check tells you whether the ground needs correction before the lawn or beds go in.'] },
+      { h: 'Zones and planting plan', p: ['Divide the garden into the entrance, lawn, family area and service strip. Each zone gets its own plants and water timing, so the layout is easy to maintain and the lawn is not watered where it is not needed.'] },
+      { h: 'Things to leave for later', list: ['Heavy furniture and feature stones until the work is finished', 'Large trees until the ground settles', 'Final planting after the last paint and cleanup', 'Lighting fixtures until the walls are complete'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the plot plan, the photos of the site and the list of services you plan on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit before giving any scope or cost, so the checklist is built around your plot.'] }
+    ],
+    faqs: [
+      { q: 'When should the garden work start in a new house?', a: 'Once the heavy construction and cleanup is complete, the drains and pipes are in and the ground is level. Planting goes in last so it is not damaged by the remaining work.' },
+      { q: 'Naya ghar me pipes pehle dalwayein ya lawn?', a: 'Pipes, sleeves aur power points pehle dalwayein, phir lawn aur plants lagayein. Baad me khudai se lawn ko nuksan hota hai aur kaam dobara karna padta hai.' },
+      { q: 'Can you check an unfinished plot?', a: 'Yes. A Free Site Visit can review the levels, drains and access on an unfinished plot, and suggest what should be done before the garden work starts.' }
+    ],
+    services: ['landscape-design', 'irrigation-sprinkler-systems', 'lawn-grass-installation']
+  },
+  {
+    slug: 'commercial-garden-maintenance-contract', kw: 'commercial garden maintenance contract Pakistan / office garden maintenance agreement',
+    title: 'Commercial Garden Maintenance Contract | Free Site Visit',
+    desc: 'Commercial garden maintenance contract: what the scope, visit schedule, lawn, planting and irrigation checks should cover for offices and plazas. Free Site Visit.',
+    badge: '📋 Commercial Care', h1a: 'Commercial Garden', h1b: 'Maintenance Contract',
+    answer: 'A commercial garden maintenance contract should name the exact areas covered, the visit schedule, the tasks in each visit, the seasonal jobs, the reporting and how urgent faults such as a blocked drain or a failed pump are raised and approved. Agree the checklist on site so the office, plaza or society knows what to expect every month.',
+    lead: 'Office, plaza ya society ka bagh tab achha rehta hai jab kaam likha hua ho, kisi ke yaad rakhne par na chhora jaye.',
+    image: 'images/projects/commercial-park.jpg',
+    sections: [
+      { h: 'What the scope should list', list: ['Each area by name: entrance, lawn, planters, hedges and parking edge', 'Tasks per visit: mowing, weeding, pruning and watering checks', 'Seasonal jobs such as monsoon drain clearing and winter leaf removal', 'Materials and plants that are included, and those agreed separately'] },
+      { h: 'How often should the team visit?', p: ['Visit frequency depends on the area, the plants and how the site is used. A busy plaza usually needs more frequent checks than a quiet office garden. The contract should state the frequency in plain words, so both sides can see whether it is being met.'] },
+      { h: 'Irrigation and drainage checks', p: ['A written check of timers, emitters, pump and drain outlets belongs in every routine. Faults found during a visit should be photographed and reported the same day, so the client sees what was fixed and what needs approval.'] },
+      { h: 'Reporting the work', p: ['A simple monthly note with photos, a list of completed tasks and a list of open items keeps the contract clear. It helps the facility manager explain the garden to management without guessing what has been done.'] },
+      { h: 'Changes to the scope', p: ['Plants die, new areas are added and seasons change. Write down how a change is requested, approved and recorded in the agreement, so extra work does not turn into a dispute later.'] },
+      { h: 'What to prepare before the first visit', list: ['Site plan with the zones marked', 'Existing irrigation and power points', 'List of problem areas and past complaints', 'Named contact person for approvals'] },
+      { h: 'Booking a Free Site Visit', p: ['Share the site plan and photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to review the areas and agree the scope before any contract is drafted.'] }
+    ],
+    faqs: [
+      { q: 'What does a maintenance contract cover in an office garden?', a: 'The areas named in the scope, the visit schedule, routine tasks, seasonal jobs, irrigation and drain checks, and how urgent faults are reported and approved.' },
+      { q: 'Dafter ke bagh ka maintenance contract kaisa hona chahiye?', a: 'Is me har area ka naam, visits ki tadad, kaam ki list, mausam ke kaam aur kaam ki manzoori ka tareeqa likha hona chahiye. Ye likhi hui list baad ke jhagron se bachati hai.' },
+      { q: 'Can the contract be changed later?', a: 'Yes. Changes to areas or tasks should be written down and approved in advance, so the scope stays clear for both the client and the team.' }
+    ],
+    services: ['garden-maintenance', 'commercial-society-landscaping', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'front-elevation-planter-design', kw: 'front elevation planter design Pakistan / house facade planters / boundary planters',
+    title: 'Front Elevation Planter Design in Pakistan | Free Site Visit',
+    desc: 'Front elevation planter design: planters and boundary greenery that frame the facade, suit the sun direction and keep the entrance clear. Free Site Visit.',
+    badge: '🏠 Facade Planters', h1a: 'Front Elevation', h1b: 'Planter Design',
+    answer: 'Front elevation planters work best when they sit on the sunny side of the facade, are built with drainage and a tray so the wall stays dry, and are planted with a mix of trailing, upright and flowering plants. Fix the planter edge, the tap point and the fall of the water before the plants go in.',
+    lead: 'Ghar ka saamne ka hissa sab se pehle nazar aata hai, is liye planter ka naqsha pehle banana behtar hai.',
+    image: 'images/projects/ficus-hedge-retaining.jpg',
+    sections: [
+      { h: 'Read the facade first', p: ['Check which way the front faces and when the sun reaches the wall. A west-facing wall takes more heat in the afternoon, so plants there need tougher leaves and steady watering. Damp patches or peeling plaster should be repaired before a planter is fixed to the wall.'] },
+      { h: 'Planter sizes and placement', list: ['Deep planters beside the gate for height', 'Low planters along the boundary wall', 'Trailing plants at the top of raised edges', 'Clear space around the door for opening and cleaning'] },
+      { h: 'Drainage and waterproofing', p: ['Every planter needs a drainage outlet and a tray or gap so water does not run down the facade. Keep the planter away from the wall where possible, and check that the drain does not spill onto the footpath.'] },
+      { h: 'Plant mix for the front', p: ['Use a balance of plants: a structural shrub or two for year-round shape, colourful seasonal flowers for the entrance, and low groundcover at the base. This keeps the front looking full without crowding the gate.'] },
+      { h: 'Watering the planters', p: ['A drip line on a timer gives each planter a steady supply without wetting the facade. Keep the tap point easy to reach for hand watering and for checking the emitters.'] },
+      { h: 'What to share before the visit', list: ['Photos of the facade at different times of day', 'Gate and door positions', 'Water point and power point', 'Preferred colours and plant types'] },
+      { h: 'Booking a Free Site Visit', p: ['Send photos of the front elevation and the gate position on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the sun, the wall and the drainage before we propose a planter layout.'] }
+    ],
+    faqs: [
+      { q: 'Will planters damage the outside wall?', a: 'They can if water is not drained away or the wall is already damp. A tray, a gap from the wall and a repaired surface reduce the risk.' },
+      { q: 'Ghar ke saamne planters kis tarah lagayein?', a: 'Gate aur darwaze ka raasta khula rakhein, planters ko dhoop wali taraf rakhein aur har planter me paani nikalne ka raasta rakhein.' },
+      { q: 'Do you design front elevation planters?', a: 'Yes. We design and build front planters and boundary greenery as part of a turnkey landscaping project. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['landscape-design', 'vertical-gardens', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'water-saving-garden-pakistan', kw: 'water saving garden Pakistan / low water garden design / drip irrigation garden Lahore',
+    title: 'Water Saving Garden Design in Pakistan | Free Site Visit',
+    desc: 'Water saving garden design for Pakistan: low-water plants, drip zones, mulch and a right-sized lawn that keep the garden green with less watering. Free Site Visit.',
+    badge: '💧 Water Wise', h1a: 'Water Saving', h1b: 'Garden Design',
+    answer: 'A water saving garden uses a right-sized, well-drained lawn, drought-tolerant plants grouped by their water needs, mulch over the beds and drip irrigation on a timer. Group plants with similar needs in one zone, water each zone separately and check the emitters regularly so no water is wasted.',
+    lead: 'Garmi me paani ki kami ho ya bill ki fikar ho, baghicha phir bhi hara bhara reh sakta hai agar paani ka hisab pehle se ho.',
+    image: 'images/projects/turf-maintenance.jpg',
+    sections: [
+      { h: 'Group plants by water need', list: ['High-need zone: a small lawn and thirsty flowers near the house', 'Medium zone: shrubs and hedges with deep watering', 'Low zone: hardy and drought-tolerant plants at the edge', 'Mulched beds where the soil dries fast'] },
+      { h: 'Size the lawn for the use', p: ['Lawn uses the most water in most gardens. Keep it to the area the family actually uses, and replace unused corners with beds, gravel paths or groundcover. A smaller lawn is easier to level, water and mow well.'] },
+      { h: 'Drip irrigation on timers', p: ['Drip lines deliver water to the root zone and lose less to evaporation than spray. Set one valve per zone, run the timer in the cooler hours and check the emitters after each season for blockages.'] },
+      { h: 'Mulch and soil', p: ['A layer of mulch keeps moisture in the soil and reduces weeds. Compost mixed into the soil before planting holds water better, which helps the plants through hot spells.'] },
+      { h: 'Choosing plants that cope', p: ['Choose plants that suit the local heat and the water that is available. Ask about the water need of each plant during the site visit, and avoid planting thirsty species in the hottest, most exposed spots.'] },
+      { h: 'Checks that save water', list: ['Repair leaks at joints and valves', 'Keep the timer set for the season', 'Water the root zone, not the paving', 'Collect rain where the roof allows'] },
+      { h: 'Booking a Free Site Visit', p: ['Share the garden plan, the water supply and photos of the areas that dry out fastest on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to plan the zones and the irrigation before planting.'] }
+    ],
+    faqs: [
+      { q: 'Can a garden be green with less water?', a: 'Yes. A smaller, well-zoned lawn, drip irrigation, mulch and plants with matching water needs can keep the garden healthy with less watering.' },
+      { q: 'Kam paani wala baghicha kaise banayein?', a: 'Lawn chhota rakhein, paudon ko unki zaroorat ke hisab se alag zone me lagayein aur drip line ko timer par chalayein. Mulch se nami bhi bachti hai.' },
+      { q: 'Do you install drip irrigation?', a: 'Yes. Drip and sprinkler systems are part of our irrigation work, planned by zone for each garden. Call or WhatsApp +92 309 4720705 for a Free Site Visit.' }
+    ],
+    services: ['irrigation-sprinkler-systems', 'landscape-design', 'lawn-grass-installation']
+  },
+  {
+    slug: 'shade-garden-plants-pakistan', kw: 'shade garden plants Pakistan / plants for shaded courtyard Lahore / shade loving plants',
+    title: 'Shade Garden Plants in Pakistan | Free Site Visit',
+    desc: 'Shade garden plants for Pakistan: what grows under trees, in courtyards and near walls, and how much light each group needs. Book a Free Site Visit.',
+    badge: '🌿 Shade Planting', h1a: 'Shade Garden', h1b: 'Plants',
+    answer: 'Shade garden plants are chosen by how much light they get, not by how they look in a nursery. Ferns, some ground covers and shade-tolerant shrubs cope with low light, while lawns and most flowering plants need more sun. Measure the light in each area through the day before you choose the plant list.',
+    lead: 'Ghar ke kuch hisson me dhoop kam padti hai, lekin wahan bhi hara rang aur phool ho sakte hain agar paudon ka intekhab sahi ho.',
+    image: 'images/projects/pergola-gazebo.jpg',
+    sections: [
+      { h: 'Light is the first decision', list: ['Full shade: little direct sun all day', 'Partial shade: a few hours of sun, usually morning', 'Dappled shade: light through tree leaves', 'Bright shade: open sky but no direct sun'] },
+      { h: 'Ground covers and ferns', p: ['Ground covers and ferns fill the dark corners under trees and along walls. They cover bare soil that dust and rain would otherwise wash away, and they need less mowing than a lawn in the same spot.'] },
+      { h: 'Shrubs for partial shade', p: ['Some shrubs grow well with morning sun and afternoon shade. Plant them where the light is steady, and avoid placing them under a heavy roof overhang where rain does not reach the roots.'] },
+      { h: 'Why lawns struggle under trees', p: ['Grass needs sun and steady growth. Under dense trees it thins, and its roots compete with the tree for water. In those spots, mulch, gravel or shade plants are often the better choice.'] },
+      { h: 'Watering and soil in shade', p: ['Shade slows evaporation, so beds dry less quickly, but tree roots still compete for water. Check the soil by hand before watering, and avoid overwatering in the cooler months.'] },
+      { h: 'What to share before the visit', list: ['Photos of the shaded area in the morning and afternoon', 'Tree positions and their size', 'Walls or roofs that block the light', 'How the area is used'] },
+      { h: 'Booking a Free Site Visit', p: ['Send photos and the times of day the area is shaded on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the light and suggest a plant list that suits the spot.'] }
+    ],
+    faqs: [
+      { q: 'Which plants grow in full shade in Pakistan?', a: 'Ferns, some ground covers and a few shade-tolerant shrubs grow in full shade. Flowering plants and lawns usually need more light, so check the light before choosing.' },
+      { q: 'Pine ya neem ke neeche kya ugayein?', a: 'Darakht ki jarein paani aur jagah dono le leti hain. Wahan mulch, gravel ya shade wale ground cover zyada kaam aate hain.' },
+      { q: 'Can you plant under existing trees?', a: 'Yes, carefully. The tree roots and canopy are checked first, and planting is kept away from the trunk so the tree is not harmed.' }
+    ],
+    services: ['landscape-design', 'garden-maintenance', 'villa-farmhouse-landscaping']
+  },
+  {
+    slug: 'courtyard-garden-design-pakistan', kw: 'courtyard garden design Pakistan / internal courtyard garden Lahore / courtyard drainage',
+    title: 'Courtyard Garden Design in Pakistan | Free Site Visit',
+    desc: 'Courtyard garden design in Pakistan: drainage, light, roof runoff and planting for internal courtyards. Plan the outlets first. Book a Free Site Visit.',
+    badge: '🏛️ Courtyard Design', h1a: 'Courtyard Garden', h1b: 'Design',
+    answer: 'An internal courtyard garden needs a drainage outlet at its lowest point, enough light for the planting, and a plan for the water running off the roofs around it. Fix the levels and outlets first, then choose plants and paving that suit the light the courtyard receives through the day.',
+    lead: 'Andar ka sehan ghar ka dil hota hai, lekin dhoop kam aur paani ka rasta sabse bada masla ban sakta hai.',
+    image: 'images/projects/cobblestone-walkway.jpg',
+    sections: [
+      { h: 'Drainage comes first', p: ['Water from the roofs and paving collects in a courtyard if the levels are not right. Map the fall of the ground, place the outlet at the lowest point and connect it to a drain that can carry monsoon water away safely.'] },
+      { h: 'Light and orientation', p: ['A courtyard may get direct sun for only a few hours. Note which walls face the sun at different times, and place sun-loving plants where the light is strongest. Lighter paving can bounce light into darker corners.'] },
+      { h: 'Paving and seating', list: ['Non-slip paving with a slight fall to the drain', 'Stone or tile edges that hold the soil in beds', 'Seating in the spot that gets the most light', 'Clear paths for cleaning and access'] },
+      { h: 'Planting for the courtyard', p: ['Choose plants by light and size. Taller plants in the corners keep the centre open, while low planting at the edges softens the walls. Avoid roots that lift the paving or block the outlet.'] },
+      { h: 'Watering and maintenance', p: ['A drip line with a timer suits a courtyard, because the beds are small and easy to miss. Clear the outlet and leaves each season so that water does not block the drain in the monsoon.'] },
+      { h: 'What to share before the visit', list: ['Plan of the courtyard with walls and doors', 'Roof and downpipe positions', 'Where water collects now', 'Sun direction and shaded times'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the plan, the photos and where water collects on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check levels, outlets and light before any planting is decided.'] }
+    ],
+    faqs: [
+      { q: 'Why does water stay in my courtyard after rain?', a: 'Usually the levels or the outlet are wrong, or the downpipes discharge onto the paving. A check of the fall and the outlet shows where the water needs to go.' },
+      { q: 'Andar ke sehan me dhoop kaise laayein?', a: 'Light-colored paving, deewar ki unchai kam karna aur sahi jagah par plants lagana dhoop barhane me madad karte hain. Har sehan ka hal alag hota hai.' },
+      { q: 'Can a courtyard have a lawn?', a: 'Sometimes, if it gets enough light for several hours. Where it does not, paving, gravel or shade planting usually works better.' }
+    ],
+    services: ['landscape-design', 'hardscape-paving', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'corporate-office-roof-terrace', kw: 'office roof terrace garden Lahore / corporate rooftop garden Pakistan / staff terrace garden',
+    title: 'Corporate Office Roof Terrace Garden | Free Site Visit',
+    desc: 'Office roof terrace garden for a company: load, waterproofing, shade, staff seating and irrigation planned for an office roof in Pakistan. Free Site Visit.',
+    badge: '🏢 Corporate Rooftop', h1a: 'Office Roof', h1b: 'Terrace Garden',
+    answer: 'A corporate office roof terrace garden needs a structural load check, a confirmed waterproofing layer, a drainage plan and shaded seating before any planting begins. Once those are approved, the terrace can be planted with low-maintenance plants and planters that suit staff use and the office maintenance routine.',
+    lead: 'Office ki chhat par bagh staff ke liye aaram ki jagah ban sakta hai, lekin pehle roof ki jaanch zaroori hai.',
+    image: 'images/projects/rooftop-terrace.jpg',
+    sections: [
+      { h: 'Structural and load checks', p: ['A rooftop garden adds the weight of soil, planters, seating and people. Confirm the roof structure with an engineer before choosing heavy planters or a deep planting bed. Lighter containers and shallow soil layers reduce the load without losing the planting.'] },
+      { h: 'Waterproofing and drainage', p: ['Check the waterproofing membrane and the existing outlets before any soil goes down. Add protection under the planters and a drainage layer so that water runs to the outlets and does not sit against the slab.'] },
+      { h: 'Shade and seating', list: ['Pergola or canopy over the main seating', 'Seats placed out of the strongest afternoon sun', 'Windbreak planting along the open edge', 'Clear walkway for maintenance access'] },
+      { h: 'Planting for staff use', p: ['Choose plants that need little attention, handle wind and heat and do not drop heavy litter onto the floor below. Group them by water needs and keep the largest plants at the edges, where they do not shade the seating.'] },
+      { h: 'Irrigation and upkeep', p: ['A drip system on a timer with a valve per zone keeps the terrace watered when no one is available to do it. Add a monthly check of the emitters, planters and outlets so that faults are seen early.'] },
+      { h: 'What to share before the visit', list: ['Roof plan with stairs, lift and outlets', 'Waterproofing details, if available', 'Number of staff who will use the terrace', 'Office hours and maintenance access'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the roof plan and photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to review the load, waterproofing and access before any scope is proposed.'] }
+    ],
+    faqs: [
+      { q: 'Can any office roof take a garden?', a: 'Not without a check. The structure, waterproofing and outlets decide what is safe. A Free Site Visit can review them and suggest a lighter or staged approach where needed.' },
+      { q: 'Chhat ka bagh dafter ke liye kaise banayein?', a: 'Pehle roof ki mazbooti aur waterproofing check karein, phir paani ka nikaas, shade aur seating ka naqsha banayein. Plants ka intekhab aakhir me kiya jaye.' },
+      { q: 'Who maintains the rooftop garden?', a: 'Maintenance can be agreed as a routine after handover, covering watering checks, pruning, cleaning of outlets and seasonal planting. The plan is written for the site.' }
+    ],
+    services: ['rooftop-terrace-gardens', 'commercial-society-landscaping', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'plot-development-site-clearing', kw: 'plot development landscaping Pakistan / site clearing topsoil / plot landscaping after construction',
+    title: 'Plot Development Site Clearing for Landscaping | Free Site Visit',
+    desc: 'Plot development and site clearing before landscaping: levelling, topsoil, drainage and first planting for a plot in Pakistan. Book a Free Site Visit.',
+    badge: '🚜 Site Preparation', h1a: 'Plot Development', h1b: 'Site Clearing',
+    answer: 'Plot development landscaping starts with clearing debris and waste, levelling the ground to a drainage fall, adding good topsoil and then planting in the right season. Doing these steps in order stops the new garden from sinking, holding water or being damaged by later construction.',
+    lead: 'Khali plot ko bagh me badalne se pehle zameen ko saaf, barabar aur zinda karna sab se zaroori kaam hai.',
+    image: 'images/projects/turf-maintenance.jpg',
+    sections: [
+      { h: 'Clearing the site', list: ['Remove rubble, bricks, cement and plastic', 'Take out roots and weeds from the root zone', 'Clear waste from drains and low spots', 'Protect trees that will stay'] },
+      { h: 'Levelling and drainage fall', p: ['Level the plot to a gentle fall toward the drain or soak area. A flat plot holds water, and a steep one washes soil away. Settling the ground before topsoil goes down prevents later sinking.'] },
+      { h: 'Topsoil and soil correction', p: ['Compacted subsoil from machines is loosened, then topsoil and compost are added in layers. A simple soil test shows whether lime, nutrients or drainage material are needed before planting.'] },
+      { h: 'First planting in the right season', p: ['Seed or turf goes in when the weather and water supply are suitable. Trees and shrubs are placed after the levels are settled, so their roots are not damaged by the later work.'] },
+      { h: 'Keeping the site safe', p: ['Mark the zones where trucks, scaffolding and materials will be stored, so the new lawn and beds are not driven over. Fence newly seeded areas until the grass has established.'] },
+      { h: 'What to share before the visit', list: ['Plot size and boundary', 'Photos of the site from each side', 'Construction stage and what is still to be built', 'Water supply and access road'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the plot details and photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the levels, soil and access before a scope is given.'] }
+    ],
+    faqs: [
+      { q: 'Can landscaping start before construction ends?', a: 'Only the parts that will not be damaged later. Most lawns and planting wait until the heavy work, cleaning and paint are complete.' },
+      { q: 'Plot ki safai aur mitti kab karayein?', a: 'Jab bhaari kaam mukammal ho jaye aur zameen barabar ho jaye, tab safai aur topsoil ka kaam shuru karein. Is se lawn aur paudon ko nuksan nahi hota.' },
+      { q: 'Do you handle the full plot, not only the lawn?', a: 'Yes. The scope can cover clearing, levelling, topsoil, drainage, lawn, planting and irrigation, agreed after a Free Site Visit.' }
+    ],
+    services: ['landscape-design', 'lawn-grass-installation', 'irrigation-sprinkler-systems']
+  },
+  {
+    slug: 'rental-property-low-maintenance-garden', kw: 'low maintenance garden for rental property Pakistan / landlord garden / easy garden for rented house',
+    title: 'Low Maintenance Garden for Rental Property | Free Site Visit',
+    desc: 'Low maintenance garden for a rental property: simple lawn, low-water planting and easy upkeep that landlords and tenants can manage. Book a Free Site Visit.',
+    badge: '🔑 Rental Homes', h1a: 'Rental Property', h1b: 'Low-Maintenance Garden',
+    answer: 'A low-maintenance garden for a rental property uses a simple layout, a small lawn, hardy shrubs and mulched beds on a timer-controlled drip line. The design keeps upkeep easy for tenants and protects the property for the landlord.',
+    lead: 'Kiraye ke ghar me bagh aisa hona chahiye jo kam mehnat me bhi achha lage aur naye kirayedar ke liye samajhna aasan ho.',
+    image: 'images/projects/villa-landscaping.jpg',
+    sections: [
+      { h: 'Keep the layout simple', list: ['One lawn area that is easy to mow', 'Beds with mulch in place of thirsty flowers', 'Paved path from gate to door', 'Hardy shrubs along the boundary'] },
+      { h: 'Plants that need little attention', p: ['Choose hardy shrubs and ground covers that handle heat and do not need frequent pruning. Avoid plants that drop heavy fruit or litter onto paths and cars.'] },
+      { h: 'Irrigation that runs itself', p: ['A drip line on a timer covers the beds and shrubs without daily effort from the tenant. Show the timer and the tap points during handover, so the next occupant can use them without guessing.'] },
+      { h: 'A handover the tenant can follow', p: ['A short written guide with the watering schedule, the mowing height, the timer settings and who to call for faults prevents most problems. Keep it in a visible place in the house.'] },
+      { h: 'Protecting the property', p: ['Drainage, paving edges and a clear outlet protect walls and foundations from water. A garden that is easy to keep also reduces the chance of damage when a tenancy changes.'] },
+      { h: 'What to share before the visit', list: ['Plot size and the parts that are rented', 'Photos of the current garden', 'Water supply and power points', 'How long the tenancy is expected to run'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the photos and plot size on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to suggest a simple layout and an upkeep plan that fits the property.'] }
+    ],
+    faqs: [
+      { q: 'Can a rental garden be low maintenance?', a: 'Yes. A small lawn, hardy shrubs, mulched beds and a timer-run drip line keep the upkeep simple.' },
+      { q: 'Kiraye ke ghar ka bagh kaisa rakhein?', a: 'Chhota lawn, kam paani wale paude aur mulch wali kyariyan rakhein. Timer ki setting aur paani ki jagah kirayedar ko samjha dein.' },
+      { q: 'Do you give a handover guide?', a: 'Yes, the handover can include a written routine for watering, mowing and fault reporting, agreed after the project is complete.' }
+    ],
+    services: ['landscape-design', 'irrigation-sprinkler-systems', 'garden-maintenance']
+  },
 ];

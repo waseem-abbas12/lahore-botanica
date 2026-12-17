@@ -89,3 +89,16 @@
 2026-12-16 FIX removed unconfirmed claims on /faisalabad (3-4C cooling, 7-10 day turf) and /gujranwala (24-hour delivery, nursery drive time)
 2026-12-16 FIX titles/descriptions with Free Site Visit: /lahore /islamabad /multan /faisalabad /gujranwala /landscaping-price-pakistan /lawn-grass-price-pakistan
 2026-12-16 FIX services schema image pointed to an existing file; llms wording "based in Lahore"
+2026-12-17 NEW /terrace-seating-garden-ideas
+2026-12-17 NEW /new-house-garden-checklist
+2026-12-17 NEW /commercial-garden-maintenance-contract
+2026-12-17 NEW /front-elevation-planter-design
+2026-12-17 NEW /water-saving-garden-pakistan
+2026-12-17 NEW /shade-garden-plants-pakistan
+2026-12-17 NEW /courtyard-garden-design-pakistan
+2026-12-17 NEW /corporate-office-roof-terrace
+2026-12-17 NEW /plot-development-site-clearing
+2026-12-17 NEW /rental-property-low-maintenance-garden
+2026-12-17 FAQ /garden-maintenance-islamabad (winter care FAQ, answer-first lead)
+2026-12-17 FAQ /vertical-gardens-lahore (drainage FAQ, answer-first lead)
+2026-12-17 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
