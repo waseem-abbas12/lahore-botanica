@@ -29,6 +29,15 @@
 - [x] NEW PAGE /courtyard-garden-design-pakistan: drainage and light in internal courtyards
 - [x] NEW PAGE /corporate-office-roof-terrace: staff terrace garden on an office roof, with load and waterproofing checks
 - [ ] NEW PAGE /plot-development-site-clearing: landscaping after construction, with levelling, topsoil and first planting
+- [x] NEW PAGE /terrace-seating-garden-ideas: load, shade and planters for terraces
+- [x] NEW PAGE /new-house-garden-checklist: what to settle before construction ends
+- [x] NEW PAGE /commercial-garden-maintenance-contract: what a maintenance plan should cover
+- [x] NEW PAGE /front-elevation-planter-design: planters and boundary greenery
+- [x] NEW PAGE /water-saving-garden-pakistan: plants and drip layout for low water
+- [x] NEW PAGE /shade-garden-plants-pakistan: what grows in shaded courtyards
+- [x] NEW PAGE /courtyard-garden-design-pakistan: drainage and light in internal courtyards
+- [x] NEW PAGE /corporate-office-roof-terrace: staff terrace garden on an office roof, with load and waterproofing checks
+- [x] NEW PAGE /plot-development-site-clearing: landscaping after construction, with levelling, topsoil and first planting
 - [x] NEW PAGE /rental-property-low-maintenance-garden: easy garden for landlords, with low-water planting and simple upkeep
 - [ ] NEW PAGE /commercial-plot-boundary-screen: boundary screening for commercial plots, with dust and noise buffer planting
 - [x] NEW PAGE /pharmacy-frontage-planters: pharmacy entrance planters that keep the sign and the door clear SKIPPED 2026-12-16, near-duplicate of /shop-frontage-planters and /clinic-small-frontage-garden
@@ -61,6 +70,16 @@
 - [x] NEW PAGE /gated-community-gate-landscaping: entry gate greenery and a welcoming approach road
 - [x] NEW PAGE /tree-pruning-home-garden: safe pruning and shaping of mature trees around a home
 - [x] NEW PAGE /car-showroom-frontage-greenery: showroom frontage greenery that leaves display bays and test-drive routes clear
+- [ ] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
+- [ ] NEW PAGE /farmhouse-kitchen-garden: vegetable and herb beds laid out for a farmhouse
+- [ ] NEW PAGE /roundabout-planting-scheme: low planting for a public roundabout that keeps sightlines clear
+- [ ] NEW PAGE /pool-deck-planting-home: planting and shade around a home pool deck, with slip-safe paving
+- [ ] NEW PAGE /shopping-street-planters: shopfront planters along a commercial street, kept clear of footpaths
+- [ ] NEW PAGE /gated-community-entrance-garden: entrance garden for a gated society, with gate sightlines and lighting
+- [ ] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
+- [ ] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
+- [ ] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
+- [ ] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
@@ -100,8 +119,8 @@
 - [x] /villa-farmhouse-landscaping-lahore: FAQ on what to share before the free site visit
 - [x] /villa-farmhouse-landscaping-islamabad: FAQ on slope and drainage checks for a farmhouse plot
 - [x] /rooftop-terrace-gardens-lahore: FAQ on summer heat and watering for rooftop plants
-- [ ] /garden-maintenance-islamabad: FAQ on winter garden care
-- [ ] /vertical-gardens-lahore: FAQ on watering and drainage for a wall garden
+- [x] /garden-maintenance-islamabad: FAQ on winter garden care
+- [x] /vertical-gardens-lahore: FAQ on watering and drainage for a wall garden
 - [ ] /landscaping-price-pakistan: FAQ "Why do two quotes for the same garden differ?" answering with scope, specification and site-condition differences (no numbers)
 - [ ] /lawn-grass-price-pakistan: FAQ "Can grass be laid in summer?" answering with the planting seasons and watering needs (no numbers)
 - [ ] /sprinkler-system-price-pakistan: FAQ "Can a sprinkler system be added to an existing lawn?" answering with pipe routing and head layout checks (no numbers)
