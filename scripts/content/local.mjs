@@ -103,7 +103,7 @@ export const LOCAL_PAGES = {
   },
   'vertical-gardens-lahore': {
     desc: 'Vertical gardens in Lahore: green walls matched to sun direction, drip timers for summer and dust cleaning in smog season. Cost depends on scope and area.',
-    lead: 'Lahore me deewar ka rukh tay karta hai ke green wall khilegi ya jhulsegi.',
+    lead: 'Lahore me vertical garden tab kamyab hoti hai jab deewar ka rukh, drip system aur drainage ek saath plan kiye jayein. Frame se nikalne wala paani tray me jama ho to neeche ki deewar sookhi rehti hai.',
     facts: [['Easiest wall', 'East-facing, or bright shade'], ['Hardest wall', 'West-facing masonry in May and June'], ['Cost drivers', 'Wall area, system and plants; cost depends on scope']],
     sections: [
       { h: 'Read the wall first', p: ['West deewar dopahar ke baad garmi jama karti hai. Wahan sirf sakht-jaan paude, hawa ke liye gap aur zyada baar chalne wala drip kaam karta hai.', 'Damp or peeling plaster should be repaired before a frame goes up. A green wall hides a seepage problem; it does not cure it.'] },
@@ -112,6 +112,7 @@ export const LOCAL_PAGES = {
     checkTitle: 'Plan the Services', check: ['A tap or tank within reach', 'Power for the timer and pump', 'Where extra water will drain', 'Safe access to prune the top rows'],
     faqs: [
       { q: 'Load-shedding me drip timer ka kya hoga?', a: 'Battery timer ya overhead tank se gravity supply istemal ho sakti hai. Pump wala system ho to bijli wapas aane par timer ki setting check karein.' },
+      { q: 'Green wall ka paani kaise nikalein?', a: 'Frame ke neeche tray ya gutter lagayein jo bahar nikalne wale paani ko pakde, aur uska outlet khula rakhein. Monsoon se pehle outlet aur tray saaf karein taake paani deewar par na phaile.' },
       { q: 'Can a green wall go on a shared boundary wall?', a: 'Get the neighbour\'s agreement first. Use a free-standing or well-spaced frame with a tray so no water or fixing affects their side.' },
       { q: 'How often should a living wall be serviced?', a: 'Check watering weekly in summer. Trimming, feeding and replacements are usually needed about once or twice a month.' }
     ]
@@ -179,7 +180,7 @@ export const LOCAL_PAGES = {
   },
   'garden-maintenance-islamabad': {
     desc: 'Garden maintenance in Islamabad: frost protection, monsoon drainage and weed control, spring pruning and lawn recovery. Monthly plans after a site visit.',
-    lead: 'Islamabad me maintenance ka asal imtehan monsoon ki growth aur January ka kora hai.',
+    lead: 'Islamabad me garden maintenance ka kaam mausam ke hisab se badalta hai: monsoon me drains aur weeds, aur sardi me kora aur patton ki safai. Har mausam ka kaam likha hua ho to bagh saal bhar behtar rehta hai.',
     facts: [['Winter job', 'Frost cover and leaf clearing'], ['Monsoon job', 'Drains, weeds and erosion'], ['Plan cost', 'By garden size and visit frequency']],
     sections: [
       { h: 'Islamabad maintenance calendar', list: ['March and April: remove winter damage, scarify as grass greens up, feed and plant', 'May and June: deep watering, mulch, check young trees during dry hot spells', 'July to September: mow often, clear drains, repair washed soil, weed regularly', 'October and November: rake fallen leaves, sow winter annuals, last light trim', 'December to February: protect tender plants, water sparingly in the morning, stay off frosted turf'] },
@@ -189,6 +190,7 @@ export const LOCAL_PAGES = {
     faqs: [
       { q: 'Pine ke neeche ghaas kyun nahi ugti?', a: 'Saya, gire hue needles aur darakht ki jarein paani aur roshni kam kar dete hain. Wahan mulch, gravel ya shade wale ground cover behtar hain.' },
       { q: 'Should the lawn be fed in winter?', a: 'No heavy feeding while warm-season grass is dormant; it cannot use it well. Resume when green growth returns in spring.' },
+      { q: 'Islamabad me sardi me bagh ki kya dekhbhaal karein?', a: 'Sardi me tender paudon ko kore se bachayein, paani subah ke waqt kam dein aur jami hui ghaas par na chalein. Kora lage patte foran na kaatein; sardi guzarne ke baad sookhe hisse kaatein.' },
       { q: 'Can you maintain a garden that has been left for months?', a: 'Yes. It is usually cleared in stages: safety and drainage first, then weeds and overgrowth, then lawn repair in a suitable season.' }
     ]
   }
