@@ -117,3 +117,17 @@ COUNTS (unique NEW slugs logged, by slug): Lahore 0 · Islamabad 0 · other city
 2026-12-17 FAQ /garden-maintenance-islamabad (winter care FAQ, answer-first lead)
 2026-12-17 FAQ /vertical-gardens-lahore (drainage FAQ, answer-first lead)
 2026-12-17 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
+
+2026-12-18 NEW /commercial-plot-boundary-screen
+2026-12-18 NEW /pharmacy-frontage-planters
+2026-12-18 NEW /community-hall-garden
+2026-12-18 NEW /farmhouse-pond-edge-planting
+2026-12-18 NEW /coworking-space-terrace-garden
+2026-12-18 NEW /townhouse-front-court
+2026-12-18 NEW /bungalow-parking-court
+2026-12-18 NEW /country-club-golf-edge-planting
+2026-12-18 NEW /bakery-cafe-outdoor-seating
+2026-12-18 NEW /sales-gallery-show-garden
+2026-12-18 FAQ /landscaping-price-pakistan (why quotes differ, answer-first lead)
+2026-12-18 FAQ /lawn-grass-price-pakistan (summer laying FAQ, answer-first lead)
+2026-12-18 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
