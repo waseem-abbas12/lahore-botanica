@@ -30,16 +30,16 @@
 - [x] NEW PAGE /corporate-office-roof-terrace: staff terrace garden on an office roof, with load and waterproofing checks
 - [x] NEW PAGE /plot-development-site-clearing: landscaping after construction, with levelling, topsoil and first planting
 - [x] NEW PAGE /rental-property-low-maintenance-garden: easy garden for landlords, with low-water planting and simple upkeep
-- [ ] NEW PAGE /commercial-plot-boundary-screen: boundary screening for commercial plots, with dust and noise buffer planting
-- [ ] NEW PAGE /pharmacy-frontage-planters: pharmacy entrance planters that keep the sign and the door clear
-- [ ] NEW PAGE /community-hall-garden: community hall lawn and shaded seating for family events
-- [ ] NEW PAGE /farmhouse-pond-edge-planting: pond edge planting, bank stability and safe paths for a farmhouse
-- [ ] NEW PAGE /coworking-space-terrace-garden: shared terrace garden for a coworking space, with shade and seating
-- [ ] NEW PAGE /townhouse-front-court: small shared front court for townhouses, with planting and parking edge
-- [ ] NEW PAGE /bungalow-parking-court: parking court with grass pavers, planting edge and drainage for a bungalow
-- [ ] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines
-- [ ] NEW PAGE /bakery-cafe-outdoor-seating: outdoor seating planters and shade for a bakery or cafe frontage
-- [ ] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
+- [x] NEW PAGE /commercial-plot-boundary-screen: boundary screening for commercial plots, with dust and noise buffer planting
+- [x] NEW PAGE /pharmacy-frontage-planters: pharmacy entrance planters that keep the sign and the door clear
+- [x] NEW PAGE /community-hall-garden: community hall lawn and shaded seating for family events
+- [x] NEW PAGE /farmhouse-pond-edge-planting: pond edge planting, bank stability and safe paths for a farmhouse
+- [x] NEW PAGE /coworking-space-terrace-garden: shared terrace garden for a coworking space, with shade and seating
+- [x] NEW PAGE /townhouse-front-court: small shared front court for townhouses, with planting and parking edge
+- [x] NEW PAGE /bungalow-parking-court: parking court with grass pavers, planting edge and drainage for a bungalow
+- [x] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines
+- [x] NEW PAGE /bakery-cafe-outdoor-seating: outdoor seating planters and shade for a bakery or cafe frontage
+- [x] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
 - [ ] NEW PAGE /student-hostel-courtyard: hostel courtyard with shaded seating and wear-resistant lawn
 - [ ] NEW PAGE /bus-terminal-forecourt: forecourt planting that keeps bus bays and pedestrian lines clear
 - [ ] NEW PAGE /commercial-parking-lot-greenery: tree shade and planting islands for an office or mall car park
@@ -71,6 +71,16 @@
 - [ ] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
 - [ ] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
 - [ ] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
+- [ ] NEW PAGE /hospital-entrance-planters: entrance planters for a hospital that keep ambulance and patient routes clear
+- [ ] NEW PAGE /school-assembly-lawn: hardwearing lawn and shade for a school assembly ground
+- [ ] NEW PAGE /hotel-porte-cochere-planting: planting for a hotel drop-off canopy that keeps car doors and guest paths clear
+- [ ] NEW PAGE /dental-clinic-frontage: small frontage and waiting-area planting for a dental clinic
+- [ ] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
+- [ ] NEW PAGE /university-campus-courtyard: shaded courtyard and benches between teaching blocks on a campus
+- [ ] NEW PAGE /factory-staff-canteen-garden: shaded canteen garden for factory staff with low-upkeep planting
+- [ ] NEW PAGE /industrial-estate-boundary-trees: tree belt along an industrial estate boundary for dust and sightlines
+- [ ] NEW PAGE /office-lobby-indoor-plants: indoor plants for a corporate lobby, with light levels and a watering plan
+- [ ] NEW PAGE /museum-forecourt-planting: forecourt planting for a public museum or library, clear of the entrance
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
@@ -112,8 +122,8 @@
 - [x] /rooftop-terrace-gardens-lahore: FAQ on summer heat and watering for rooftop plants
 - [x] /garden-maintenance-islamabad: FAQ on winter garden care
 - [x] /vertical-gardens-lahore: FAQ on watering and drainage for a wall garden
-- [ ] /landscaping-price-pakistan: FAQ "Why do two quotes for the same garden differ?" answering with scope, specification and site-condition differences (no numbers)
-- [ ] /lawn-grass-price-pakistan: FAQ "Can grass be laid in summer?" answering with the planting seasons and watering needs (no numbers)
+- [x] /landscaping-price-pakistan: FAQ "Why do two quotes for the same garden differ?" answering with scope, specification and site-condition differences (no numbers)
+- [x] /lawn-grass-price-pakistan: FAQ "Can grass be laid in summer?" answering with the planting seasons and watering needs (no numbers)
 - [ ] /sprinkler-system-price-pakistan: FAQ "Can a sprinkler system be added to an existing lawn?" answering with pipe routing and head layout checks (no numbers)
 - [ ] /services/rooftop-terrace-gardens: FAQ "How is the weight of a rooftop garden checked?" answering with the structural check and load planning from the site visit
 - [ ] /services/commercial-society-landscaping: FAQ "What should a society committee approve before work starts?" answering with the plan, phasing and approval steps
