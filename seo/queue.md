@@ -41,14 +41,14 @@
 - [x] NEW PAGE /bakery-cafe-outdoor-seating: outdoor seating planters and shade for a bakery or cafe frontage
 - [x] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
 - [ ] NEW PAGE /student-hostel-courtyard: hostel courtyard with shaded seating and wear-resistant lawn
-- [ ] NEW PAGE /bus-terminal-forecourt: forecourt planting that keeps bus bays and pedestrian lines clear
-- [ ] NEW PAGE /commercial-parking-lot-greenery: tree shade and planting islands for an office or mall car park
+- [x] NEW PAGE /bus-terminal-forecourt: forecourt planting that keeps bus bays and pedestrian lines clear
+- [x] NEW PAGE /commercial-parking-lot-greenery: tree shade and planting islands for an office or mall car park
 - [ ] NEW PAGE /community-park-walking-track: walking track edge planting, benches and drainage for a public park
 - [ ] NEW PAGE /funeral-hall-garden: quiet, low-maintenance garden and entrance planting for a funeral hall
 - [ ] NEW PAGE /police-station-compound: compound planting that keeps sightlines and gate access clear
 - [ ] NEW PAGE /urban-pocket-park: small pocket park in a dense area with seating and shade planting
-- [ ] NEW PAGE /home-dog-friendly-lawn: lawn and planting for a home with pets, with tough grass and safe plants
-- [ ] NEW PAGE /home-cooling-garden-design: planting on the west wall and shade layout to cut heat on a home
+- [x] NEW PAGE /home-dog-friendly-lawn: lawn and planting for a home with pets, with tough grass and safe plants
+- [x] NEW PAGE /home-cooling-garden-design: planting on the west wall and shade layout to cut heat on a home
 - [ ] NEW PAGE /farmhouse-entrance-avenue: avenue trees and entrance drive planting for a farmhouse
 - [x] NEW PAGE /villa-swimming-pool-surround: pool-edge planting, non-slip paving and shade for a villa pool
 - [x] NEW PAGE /house-front-garden-small-plot: front lawn, parking edge and planters for a small house plot
@@ -61,13 +61,13 @@
 - [x] NEW PAGE /gated-community-gate-landscaping: entry gate greenery and a welcoming approach road
 - [x] NEW PAGE /tree-pruning-home-garden: safe pruning and shaping of mature trees around a home
 - [x] NEW PAGE /car-showroom-frontage-greenery: showroom frontage greenery that leaves display bays and test-drive routes clear
-- [ ] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
+- [x] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
 - [ ] NEW PAGE /farmhouse-kitchen-garden: vegetable and herb beds laid out for a farmhouse
 - [ ] NEW PAGE /roundabout-planting-scheme: low planting for a public roundabout that keeps sightlines clear
 - [ ] NEW PAGE /pool-deck-planting-home: planting and shade around a home pool deck, with slip-safe paving
 - [ ] NEW PAGE /shopping-street-planters: shopfront planters along a commercial street, kept clear of footpaths
 - [ ] NEW PAGE /gated-community-entrance-garden: entrance garden for a gated society, with gate sightlines and lighting
-- [ ] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
+- [x] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
 - [ ] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
 - [ ] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
 - [ ] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
@@ -80,7 +80,13 @@
 - [ ] NEW PAGE /factory-staff-canteen-garden: shaded canteen garden for factory staff with low-upkeep planting
 - [ ] NEW PAGE /industrial-estate-boundary-trees: tree belt along an industrial estate boundary for dust and sightlines
 - [ ] NEW PAGE /office-lobby-indoor-plants: indoor plants for a corporate lobby, with light levels and a watering plan
-- [ ] NEW PAGE /museum-forecourt-planting: forecourt planting for a public museum or library, clear of the entrance
+- [ ] NEW PAGE /museum-forecourt-planting:
+- [ ] NEW PAGE /rooftop-solar-panel-garden: planting, shade and walkways around rooftop solar panels, with cleaning access
+- [ ] NEW PAGE /multi-storey-car-park-roof-garden: roof garden on a parking deck, with load, waterproofing and drainage
+- [ ] NEW PAGE /rainwater-harvesting-garden: watering the garden from roof rainwater, with gutters, first-flush filter and storage
+- [ ] NEW PAGE /office-park-walkway-planting: walkway planting in an office park, with seating, lighting and edge care
+- [ ] NEW PAGE /car-wash-forecourt-planting: planters and beds that survive hosing, soap run-off and heavy use
+- [ ] NEW PAGE /hillside-embankment-planting: slope and embankment planting for steep plots, with erosion control and drainage forecourt planting for a public museum or library, clear of the entrance
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text

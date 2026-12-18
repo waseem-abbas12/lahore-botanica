@@ -927,4 +927,148 @@ export const TOPICS = [
     services: ['landscape-design', 'lawn-grass-installation', 'landscape-lighting']
   },
 
+  {
+    slug: 'balcony-planters-apartment', kw: 'balcony planters for flats in Pakistan / apartment balcony garden',
+    title: 'Balcony Planters for Apartments in Pakistan | Free Site Visit',
+    desc: 'Balcony planters for flats: check the floor load, drainage, railing and wind exposure before buying pots. Plan your balcony on a Free Site Visit.',
+    badge: '🏢 Apartment Balconies', h1a: 'Balcony Planters', h1b: 'for Apartments',
+    answer: 'Balcony planters for an apartment work when weight, drainage and wind exposure are planned before any pot is bought: use light containers with drainage holes and trays, keep the heaviest pots close to the wall line, and secure everything against wind on higher floors. The sun direction of the balcony then decides which plants survive and how often the planters need water.',
+    lead: 'Flat ki balcony par gamle rakhne se pehle wazan, paani ke nikas aur hawa ka khatra dekhein. Halke gamle, sahi tray aur dhoop ke hisab se paudon ka chunao sab se zyada farq daalta hai.',
+    image: 'images/projects/vertical-green-wall.jpg',
+    sections: [
+      { h: 'Check the balcony before you buy planters', list: ['Building or society rules: some buildings limit hanging planters and heavy pots', 'Railing type and fixing points: hanging planters need a solid rail or a rated bracket', 'Floor finish: a tiled floor with a drain is simpler than a sealed floor with none', 'Sun direction: east, west and shaded balconies need different plants', 'Water source: a tap or hose line nearby saves daily carrying'] },
+      { h: 'Weight and where to place it', p: ['Wet soil is the heaviest part of a planter, and a large pot full of wet garden soil can weigh far more than the pot itself. Use a light potting mix with compost, coco peat and perlite instead, because garden soil compacts in containers and holds too much water. Spread the heavy pots across the balcony rather than stacking them in one corner, and keep them near the wall line. If the balcony is an extension or a large cantilever, have a qualified engineer confirm the load before adding heavy planters.'] },
+      { h: 'Drainage without leaks', p: ['Every planter needs drainage holes, a saucer or tray that lifts the pot off the floor, and a habit of emptying the tray after heavy watering. Water dripping onto the floor below is the most common complaint in shared buildings. Pots on small stands or wheels let you lift them to clean the floor underneath.'] },
+      { h: 'Wind and safety on higher floors', list: ['Heavy pots at the base and lighter trailing plants above', 'Hanging baskets fixed with rated brackets and checked after storms', 'Nothing placed on the rail edge where it can fall into the street', 'Tall plants and shade cloth staked so they do not catch the wind'] },
+      { h: 'Plants that suit a flat balcony', list: ['East-facing: marigold, petunia, dianthus and pots of mint or basil', 'West-facing: heat-tolerant portulaca, lantana and bougainvillea in large pots', 'Low light: pothos, peace lily and ferns placed near the balcony door'] },
+      { h: 'Watering and upkeep', list: ['Check the soil with a finger each morning in summer', 'Water until it drains from the holes, then empty the tray', 'Feed every few weeks during the growing season', 'Replace planters that show salt crust or roots circling the base'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the balcony size, the direction it faces, the railing type and a photo on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the load points, drainage and wind exposure, and agree a planter plan for your flat.'] }
+    ],
+    faqs: [
+      { q: 'Can I hang planters on the balcony railing?', a: 'Only if the railing is solid, rated for the load and allowed by the building. Use brackets fixed into the structure rather than clamps on thin railing bars, and check them after every storm.' },
+      { q: 'Balcony par gamle rakhne se paani neeche kaise rokein?', a: 'Har gamle me drainage hole, saucer ya tray rakhein, aur zyada paani dene ke baad tray khali karein. Gamle ko stand ya wheels par rakhne se farsh saaf rehta hai aur paani neeche nahi tapakta.' },
+      { q: 'How heavy can a balcony planter be?', a: 'The safe load depends on the slab and the balcony design rather than on a fixed number. Keep large soil planters few and near the wall, use a light potting mix, and have a qualified engineer confirm the load for any extension or cantilever before heavy planters go on it.' }
+    ],
+    services: ['vertical-gardens', 'rooftop-terrace-gardens', 'garden-maintenance']
+  },
+  {
+    slug: 'home-dog-friendly-lawn', kw: 'dog friendly lawn for home Pakistan / pet friendly garden',
+    title: 'Dog-Friendly Lawn for Homes in Pakistan | Free Site Visit',
+    desc: 'A dog-friendly lawn for a home: a tough grass, a running path, safe plants and fixes for urine spots. Plan it on a Free Site Visit.',
+    badge: '🐾 Pet-Friendly Homes', h1a: 'Dog-Friendly Lawn', h1b: 'for Your Home',
+    answer: 'A dog-friendly lawn is built on a tough, fast-recovering grass such as American Bermuda for heavy use in full sun, or Royal Zoysia (Korean) for a dense carpet with less wear, laid on well-drained soil. Add a running path, a digging corner, plants that are safe for dogs and a habit of watering spots after use, and the lawn stays green through daily use.',
+    lead: 'Kutte ke sath ghar ka lawn tab achha rehta hai jab grass mazboot ho, paani ka schedule sahi ho aur daudne ka raasta alag ho. Kuch aasan tabdiliyan lawn aur ghar dono ko bachati hain.',
+    image: 'images/projects/turf-maintenance.jpg',
+    sections: [
+      { h: 'Pick a grass that takes wear', list: ['American Bermuda: full sun and heavy use, recovers quickly from wear', 'Royal Zoysia (Korean): dense carpet with less mowing, better for lighter use and light shade', 'Fine Dhaka: a soft, neat look that suits a calmer lawn'] },
+      { h: 'Soil and drainage come first', p: ['A lawn used by a dog every day wears out fast on compacted soil. Remove old debris, add sweet soil and compost, and level the surface with a slight fall so water runs off instead of pooling in low corners. The same preparation that helps any lawn matters more when the lawn takes daily runs.'] },
+      { h: 'Urine spots and how to limit them', list: ['Water the spot with a hose soon after it happens, to dilute the concentrated salts and nitrogen', 'Give the dog a corner with gravel or mulch rather than the middle of the lawn', 'Reseed or re-turf bare patches as soon as they appear', 'Check the water source, because hard or salty water adds to lawn stress'] },
+      { h: 'Plants that are safe around pets', p: ['Choose plants that are not known to be toxic to dogs, and keep any plant you are unsure about out of reach. Oleander and sago palm are harmful if chewed, so they are placed where a dog cannot reach them or left out of the design. Thorny and brittle plants are kept back from walking lines.'] },
+      { h: 'Paths, edges and digging', list: ['A gravel or paved run along the boundary for daily walks', 'A low edge or border to keep the dog off young beds', 'Shrubs in planters at the edges rather than along the fence line where dogs dig', 'Boundary height and gate design checked before the lawn is planned'] },
+      { h: 'Upkeep routine', list: ['Daily: pick up waste and check for new digging', 'Weekly: mow at a higher setting and water deeply', 'Monthly: aerate compacted areas and top-dress with sweet soil', 'Seasonal: reseed in the right planting window'] },
+      { h: 'Booking a Free Site Visit', p: ['Tell us the lawn size, the dog size and how often it runs, and send a photo of the garden on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the soil, drainage and the best lawn layout for your home.'] }
+    ],
+    faqs: [
+      { q: 'Which grass is best for a home with a dog?', a: 'American Bermuda is the usual choice for heavy use in full sun because it recovers quickly from wear. Royal Zoysia (Korean) suits a dense carpet with less mowing and lighter wear. The right pick depends on sun, shade and how often the dog runs on the lawn.' },
+      { q: 'Kutte ke peshab se ghaas kyun jalti hai aur kya karein?', a: 'Peshab me namak aur nitrogen zyada hote hain, jo ghaas ko jala sakte hain. Spot par foran paani dalein, aur jahan ghaas kharab ho jaye wahan mitti tayar karke dobara ghaas lagayein.' },
+      { q: 'Can a dog and a lawn share the same garden?', a: 'Yes, with a plan. Give the dog a route and a digging corner, keep young beds edged or fenced, use only plants that are safe for dogs, and keep the lawn watered and mowed so it recovers from daily use.' }
+    ],
+    services: ['lawn-grass-installation', 'garden-maintenance', 'landscape-design']
+  },
+  {
+    slug: 'home-cooling-garden-design', kw: 'garden design to cool a house in Pakistan / shade planting for home heat',
+    title: 'Home Cooling Garden Design in Pakistan | Free Site Visit',
+    desc: 'Cool a home with garden design: plant the hot west wall, shade the terrace with a pergola and water early. Book a Free Site Visit.',
+    badge: '🌿 Cooler Homes', h1a: 'Home Cooling', h1b: 'Garden Design',
+    answer: 'A home cooling garden uses shade and planting on the sun-facing walls and paved areas to reduce the heat reaching the house and the outdoor seating. The most useful steps are a tree or climber on the west and south walls, a pergola or shade structure over the sitting area, and cooler surfaces in place of bare hot paving. Garden shade works best alongside good insulation and ventilation.',
+    lead: 'Garmi me ghar ki deewar aur chhat sab se zyada tapti hai. Pashchimi deewar par darakht ya bail, chhat par chhaon aur sahi plants se ghar ka tapish kam ho sakta hai.',
+    image: 'images/projects/pergola-gazebo.jpg',
+    sections: [
+      { h: 'Start with the sun path', list: ['West walls take the hardest afternoon heat', 'South walls take strong sun through the summer months', 'East walls get morning sun, usually milder in the afternoon', 'Paved areas that stay in full sun from midday to evening'] },
+      { h: 'Trees and climbers on the wall', p: ['A deciduous tree planted clear of the wall shades it in summer and lets winter sun through once its leaves drop. Climbers on a trellis set a little off the wall shade the surface without holding damp against the plaster. Keep roots and climbers well clear of drains and foundations, and choose species that will not push into the wall.'] },
+      { h: 'Pergola and shade over the seating', p: ['A pergola with a climber, or a shade cloth over the sitting area, keeps the seating usable in the afternoon. Shade over the seats matters more than shade over the planters. Leave gaps so air moves through, and fix the structure without puncturing any roof membrane.'] },
+      { h: 'Cooler surfaces and planting', list: ['Light-coloured paving in place of dark stone, where the design allows', 'Lawn or ground cover in place of bare hot tiles', 'Planters grouped together so they shade each other and hold moisture', 'Mulch on beds to keep the soil cooler and slow water loss'] },
+      { h: 'Water early and keep it efficient', p: ['Watering in the early morning reduces evaporation, and drip lines keep water at the roots rather than running off hot paving. A timer keeps the routine going even when you are away. In cities where supply is limited, choose plants that match the water you can give them.'] },
+      { h: 'Plants for hot, exposed spots', list: ['Bougainvillea and lantana for full western exposure', 'Hardy shrubs and ground cover along hot edges', 'Palms placed away from windows, so they shade the roof and walls without blocking light', 'Herbs in a pot near the kitchen door for daily use'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the orientation of the house, the wall and terrace sizes and a photo of the sunniest side on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the sun path, the walls and where shade and planting will work best.'] }
+    ],
+    faqs: [
+      { q: 'Will a tree near the house damage the walls?', a: 'It can, if it is planted too close or its roots reach drains and foundations. Choose a species with a suitable root spread, plant it clear of the wall and drains, and leave room for maintenance.' },
+      { q: 'Ghar ko thanda rakhne ke liye bagh me kya lagayein?', a: 'Sab se pehle west deewar par darakht ya bail lagayein, terrace par chhaon ka intezam karein, aur zameen par lawn ya ground cover rakhein. Paani subah jaldi dein taake mitti thandi rahe aur paani kam zaya ho.' },
+      { q: 'Does a garden really lower the temperature inside a house?', a: 'Shade on the walls and roof reduces heat gain, which helps the rooms stay cooler. It works best with insulation and good ventilation, and the size of the effect depends on the house and the design, so it is worth planning on a site visit.' }
+    ],
+    services: ['landscape-design', 'pergolas-gazebos', 'vertical-gardens']
+  },
+  {
+    slug: 'heritage-house-garden-restoration', kw: 'old house garden restoration Pakistan / heritage garden renovation',
+    title: 'Heritage House Garden Restoration | Free Site Visit',
+    desc: 'Restoring an older house garden: keep mature trees and old paths, fix drainage and soil, then rebuild lawns in stages. Book a Free Site Visit.',
+    badge: '🏛️ Heritage Homes', h1a: 'Heritage House', h1b: 'Garden Restoration',
+    answer: 'Restoring an older house garden means keeping what still works, such as mature trees, old stone or brick paths and sound walls, and repairing what does not, such as blocked drains, tired soil and overgrown beds. The work is done in stages: survey the trees and levels first, fix water and soil next, then rebuild lawns and planting so the garden is not dug up twice.',
+    lead: 'Purane ghar ka bagh uski pehchan hota hai. Pehle purane darakht, rastay aur deewarein dekhein, phir paani aur mitti theek karein, aur aakhir me lawn aur paudon ka kaam karein.',
+    image: 'images/projects/cobblestone-walkway.jpg',
+    sections: [
+      { h: 'Survey before you dig', list: ['Mature trees: species, health, roots and distance from paths and walls', 'Old paths and paving: what can be reused and what has sunk', 'Levels and low corners where water collects', 'Old drains, tanks and pipes that still carry water', 'Boundary walls with cracks or damp patches'] },
+      { h: 'Protect the mature trees', p: ['A large tree is the most valuable part of an old garden and the easiest part to damage. Keep digging and heavy machinery out of the root zone, which often spreads wider than the canopy, and do not pile soil or building material over the roots. Remove dead or weak branches rather than cutting healthy ones back for a view. If a tree leans or looks diseased, have a qualified arborist assess it before any work near it.'] },
+      { h: 'Fix water and soil first', p: ['Most old gardens lose their lawns because drainage has failed or the soil is worn out. Clear the old drains, create a fall towards an outlet, and add sweet soil and compost where the surface has compacted. Planting into poor soil wastes time, so the soil work comes before any new bed.'] },
+      { h: 'Reuse what works', list: ['Lay old stone or brick edging back where it still holds', 'Keep established shrubs that flower or give shade', 'Repair paths with matching stone rather than a different material', 'Move plants that sit in the wrong place instead of removing them'] },
+      { h: 'Rebuild in stages', p: ['Work the garden in zones so the house stays usable. A common order is drainage and boundary repairs, then trees and pruning, then paths, then lawn and beds, and lighting last. Each stage finishes before the next starts, so new turf is not walked on by builders.'] },
+      { h: 'Upkeep for an older garden', list: ['Yearly pruning of mature trees by a skilled worker', 'Drains checked before every monsoon', 'Beds mulched to keep roots cool and cut weeds', 'A simple record of what was planted and when'] },
+      { h: 'Booking a Free Site Visit', p: ['Send photos of the trees, paths and any damp walls, plus the approximate plot size, on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the garden with you, note what to keep and agree the stages of the work.'] }
+    ],
+    faqs: [
+      { q: 'Should old trees be removed during restoration?', a: 'Not usually. Mature trees give shade and character that take decades to replace. A tree should be removed only when it is dead, unsafe or damaging a wall or drain, and that should be checked by a qualified person first.' },
+      { q: 'Purane ghar ke bagh ki mitti kaise sudhar sakti hai?', a: 'Pehle drainage theek karein, phir jahan mitti sakht ho chuki ho wahan sweet soil aur compost milayein. Naye paudon ko mitti tayar hone ke baad hi lagayein, taake jaden achhi tarah bas saken.' },
+      { q: 'Can a restoration be done without digging up the whole garden?', a: 'Often yes, if the work is staged. Drains, small repairs and tree care can be done one zone at a time, so the house stays in use. Full re-levelling is only needed where water is trapped or the surface has failed.' }
+    ],
+    services: ['landscape-design', 'hardscape-paving', 'garden-maintenance']
+  },
+  {
+    slug: 'commercial-parking-lot-greenery', kw: 'car park greenery for offices and malls Pakistan / parking lot planting',
+    title: 'Commercial Parking Lot Greenery | Free Site Visit',
+    desc: 'Greenery for office and mall car parks: tree shade, planting islands, drainage and clear sightlines for drivers. Plan it on a Free Site Visit.',
+    badge: '🅿️ Car Park Greenery', h1a: 'Commercial Parking', h1b: 'Lot Greenery',
+    answer: 'Greenery for a commercial parking lot works when planting islands and tree pits are placed to give shade without blocking driving lanes, turning space, door swing or sightlines at exits. Islands need enough soil and root room, and the drainage must handle vehicle traffic and rain run-off without washing soil onto the road.',
+    lead: 'Office ya mall ki car park me darakht aur planting islands gaadiyon ka raasta rok sakte hain, lekin ye sahi jagah aur unchai par hon to. Chhaon, safai aur sightline ka tawazun pehle plan karein.',
+    image: 'images/projects/commercial-park.jpg',
+    sections: [
+      { h: 'Plan the traffic first', list: ['Driving lanes and turning radius for the largest vehicle using the lot', 'Pedestrian routes from parked cars to the entrance', 'Exit points where drivers must see approaching traffic', 'Ramps, barriers and any underground services'] },
+      { h: 'Islands and tree pits', p: ['Narrow strips between bays often fail, because doors and wheels damage the edge and the roots have no room to grow. Planting islands should be wide enough for the soil volume the tree needs, and tree pits should be guarded by a kerb or a steel guard so wheels do not strike the trunk. Where the paving is continuous, a grated tree pit or a structural soil layer under the surface stops the soil from compacting.'] },
+      { h: 'Shade trees for parked cars', list: ['Broad-canopy trees kept clear of the parking height and light fittings', 'Lowest branches raised high enough for vehicles and pedestrians', 'Trees that do not drop heavy fruit or sticky sap over parked cars', 'Spacing that matches the bay rhythm so the lot stays orderly'] },
+      { h: 'Low planting near the lanes', p: ['Shrubs and ground cover at the edges of driving lanes stay low, so drivers can see over them to pedestrian crossings. Hedges that grow above head height are kept away from corners and exits. Planting is chosen to tolerate dust and the occasional splash from car washing.'] },
+      { h: 'Drainage and surface', list: ['Islands sloped towards a drain or soak area, not into the paving', 'Oil and dust washed by rain kept out of the planting soil by a gully or silt trap', 'Mulch kept back from the kerb so it does not wash onto the road', 'Irrigation on its own timer, run early in the morning'] },
+      { h: 'Upkeep schedule', list: ['Weekly: litter and leaf removal from islands and gullies', 'Monthly: pruning for vehicle and sign clearance', 'Seasonal: replanting bare shrubs and checking tree stakes and guards', 'After monsoon: clear drains and check for washed-out soil'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the lot plan, the number of bays and photos of the entrance and exit on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check sightlines, drainage and where shade trees fit without blocking traffic.'] }
+    ],
+    faqs: [
+      { q: 'Will trees in a car park damage the paving?', a: 'Roots can lift paving if the tree pit is too small or the roots have no room. A larger pit, a root barrier or structural soil under the paving, and a kerb around the island reduce the risk.' },
+      { q: 'Car park mein darakht kaise lagayein ke gaadi aur rasta saaf rahe?', a: 'Darakht ki jagah traffic plan ke baad tay karein: lanes, mudne ka radius aur exit ki sightline khuli rakhein. Lambe darakht ki nichli shakhayein unchai par rakhein, aur kone aur exit ke paas unchi jhadiyan na lagayein.' },
+      { q: 'Can you add planting to an existing car park with little disruption?', a: 'Often yes, by adding islands in existing bays or along the edges and working in set zones. Drainage and the paving edge are checked first, then planting goes in stage by stage so the lot can stay in use.' }
+    ],
+    services: ['commercial-society-landscaping', 'landscape-design', 'garden-maintenance']
+  },
+  {
+    slug: 'bus-terminal-forecourt', kw: 'bus terminal landscaping Pakistan / transport forecourt planting',
+    title: 'Bus Terminal Forecourt Planting | Free Site Visit',
+    desc: 'Forecourt planting for a bus terminal: keep bus bays, pedestrian lines and sightlines clear, with hardy low-upkeep planting. Free Site Visit.',
+    badge: '🚌 Transport Hubs', h1a: 'Bus Terminal', h1b: 'Forecourt Planting',
+    answer: 'Forecourt planting for a bus terminal is kept low and hardy along the bus bays and pedestrian lines, with taller trees set back from the kerb so drivers and waiting passengers can see clearly. Beds are protected by kerbs or raised edges, and the paving and drainage are designed for heavy footfall, dust and wet days.',
+    lead: 'Bus adda par planting ka kaam raasta, bus bays aur mussafiron ki nazar saaf rakhna hai. Kam unchai wale aur mazboot kinare banayein to safai aur hifazat dono behtar rehti hain.',
+    image: 'images/projects/cobblestone-walkway.jpg',
+    sections: [
+      { h: 'Keep the movement lines open', list: ['Bus bays and the turning space for buses', 'Pedestrian crossings and the queue at the entrance', 'Taxi and rickshaw drop-off points', 'Shelter and ticket counter sightlines', 'Emergency exits and fire access routes'] },
+      { h: 'Low planting at the kerb', p: ['Beds at the kerb take the most dust and footfall, so they need a firm edge, a raised kerb or a low wall to keep feet and wheels out. Shrubs and ground cover stay low where people wait, so drivers and passengers can see each other across the forecourt. Thorny or brittle plants are kept back from walking lines.'] },
+      { h: 'Trees placed for shade and clearance', p: ['Shade trees go in pits set back from the bus lanes, with their lowest branches high enough for buses and pedestrians. Trees are chosen for dust tolerance, few falling fruit and a shape that does not block signs or the light from lamp posts.'] },
+      { h: 'Paving, drainage and dust', list: ['Beds sloped so rain runs to a gully, not onto the walking surface', 'Mulch with heavy particles or gravel that stays put in wind', 'Hard edges around pits to reduce mud on wet days', 'Dust-tolerant planting, washed down on a set schedule'] },
+      { h: 'Irrigation and the daily schedule', p: ['Drip irrigation keeps the beds alive without hoses crossing the walking space. Watering runs early in the morning or late in the evening, outside the busiest hours at the terminal.'] },
+      { h: 'Upkeep routine', list: ['Daily: litter pick-up and removal of leaves and paper from beds', 'Weekly: check drip emitters and edges', 'Monthly: prune low shrubs to keep sightlines open', 'After monsoon: clear gullies and replace washed-out mulch'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the forecourt plan with bay positions, the approximate area and photos of the entrance and waiting areas on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check clearances, drainage and the planting plan for the terminal.'] }
+    ],
+    faqs: [
+      { q: 'Which plants are best for a busy terminal forecourt?', a: 'Hardy, dust-tolerant shrubs and ground cover kept low at the kerb, with trees placed back from the bus lanes. Plants are chosen for wind and dust tolerance and for a size the maintenance crew can keep trimmed.' },
+      { q: 'Bus adda par planting ke liye kin cheezon ka khayal rakhein?', a: 'Raasta, bus bays aur mussafiron ki nazar saaf rakhein. Kinaron par chhoti aur mazboot jhaadiyan lagayein, darakht peeche rakhein, aur paani ka nikas aisa rakhein ke barish me paani walking area par na aaye.' },
+      { q: 'Can planting be added to an existing forecourt?', a: 'Yes, usually by adding raised beds or pits at the edges and islands while bus and pedestrian routes stay open. A Free Site Visit checks the existing paving, drains and underground services before any digging.' }
+    ],
+    services: ['commercial-society-landscaping', 'hardscape-paving', 'landscape-design']
+  },
 ];
