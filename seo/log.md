@@ -102,17 +102,19 @@
 2026-12-17 FAQ /garden-maintenance-islamabad (winter care FAQ, answer-first lead)
 2026-12-17 FAQ /vertical-gardens-lahore (drainage FAQ, answer-first lead)
 2026-12-17 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
-2026-12-17 NEW /community-hall-garden (all Pakistan, sector: community halls)
-2026-12-17 NEW /farmhouse-pond-edge-planting (all Pakistan, sector: farmhouse)
-2026-12-17 NEW /townhouse-front-court (all Pakistan, sector: townhouse)
-2026-12-17 NEW /bungalow-parking-court (all Pakistan, sector: bungalow)
-2026-12-17 NEW /country-club-golf-edge-planting (all Pakistan, sector: commercial clubs)
-2026-12-17 FAQ /villa-farmhouse-landscaping-islamabad (Islamabad; added retaining-wall FAQ from existing section text)
-2026-12-17 FAQ /rooftop-terrace-gardens-lahore (Lahore; added artificial-turf FAQ from existing section text)
-2026-12-17 FAQ /landscaping-price-pakistan (all Pakistan; added cost-estimate FAQ, no figures)
-2026-12-17 FAQ /lawn-grass-price-pakistan (all Pakistan; added existing-lawn FAQ, no figures)
-2026-12-17 SKIPPED /pharmacy-frontage-planters, /coworking-space-terrace-garden, /commercial-plot-boundary-screen (near-duplicates of existing pages)
+
+2026-12-18 NEW /commercial-plot-boundary-screen
+2026-12-18 NEW /pharmacy-frontage-planters
+2026-12-18 NEW /community-hall-garden
+2026-12-18 NEW /farmhouse-pond-edge-planting
+2026-12-18 NEW /coworking-space-terrace-garden
+2026-12-18 NEW /townhouse-front-court
+2026-12-18 NEW /bungalow-parking-court
+2026-12-18 NEW /country-club-golf-edge-planting
+2026-12-18 NEW /bakery-cafe-outdoor-seating
+2026-12-18 NEW /sales-gallery-show-garden
+2026-12-18 FAQ /landscaping-price-pakistan (why quotes differ, answer-first lead)
+2026-12-18 FAQ /lawn-grass-price-pakistan (summer laying FAQ, answer-first lead)
+2026-12-18 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
 2026-12-17 NEW /commercial-parking-lot-greenery (all Pakistan, sector: commercial car parks)
-2026-12-17 NEW /sales-gallery-show-garden (all Pakistan, sector: commercial sales galleries)
-2026-12-17 QUEUE 4 distinct NEW PAGE topics added (university, school, mosque, bus-stop); open items remain above 20
-2026-12-17 COUNTS new pages today: 7 (all Pakistan, commercial 2, residential 3, institutional 0, sector: mixed). Improved pages today: 4 (Islamabad 1, Lahore 1, all Pakistan 2). 3 queue items skipped as near-duplicates.
+2026-12-17 NOTE PR #34 branch (2026-12-17) overlapped main's 2026-12-18 run; main's versions of shared pages kept, only commercial-parking-lot-greenery added from this branch
