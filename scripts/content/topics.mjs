@@ -928,6 +928,54 @@ export const TOPICS = [
   },
 
   {
+    slug: 'balcony-planters-apartment', kw: 'balcony planters for flats in Pakistan / apartment balcony garden',
+    title: 'Balcony Planters for Apartments in Pakistan | Free Site Visit',
+    desc: 'Balcony planters for flats: check the floor load, drainage, railing and wind exposure before buying pots. Plan your balcony on a Free Site Visit.',
+    badge: '🏢 Apartment Balconies', h1a: 'Balcony Planters', h1b: 'for Apartments',
+    answer: 'Balcony planters for an apartment work when weight, drainage and wind exposure are planned before any pot is bought: use light containers with drainage holes and trays, keep the heaviest pots close to the wall line, and secure everything against wind on higher floors. The sun direction of the balcony then decides which plants survive and how often the planters need water.',
+    lead: 'Flat ki balcony par gamle rakhne se pehle wazan, paani ke nikas aur hawa ka khatra dekhein. Halke gamle, sahi tray aur dhoop ke hisab se paudon ka chunao sab se zyada farq daalta hai.',
+    image: 'images/projects/vertical-green-wall.jpg',
+    sections: [
+      { h: 'Check the balcony before you buy planters', list: ['Building or society rules: some buildings limit hanging planters and heavy pots', 'Railing type and fixing points: hanging planters need a solid rail or a rated bracket', 'Floor finish: a tiled floor with a drain is simpler than a sealed floor with none', 'Sun direction: east, west and shaded balconies need different plants', 'Water source: a tap or hose line nearby saves daily carrying'] },
+      { h: 'Weight and where to place it', p: ['Wet soil is the heaviest part of a planter, and a large pot full of wet garden soil can weigh far more than the pot itself. Use a light potting mix with compost, coco peat and perlite instead, because garden soil compacts in containers and holds too much water. Spread the heavy pots across the balcony rather than stacking them in one corner, and keep them near the wall line. If the balcony is an extension or a large cantilever, have a qualified engineer confirm the load before adding heavy planters.'] },
+      { h: 'Drainage without leaks', p: ['Every planter needs drainage holes, a saucer or tray that lifts the pot off the floor, and a habit of emptying the tray after heavy watering. Water dripping onto the floor below is the most common complaint in shared buildings. Pots on small stands or wheels let you lift them to clean the floor underneath.'] },
+      { h: 'Wind and safety on higher floors', list: ['Heavy pots at the base and lighter trailing plants above', 'Hanging baskets fixed with rated brackets and checked after storms', 'Nothing placed on the rail edge where it can fall into the street', 'Tall plants and shade cloth staked so they do not catch the wind'] },
+      { h: 'Plants that suit a flat balcony', list: ['East-facing: marigold, petunia, dianthus and pots of mint or basil', 'West-facing: heat-tolerant portulaca, lantana and bougainvillea in large pots', 'Low light: pothos, peace lily and ferns placed near the balcony door'] },
+      { h: 'Watering and upkeep', list: ['Check the soil with a finger each morning in summer', 'Water until it drains from the holes, then empty the tray', 'Feed every few weeks during the growing season', 'Replace planters that show salt crust or roots circling the base'] },
+      { h: 'Booking a Free Site Visit', p: ['Send the balcony size, the direction it faces, the railing type and a photo on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the load points, drainage and wind exposure, and agree a planter plan for your flat.'] }
+    ],
+    faqs: [
+      { q: 'Can I hang planters on the balcony railing?', a: 'Only if the railing is solid, rated for the load and allowed by the building. Use brackets fixed into the structure rather than clamps on thin railing bars, and check them after every storm.' },
+      { q: 'Balcony par gamle rakhne se paani neeche kaise rokein?', a: 'Har gamle me drainage hole, saucer ya tray rakhein, aur zyada paani dene ke baad tray khali karein. Gamle ko stand ya wheels par rakhne se farsh saaf rehta hai aur paani neeche nahi tapakta.' },
+      { q: 'How heavy can a balcony planter be?', a: 'The safe load depends on the slab and the balcony design rather than on a fixed number. Keep large soil planters few and near the wall, use a light potting mix, and have a qualified engineer confirm the load for any extension or cantilever before heavy planters go on it.' }
+    ],
+    services: ['vertical-gardens', 'rooftop-terrace-gardens', 'garden-maintenance']
+  },
+  {
+    slug: 'heritage-house-garden-restoration', kw: 'old house garden restoration Pakistan / heritage garden renovation',
+    title: 'Heritage House Garden Restoration | Free Site Visit',
+    desc: 'Restoring an older house garden: keep mature trees and old paths, fix drainage and soil, then rebuild lawns in stages. Book a Free Site Visit.',
+    badge: '🏛️ Heritage Homes', h1a: 'Heritage House', h1b: 'Garden Restoration',
+    answer: 'Restoring an older house garden means keeping what still works, such as mature trees, old stone or brick paths and sound walls, and repairing what does not, such as blocked drains, tired soil and overgrown beds. The work is done in stages: survey the trees and levels first, fix water and soil next, then rebuild lawns and planting so the garden is not dug up twice.',
+    lead: 'Purane ghar ka bagh uski pehchan hota hai. Pehle purane darakht, rastay aur deewarein dekhein, phir paani aur mitti theek karein, aur aakhir me lawn aur paudon ka kaam karein.',
+    image: 'images/projects/cobblestone-walkway.jpg',
+    sections: [
+      { h: 'Survey before you dig', list: ['Mature trees: species, health, roots and distance from paths and walls', 'Old paths and paving: what can be reused and what has sunk', 'Levels and low corners where water collects', 'Old drains, tanks and pipes that still carry water', 'Boundary walls with cracks or damp patches'] },
+      { h: 'Protect the mature trees', p: ['A large tree is the most valuable part of an old garden and the easiest part to damage. Keep digging and heavy machinery out of the root zone, which often spreads wider than the canopy, and do not pile soil or building material over the roots. Remove dead or weak branches rather than cutting healthy ones back for a view. If a tree leans or looks diseased, have a qualified arborist assess it before any work near it.'] },
+      { h: 'Fix water and soil first', p: ['Most old gardens lose their lawns because drainage has failed or the soil is worn out. Clear the old drains, create a fall towards an outlet, and add sweet soil and compost where the surface has compacted. Planting into poor soil wastes time, so the soil work comes before any new bed.'] },
+      { h: 'Reuse what works', list: ['Lay old stone or brick edging back where it still holds', 'Keep established shrubs that flower or give shade', 'Repair paths with matching stone rather than a different material', 'Move plants that sit in the wrong place instead of removing them'] },
+      { h: 'Rebuild in stages', p: ['Work the garden in zones so the house stays usable. A common order is drainage and boundary repairs, then trees and pruning, then paths, then lawn and beds, and lighting last. Each stage finishes before the next starts, so new turf is not walked on by builders.'] },
+      { h: 'Upkeep for an older garden', list: ['Yearly pruning of mature trees by a skilled worker', 'Drains checked before every monsoon', 'Beds mulched to keep roots cool and cut weeds', 'A simple record of what was planted and when'] },
+      { h: 'Booking a Free Site Visit', p: ['Send photos of the trees, paths and any damp walls, plus the approximate plot size, on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the garden with you, note what to keep and agree the stages of the work.'] }
+    ],
+    faqs: [
+      { q: 'Should old trees be removed during restoration?', a: 'Not usually. Mature trees give shade and character that take decades to replace. A tree should be removed only when it is dead, unsafe or damaging a wall or drain, and that should be checked by a qualified person first.' },
+      { q: 'Purane ghar ke bagh ki mitti kaise sudhar sakti hai?', a: 'Pehle drainage theek karein, phir jahan mitti sakht ho chuki ho wahan sweet soil aur compost milayein. Naye paudon ko mitti tayar hone ke baad hi lagayein, taake jaden achhi tarah bas saken.' },
+      { q: 'Can a restoration be done without digging up the whole garden?', a: 'Often yes, if the work is staged. Drains, small repairs and tree care can be done one zone at a time, so the house stays in use. Full re-levelling is only needed where water is trapped or the surface has failed.' }
+    ],
+    services: ['landscape-design', 'hardscape-paving', 'garden-maintenance']
+  },
+  {
     slug: "student-hostel-courtyard", kw: "hostel courtyard landscaping Pakistan",
     title: "Hostel Courtyard Landscaping in Pakistan | Free Site Visit",
     desc: "Hostel courtyard landscaping in Pakistan with shaded seating, hardwearing lawn and paved paths for students. Book a Free Site Visit to plan the space.",

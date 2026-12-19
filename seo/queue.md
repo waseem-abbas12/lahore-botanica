@@ -61,13 +61,13 @@
 - [x] NEW PAGE /gated-community-gate-landscaping: entry gate greenery and a welcoming approach road
 - [x] NEW PAGE /tree-pruning-home-garden: safe pruning and shaping of mature trees around a home
 - [x] NEW PAGE /car-showroom-frontage-greenery: showroom frontage greenery that leaves display bays and test-drive routes clear
-- [ ] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
+- [x] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
 - [ ] NEW PAGE /farmhouse-kitchen-garden: vegetable and herb beds laid out for a farmhouse
 - [ ] NEW PAGE /roundabout-planting-scheme: low planting for a public roundabout that keeps sightlines clear
 - [ ] NEW PAGE /pool-deck-planting-home: planting and shade around a home pool deck, with slip-safe paving
 - [ ] NEW PAGE /shopping-street-planters: shopfront planters along a commercial street, kept clear of footpaths
 - [ ] NEW PAGE /gated-community-entrance-garden: entrance garden for a gated society, with gate sightlines and lighting
-- [ ] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
+- [x] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
 - [ ] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
 - [ ] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
 - [ ] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
@@ -81,6 +81,12 @@
 - [ ] NEW PAGE /industrial-estate-boundary-trees: tree belt along an industrial estate boundary for dust and sightlines
 - [ ] NEW PAGE /office-lobby-indoor-plants: indoor plants for a corporate lobby, with light levels and a watering plan
 - [ ] NEW PAGE /museum-forecourt-planting: forecourt planting for a public museum or library, clear of the entrance
+- [ ] NEW PAGE /rooftop-solar-panel-garden: planting, shade and walkways around rooftop solar panels, with cleaning access
+- [ ] NEW PAGE /multi-storey-car-park-roof-garden: roof garden on a parking deck, with load, waterproofing and drainage
+- [ ] NEW PAGE /rainwater-harvesting-garden: watering the garden from roof rainwater, with gutters, first-flush filter and storage
+- [ ] NEW PAGE /office-park-walkway-planting: walkway planting in an office park, with seating, lighting and edge care
+- [ ] NEW PAGE /car-wash-forecourt-planting: planters and beds that survive hosing, soap run-off and heavy use
+- [ ] NEW PAGE /hillside-embankment-planting: slope and embankment planting for steep plots, with erosion control and drainage
 - [ ] NEW PAGE /mosque-courtyard-garden: shaded courtyard and ablution-area drainage for a mosque
 - [ ] NEW PAGE /hotel-pool-deck-planting: poolside planting and shade for a hotel or banquet pool
 - [ ] NEW PAGE /gym-fitness-centre-garden: outdoor garden and entrance planting for a gym or sports club
