@@ -117,15 +117,24 @@
 2026-12-18 FAQ /lawn-grass-price-pakistan (summer laying FAQ, answer-first lead)
 2026-12-18 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
 2026-12-18 [run 2] NEW /balcony-planters-apartment (all Pakistan, residential)
-2026-12-18 [run 2] NEW /home-dog-friendly-lawn (all Pakistan, residential)
-2026-12-18 [run 2] NEW /home-cooling-garden-design (all Pakistan, residential)
 2026-12-18 [run 2] NEW /heritage-house-garden-restoration (all Pakistan, residential)
-2026-12-18 [run 2] NEW /commercial-parking-lot-greenery (all Pakistan, commercial)
-2026-12-18 [run 2] NEW /bus-terminal-forecourt (all Pakistan, commercial)
 2026-12-18 [run 2] IMPROVE /garden-maintenance-islamabad (Islamabad): monthly plan FAQ
 2026-12-18 [run 2] IMPROVE /vertical-gardens-lahore (Lahore): cost FAQ pointing to Free Site Visit, no figures
 2026-12-18 [run 2] IMPROVE /villa-farmhouse-landscaping-islamabad (Islamabad): planting season FAQ
 2026-12-18 [run 2] IMPROVE /rooftop-terrace-gardens-lahore (Lahore): structural check FAQ
 2026-12-18 [run 2] IMPROVE /gujranwala (other city): removed unconfirmed nursery claim, added home cooling link
-2026-12-18 [run 2] QUEUE 6 NEW PAGE topics done; 6 distinct topics added (open count 30)
-2026-12-18 [run 2] TALLY this run: NEW all Pakistan 6 · Lahore 0 · Islamabad 0 · other city 0 | IMPROVE Lahore 2 · Islamabad 2 · other city 1
+2026-12-18 [run 2] QUEUE 2 NEW PAGE items ticked; 6 distinct topics added (open count 34)
+2026-12-18 [run 2] TALLY this run: NEW all Pakistan 2 (4 duplicates dropped, already published 2026-12-19) · Lahore 0 · Islamabad 0 · other city 0 | IMPROVE Lahore 2 · Islamabad 2 · other city 1
+2026-12-19 NEW /student-hostel-courtyard
+2026-12-19 NEW /bus-terminal-forecourt
+2026-12-19 NEW /commercial-parking-lot-greenery
+2026-12-19 NEW /community-park-walking-track
+2026-12-19 NEW /funeral-hall-garden
+2026-12-19 NEW /police-station-compound
+2026-12-19 NEW /urban-pocket-park
+2026-12-19 NEW /home-dog-friendly-lawn
+2026-12-19 NEW /home-cooling-garden-design
+2026-12-19 NEW /farmhouse-entrance-avenue
+2026-12-19 FAQ /sprinkler-system-price-pakistan (how pipe routes and heads are planned for an existing lawn)
+2026-12-19 FAQ /services/rooftop-terrace-gardens: already covered by existing load and drainage FAQ, ticked without new text
+2026-12-19 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
