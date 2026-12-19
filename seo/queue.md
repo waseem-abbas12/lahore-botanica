@@ -40,16 +40,16 @@
 - [x] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines
 - [x] NEW PAGE /bakery-cafe-outdoor-seating: outdoor seating planters and shade for a bakery or cafe frontage
 - [x] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
-- [ ] NEW PAGE /student-hostel-courtyard: hostel courtyard with shaded seating and wear-resistant lawn
-- [ ] NEW PAGE /bus-terminal-forecourt: forecourt planting that keeps bus bays and pedestrian lines clear
+- [x] NEW PAGE /student-hostel-courtyard: hostel courtyard with shaded seating and wear-resistant lawn
+- [x] NEW PAGE /bus-terminal-forecourt: forecourt planting that keeps bus bays and pedestrian lines clear
 - [x] NEW PAGE /commercial-parking-lot-greenery: tree shade and planting islands for an office or mall car park
-- [ ] NEW PAGE /community-park-walking-track: walking track edge planting, benches and drainage for a public park
-- [ ] NEW PAGE /funeral-hall-garden: quiet, low-maintenance garden and entrance planting for a funeral hall
-- [ ] NEW PAGE /police-station-compound: compound planting that keeps sightlines and gate access clear
-- [ ] NEW PAGE /urban-pocket-park: small pocket park in a dense area with seating and shade planting
-- [ ] NEW PAGE /home-dog-friendly-lawn: lawn and planting for a home with pets, with tough grass and safe plants
-- [ ] NEW PAGE /home-cooling-garden-design: planting on the west wall and shade layout to cut heat on a home
-- [ ] NEW PAGE /farmhouse-entrance-avenue: avenue trees and entrance drive planting for a farmhouse
+- [x] NEW PAGE /community-park-walking-track: walking track edge planting, benches and drainage for a public park
+- [x] NEW PAGE /funeral-hall-garden: quiet, low-maintenance garden and entrance planting for a funeral hall
+- [x] NEW PAGE /police-station-compound: compound planting that keeps sightlines and gate access clear
+- [x] NEW PAGE /urban-pocket-park: small pocket park in a dense area with seating and shade planting
+- [x] NEW PAGE /home-dog-friendly-lawn: lawn and planting for a home with pets, with tough grass and safe plants
+- [x] NEW PAGE /home-cooling-garden-design: planting on the west wall and shade layout to cut heat on a home
+- [x] NEW PAGE /farmhouse-entrance-avenue: avenue trees and entrance drive planting for a farmhouse
 - [x] NEW PAGE /villa-swimming-pool-surround: pool-edge planting, non-slip paving and shade for a villa pool
 - [x] NEW PAGE /house-front-garden-small-plot: front lawn, parking edge and planters for a small house plot
 - [x] NEW PAGE /family-house-backyard-design: backyard for play, laundry, seating and a kitchen garden
@@ -81,6 +81,16 @@
 - [ ] NEW PAGE /industrial-estate-boundary-trees: tree belt along an industrial estate boundary for dust and sightlines
 - [ ] NEW PAGE /office-lobby-indoor-plants: indoor plants for a corporate lobby, with light levels and a watering plan
 - [ ] NEW PAGE /museum-forecourt-planting: forecourt planting for a public museum or library, clear of the entrance
+- [ ] NEW PAGE /mosque-courtyard-garden: shaded courtyard and ablution-area drainage for a mosque
+- [ ] NEW PAGE /hotel-pool-deck-planting: poolside planting and shade for a hotel or banquet pool
+- [ ] NEW PAGE /gym-fitness-centre-garden: outdoor garden and entrance planting for a gym or sports club
+- [ ] NEW PAGE /library-reading-garden: quiet reading garden with shade and seating for a library
+- [ ] NEW PAGE /warehouse-boundary-planting: boundary tree belt and office frontage for a warehouse
+- [ ] NEW PAGE /home-small-front-lawn: small front lawn and edging for a house with a narrow plot
+- [ ] NEW PAGE /cinema-entrance-planters: entrance planters and lighting for a cinema or multiplex
+- [ ] NEW PAGE /showroom-frontage-planting: showroom frontage planting that keeps vehicle displays visible
+- [ ] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
+- [ ] NEW PAGE /bungalow-driveway-planting: driveway edge planting for a bungalow that keeps the gate view clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
@@ -124,8 +134,8 @@
 - [x] /vertical-gardens-lahore: FAQ on watering and drainage for a wall garden
 - [x] /landscaping-price-pakistan: FAQ "Why do two quotes for the same garden differ?" answering with scope, specification and site-condition differences (no numbers)
 - [x] /lawn-grass-price-pakistan: FAQ "Can grass be laid in summer?" answering with the planting seasons and watering needs (no numbers)
-- [ ] /sprinkler-system-price-pakistan: FAQ "Can a sprinkler system be added to an existing lawn?" answering with pipe routing and head layout checks (no numbers)
-- [ ] /services/rooftop-terrace-gardens: FAQ "How is the weight of a rooftop garden checked?" answering with the structural check and load planning from the site visit
+- [x] /sprinkler-system-price-pakistan: FAQ "Can a sprinkler system be added to an existing lawn?" answering with pipe routing and head layout checks (no numbers)
+- [x] /services/rooftop-terrace-gardens: FAQ "How is the weight of a rooftop garden checked?" answering with the structural check and load planning from the site visit
 - [ ] /services/commercial-society-landscaping: FAQ "What should a society committee approve before work starts?" answering with the plan, phasing and approval steps
 - [ ] /garden-maintenance-lahore: FAQ "Can you maintain a garden you did not design?" answering with the site review and routine agreed before handover
 - [ ] OWNER DECISION: consolidate or differentiate about 30 service-city pages (same template, only the city changes) and about 20 thin single-sector pages (doorway risk, flagged by the 2026-12-16 review)

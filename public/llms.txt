@@ -183,7 +183,20 @@ Key facts:
 - [Golf Course Edge Planting](https://www.thelivinggarden.online/country-club-golf-edge-planting): Golf course edge planting with low water use, clear sightlines and easy upkeep, planned with club grounds teams. Book a Free Site Visit with The Living Garden.
 - [Cafe & Bakery Outdoor Seating](https://www.thelivinggarden.online/bakery-cafe-outdoor-seating): Outdoor seating and planters for a bakery or cafe frontage: shade, a clear footpath and low-upkeep plants that suit food areas. Book a Free Site Visit.
 - [Sales Gallery Show Garden](https://www.thelivinggarden.online/sales-gallery-show-garden): Show garden and entrance greenery for a property sales gallery: a welcoming first view, evening lighting and easy upkeep. Book a Free Site Visit.
+<<<<<<< HEAD
 - [Commercial Car Park Greenery and Shade](https://www.thelivinggarden.online/commercial-parking-lot-greenery): Office and mall car park greenery: tree shade islands, planting that keeps driver sightlines clear and easy upkeep. Book a Free Site Visit.
+=======
+- [Hostel Courtyard Landscaping in Pakistan](https://www.thelivinggarden.online/student-hostel-courtyard): Hostel courtyard landscaping in Pakistan with shaded seating, hardwearing lawn and paved paths for students. Book a Free Site Visit to plan the space.
+- [Bus Terminal Forecourt Planting in Pakistan](https://www.thelivinggarden.online/bus-terminal-forecourt): Forecourt planting for bus terminals in Pakistan that keeps bus bays, pedestrian lines and sightlines clear. Plan the space with a Free Site Visit.
+- [Parking Lot Greenery and Shade in Pakistan](https://www.thelivinggarden.online/commercial-parking-lot-greenery): Parking lot greenery for offices and malls in Pakistan: shade trees, planting islands and clear driving lanes. Plan the car park with a Free Site Visit.
+- [Park Walking Track Landscaping in Pakistan](https://www.thelivinggarden.online/community-park-walking-track): Walking track landscaping for community parks in Pakistan: edge planting, benches, drainage and lighting along the route. Plan your park with a Free Site Visit.
+- [Funeral Hall Garden Design in Pakistan](https://www.thelivinggarden.online/funeral-hall-garden): Quiet, low-maintenance garden and entrance planting for funeral halls in Pakistan, with clear paths for guests and vehicles. Book a Free Site Visit.
+- [Police Station Compound Landscaping in Pakistan](https://www.thelivinggarden.online/police-station-compound): Compound planting for police stations in Pakistan that keeps gate sightlines, CCTV views and vehicle access clear. Plan the grounds with a Free Site Visit.
+- [Urban Pocket Park Design in Pakistan](https://www.thelivinggarden.online/urban-pocket-park): Pocket park design for small urban plots in Pakistan: seating, shade planting and lighting planned for a dense area. Book a Free Site Visit to plan it.
+- [Dog-Friendly Lawn for Homes in Pakistan](https://www.thelivinggarden.online/home-dog-friendly-lawn): Dog-friendly lawn and garden design for homes in Pakistan: tough grass, pet-safe plant choices and drainage. Book a Free Site Visit to plan it.
+- [Cooling Garden Design for Homes](https://www.thelivinggarden.online/home-cooling-garden-design): Shade and planting plans that reduce heat on the walls and windows of homes in Pakistan. Learn the layout options and book a Free Site Visit.
+- [Farmhouse Entrance Avenue Trees and Planting](https://www.thelivinggarden.online/farmhouse-entrance-avenue): Avenue trees and drive planting for farmhouse entrances in Pakistan, with spacing, root room and clear sightlines. Book a Free Site Visit to plan the drive.
+>>>>>>> origin/main
 
 ## Guides
 - [Best Lawn Grass in Pakistan: Bermuda vs Dhaka vs Korean (Zoysia)](https://www.thelivinggarden.online/blog/best-lawn-grass-pakistan): For full sun and heavy use, choose American Bermuda. For a soft, deep green front lawn, choose Fine Dhaka. For a dense carpet with less mowing and some shade, choose Korean (Zoysia). In salty or sandy coastal soil, consider Paspalum.
