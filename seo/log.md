@@ -116,3 +116,16 @@
 2026-12-18 FAQ /landscaping-price-pakistan (why quotes differ, answer-first lead)
 2026-12-18 FAQ /lawn-grass-price-pakistan (summer laying FAQ, answer-first lead)
 2026-12-18 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
+2026-12-19 NEW /student-hostel-courtyard
+2026-12-19 NEW /bus-terminal-forecourt
+2026-12-19 NEW /commercial-parking-lot-greenery
+2026-12-19 NEW /community-park-walking-track
+2026-12-19 NEW /funeral-hall-garden
+2026-12-19 NEW /police-station-compound
+2026-12-19 NEW /urban-pocket-park
+2026-12-19 NEW /home-dog-friendly-lawn
+2026-12-19 NEW /home-cooling-garden-design
+2026-12-19 NEW /farmhouse-entrance-avenue
+2026-12-19 FAQ /sprinkler-system-price-pakistan (how pipe routes and heads are planned for an existing lawn)
+2026-12-19 FAQ /services/rooftop-terrace-gardens: already covered by existing load and drainage FAQ, ticked without new text
+2026-12-19 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
