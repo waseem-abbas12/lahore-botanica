@@ -33,7 +33,7 @@ export const TOPICS = [
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'Why do two quotes for the same garden differ?', a: 'Quotes differ when they cover different work: soil depth and correction, grass or plant grade, irrigation zones, drainage, hardscape finish and site preparation. Ask each provider to list the same scope line by line, and check how site conditions such as levels, access and existing trees were assessed. A Free Site Visit records the scope for your garden so the comparison is fair.' },
-      { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
+      { q: 'How do I start a project?', a: 'Start with a Free Site Visit. Share your location, the plot or area, photos and what the garden must do (lawn, planting, rooftop, lighting) on WhatsApp or call +92 309 4720705. We then agree the scope line by line, so the quote shows exactly what is included.' }
     ],
     services: ['lawn-grass-installation', 'villa-farmhouse-landscaping', 'landscape-design']
   },
@@ -42,7 +42,7 @@ export const TOPICS = [
     title: 'Lawn Grass Price in Pakistan: American, Dhaka, Korean',
     desc: 'Compare American, Fine Dhaka and Korean lawn grass in Pakistan: what each suits, why installation depends on scope, and a Free Site Visit.',
     badge: '🌱 Grass Guide', h1a: 'Lawn Grass Cost', h1b: 'in Pakistan',
-    answer: 'Lawns can be laid in summer, but it needs daily watering until the roots take hold, so the irrigation must be ready before the turf goes down. Cooler seasons usually give the grass more time to root before peak heat, and the planting season for your site is confirmed during the Free Site Visit.',
+    answer: 'Lawn grass in Pakistan is priced by the installed scope, not by the grass alone: the quote covers lawn area, soil preparation, grass type, leveling, laying and first watering. Supply-only grass rates look lower because they leave that work out, so compare quotes on the same installed scope and confirm the exact cost after a Free Site Visit.',
     lead: 'American, Dhaka ya Korean grass: kaun si grass kis kaam ki hai, supply aur installation me kya farq hai, aur aap ke lawn ke liye konsi theek hai.',
     image: 'images/projects/carpet-grass-turf.jpg',
     table: { head: ['Grass', 'Installed scope (The Living Garden)', 'Best for'], rows: [
@@ -1156,5 +1156,142 @@ export const TOPICS = [
       { q: "Will the trees damage the driveway over time?", a: "Not if they are planted with root room and a barrier where needed. Planting pits are kept back from the drive, and the tree zone is watered separately so the drive does not crack from roots or soaking." }
     ],
     services: ["villa-farmhouse-landscaping", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "balcony-planters-apartment", kw: "balcony planters for apartments Pakistan / flat balcony garden Lahore / balcony planter ideas",
+    title: "Balcony Planters for Apartments in Pakistan | Free Site Visit",
+    desc: "Balcony planters for flats in Pakistan: load, drainage, wind and railing checks, with plant choices for sun and shade. Book a Free Site Visit.",
+    badge: "🪴 Apartment Balconies", h1a: "Balcony Planters", h1b: "for Apartments",
+    answer: "Balcony planters for an apartment work best when they are light when wet, drain into a tray that does not leak onto the floor below, and are fixed inside the railing with wind in mind. Choose shallow-rooted, hardy plants for the sunny side and shade-tolerant plants for the other, and confirm the balcony's load limit before filling any large planter.",
+    lead: "Flat ki balcony chhoti hoti hai, lekin sahi planters se wahan ek hara kona ban sakta hai. Yahan dekhein ke wazan, nikasi aur hawa ka khayal kaise rakha jata hai.",
+    image: "images/projects/rooftop-terrace.jpg",
+    sections: [
+      { h: "Check the balcony before buying planters", p: ["Balconies in apartment buildings are built to a structural plan that the owner did not design. Before filling planters, ask the building society or a structural engineer what the balcony slab can carry, and avoid stacking heavy stone or wet soil on a cantilevered edge. Lighter containers, a lightweight growing mix and fewer large pots keep the load low."] },
+      { h: "Drainage that does not reach the neighbours", p: ["Water from a planter has to go somewhere. Each pot should sit on a tray or saucer, the drain holes must stay open, and the tray should be lifted so water runs out rather than down the wall. Check the balcony floor for a slope toward its drain. In a building with a lower balcony below, a leak becomes a neighbour's problem, so drainage is set before planting."] },
+      { h: "Wind and railing fixings", list: ["Fix planters inside the railing, not on the outer edge", "Use tie-downs or a railing bracket for tall or top-heavy pots", "Keep tall plants low and close to the wall", "Use a windbreak screen only where the building rules allow it", "Never hang pots over a pavement or a parked car"] },
+      { h: "Choosing plants for sun and shade", list: ["Sunny side: hardy herbs, geraniums, marigolds in cooler months and lantana", "Shade side: ferns, peace lily and snake plant for low light", "Dwarf citrus or chillies in a large pot, only if the pot and the load allow it", "Trailing plants at the railing edge, kept where they do not block light or the neighbour's view"] },
+      { h: "Watering a small balcony garden", p: ["Small pots dry out faster than ground beds, especially on summer afternoons. Self-watering trays or a small drip line on a timer keep watering steady when the owner is away. Water early in the morning, and check the top of the soil with a finger before watering again."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the balcony, the railing height, the floor slope and the drain point on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the balcony, agree the planter layout and the load, and explain each factor behind the scope. Cost depends on the scope, and we explain it at the visit."] }
+    ],
+    faqs: [
+      { q: "Can I put planters on any balcony?", a: "Not always. The balcony's load limit, the railing and the building's rules decide what can go there. A check before filling planters avoids damage to the slab and to the floors below." },
+      { q: "Balcony par gamle kaise rakhein taake wazan kam ho?", a: "Halke gamle, halki growing mix aur kam bade gamle rakhein. Bhari pathar ya geeli mitti ek hi jagah par na rakhein, aur gamle deewar ke saath mazboot jagah par rakhein. Balcony ke load ke baray mein building se pooch lein." },
+      { q: "How often should balcony pots be watered?", a: "Pots dry faster than ground beds, so the frequency depends on sun, pot size and season. In summer, check the top few centimetres of soil each day. A drip line on a timer is a simple option for busy owners." }
+    ],
+    services: ["landscape-design", "vertical-gardens", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "heritage-house-garden-restoration", kw: "heritage house garden restoration Lahore / old house garden renovation Pakistan / restoring old garden paths",
+    title: "Heritage House Garden Restoration in Pakistan | Free Site Visit",
+    desc: "Restoring an older house garden in Pakistan: keeping mature trees, old paths and drainage, and adding new planting in phases. Book a Free Site Visit.",
+    badge: "🏛️ Heritage Homes", h1a: "Heritage House", h1b: "Garden Restoration",
+    answer: "Restoring an older house garden means keeping the mature trees and original paths that still work, repairing the soil and drainage, and adding new planting in phases so the house keeps its character. The first step is a survey of trees, paths and levels, because removing a tree or a path without checking it first can cost more than the restoration itself.",
+    lead: "Purana ghar aur us ka bagh, dono ki apni pehchan hoti hai. Yahan dekhein ke purane darakht, rastay aur nikasi ko kaise sambhala jata hai, aur naya kaam dheere dheere kaise kiya jata hai.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Survey before you remove anything", p: ["Start with a walk of the garden with the owner. Note every tree, its trunk size and position, the paths and steps, the drains and the lowest point of the plot. Mature trees give shade, privacy and character that new planting takes years to match. A tree is removed only when it is unsafe, diseased or damaging a wall or a drain, and that decision is written down."] },
+      { h: "Keep the old paths that still work", p: ["Old brick, stone or cobble paths often carry the character of the house. Repair loose pieces, re-level the uneven sections and clean out the joints, rather than replacing the whole run. Where a path has failed, the base is rebuilt first so water does not sit under the new surface."] },
+      { h: "Drainage and tired soil", list: ["Find where water pools after rain and trace its route", "Check whether old beds sit higher than the lawn or the house plinth", "Improve compacted soil before planting; do not plant straight into it", "Keep irrigation lines out of the root zone of mature trees"] },
+      { h: "Planting in phases", p: ["A restored garden does not need to be finished in one season. A sensible order is drainage and trees first, then the lawn and beds, then decorative planting and lighting. Each phase is checked before the next begins, and plant choices suit the local climate and the water available."] },
+      { h: "Booking a Free Site Visit", p: ["Share old photos of the house and garden, a rough plan with the trees marked and any problems you already see on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to survey the trees, paths and drainage and agree the phases. Cost depends on the scope, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Should I remove an old tree that is dropping leaves?", a: "Not by default. Leaf drop alone is rarely a reason to remove a tree. We look at the trunk, the roots and the tree's position against the house and drains, and advise after the site visit whether pruning or removal is the better option." },
+      { q: "Purane rastay ko naya banana zaroori hai?", a: "Zaroori nahi. Agar rasta mazboot aur seedha hai to usay mehfooz rakh kar sirf joints, kinaron aur nichli bunyad ko theek kiya jata hai. Poora rasta tabhi badla jata hai jab bunyad hi kharab ho." },
+      { q: "Can new planting match the old garden?", a: "New planting can echo the style of the old garden with similar shapes, colours and plant types, but it takes years to look mature. We discuss this at the Free Site Visit so expectations are clear from the start." }
+    ],
+    services: ["landscape-design", "villa-farmhouse-landscaping", "hardscape-paving"]
+  },
+  {
+    slug: "children-play-lawn-home", kw: "children play lawn home garden Pakistan / safe garden for kids / kids play area lawn Lahore",
+    title: "Safe Play Lawn for Homes with Children | Free Site Visit",
+    desc: "A safe lawn and play zone for homes with children in Pakistan: hardwearing grass, shade, plant safety and clear sightlines. Book a Free Site Visit.",
+    badge: "🧒 Family Gardens", h1a: "Play Lawn", h1b: "for Homes with Children",
+    answer: "A safe play lawn for a home with children is a level, hardwearing grass area with shade nearby, clear sightlines from the house, and no sharp or poisonous plants within reach. The lawn is laid over good soil with drainage so it recovers from daily play, and the play zone is kept separate from the planting beds.",
+    lead: "Bachon ke liye ghar ka bagh khelne ki jagah bhi hai. Yahan dekhein ke lawn, chhaon, paudon aur raaste ko bachon ke liye mehfooz kaise banaya jata hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Choose a grass that handles play", p: ["Play areas need grass that recovers quickly from foot traffic. Dense warm-season grasses such as American Bermuda and Royal Zoysia (Korean) are often chosen for family lawns. Fine Dhaka suits a formal lawn that sees less running about. The right choice depends on sun, shade and how much use the lawn gets each day."] },
+      { h: "Keep the play zone level and clear", list: ["Level the play area and fill any dips where water sits", "Leave a clear, open run where children play ball and run", "Keep steps, stones and hard edges away from the main play lawn", "Set swings or slides on the surfacing the equipment maker specifies, not on bare soil"] },
+      { h: "Plants that are safe around children", p: ["Ask a paediatrician or a trained nursery expert which plants to avoid, and check every plant against that list before planting. Avoid thorny, spiny or very sharp plants along paths. Keep berry-bearing plants and plants with milky sap out of the play zone, since many are toxic if eaten. Boundary hedges are kept clipped so they do not trap a ball or a small hand."] },
+      { h: "Shade and sun", p: ["Children play longest in the cooler hours, so shade over the play zone matters. A tree at the edge of the lawn, a pergola or a shade sail on the afternoon-sun side gives cover. Shade also reduces heat stress on the grass itself."] },
+      { h: "Watering, mowing and repairs", p: ["A play lawn needs repair more often than a show lawn. Plan irrigation zones so the wear areas get water, aerate compacted patches, and reseed worn spots early. Keep the mowing height higher in summer so the grass recovers faster between games."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the lawn and play area, the sun and shade times of day and the children's ages on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to plan the play zone and agree the scope. Cost depends on the scope, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Which grass is best for children who run and play?", a: "A dense warm-season grass such as American Bermuda or Royal Zoysia (Korean) is often chosen for play lawns. The right grass depends on sun, shade, soil and daily use, so we advise after the Free Site Visit." },
+      { q: "Bachon ke khelne ki jagah par kaun se paudhe na lagayein?", a: "Kaante daar, tez ya zehreeli paudhe, aur woh paudhe jin ke phal ya beej bachay ko lalchayen, khel ki jagah se door rakhein. Har paude ko doctor ya nursery ki list se check karein." },
+      { q: "Is artificial grass a better choice for children?", a: "It depends. Artificial grass gives a flat, low-maintenance surface, but it needs a proper base, drainage and a clean infill. Natural lawn feels softer underfoot and repairs itself with care. We explain both options at the site visit." }
+    ],
+    services: ["lawn-grass-installation", "garden-maintenance", "landscape-design"]
+  },
+  {
+    slug: "home-privacy-terrace-screen", kw: "privacy screen plants terrace Pakistan / balcony privacy planting / terrace privacy screen home Lahore",
+    title: "Terrace Privacy Screen Planting for Homes | Free Site Visit",
+    desc: "Privacy screens for home terraces and balcony edges in Pakistan: planters, climbers and light panels, with load and sun checks. Free Site Visit.",
+    badge: "🌿 Privacy Screens", h1a: "Terrace Privacy", h1b: "Screen Planting",
+    answer: "A privacy screen for a home terrace or balcony edge uses tall shrubs in planters, climbers on a trellis or wire, or a light screen panel fixed to the railing with planting in front. The right option depends on the terrace's load, the sun direction and the height you need, so the screen is designed after a check of the terrace.",
+    lead: "Chhat ya balcony par padosi ki nazar se bachna ho to hara parda sab se qudrati hal hai. Yahan dekhein ke planters, bail aur screen kaise milaye jaate hain.",
+    image: "images/projects/vertical-green-wall.jpg",
+    sections: [
+      { h: "Three ways to screen a terrace", list: ["Planters of tall shrubs along the edge, which give a quick screen", "Climbers on a trellis or wire fixed to the railing or wall", "A light screen panel with planting in front, where wind is strong"] },
+      { h: "Check the load and the edge first", p: ["A tall shrub in a large planter adds weight quickly, and wet soil is heavy. The terrace's load capacity and its waterproofing are checked before any planter goes on the edge. Planters are raised off the membrane and kept away from the upturns where water could collect."] },
+      { h: "Choose plants that stay dense", p: ["A screen needs plants that stay dense at the height you want and respond well to trimming. Upright or hedge-type shrubs suit the boundary side, and climbers suit the wall side. Avoid fast, heavy climbers on a railing that was not built to carry them."] },
+      { h: "Sun, wind and water", p: ["Screens on the sunniest and windiest sides take the most stress. Plant shrubs in a deep planter so the root zone has room, run a drip line on a timer, and tie climbers so wind does not tear growth off its support. Water runs off the planter into its tray, not onto the floor below."] },
+      { h: "Privacy without blocking light and air", p: ["A screen should soften the view, not cut off the room below. Keep the planting at the edge rather than over doors or windows. Check that it does not shade a neighbour's solar panel or block a fire escape route. Small gaps in the screen let wind through, which lowers the load on the structure."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos taken from the neighbour's side, the terrace plan, the railing height and the sun direction on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the terrace, the views and the load, and agree the screen. Cost depends on the scope, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How tall will the screen be?", a: "The height depends on the plant and the planter depth. We choose plants that reach the height you need and can be trimmed to hold it, and explain the expected growth at the Free Site Visit." },
+      { q: "Chhat par privacy ke liye kaunsa paudha behtar hai?", a: "Ghani aur kaat-chaant wale paudhe, jaise hedge wale shrub, aksar behtar rehte hain. Bail ko mazboot support par chadhaya jata hai taake railing aur deewar par boj na pare." },
+      { q: "Will a screen damage the waterproofing?", a: "It can, if planters sit directly on the membrane or if drainage is blocked. Planter bases are raised, drain holes are kept open, and the waterproofing is checked before planting goes in." }
+    ],
+    services: ["rooftop-terrace-gardens", "vertical-gardens", "landscape-design"]
+  },
+  {
+    slug: "hotel-porte-cochere-planting", kw: "hotel porte cochere planting Lahore / hotel drop off garden Pakistan / hotel entrance canopy planting",
+    title: "Hotel Drop-off Canopy Planting in Pakistan | Free Site Visit",
+    desc: "Planting for a hotel drop-off canopy in Pakistan: keeping car doors, guest paths and sightlines clear, with hardy plants. Book a Free Site Visit.",
+    badge: "🏨 Hotel Entrances", h1a: "Hotel Drop-off", h1b: "Canopy Planting",
+    answer: "Planting for a hotel porte cochere, the covered drop-off at the entrance, should stay low at the vehicle edge, keep guest walking routes and car doors clear, and use hardy plants that cope with exhaust, dust and heavy footfall. Planters frame the canopy and the entrance without narrowing the turning space or blocking the valet and emergency lanes.",
+    lead: "Hotel ka pehla manzar gaari se utarte waqt hi banta hai. Yahan dekhein ke porch ke paas planting kaise rakhi jaye ke guest ka rasta aur gaari ki jagah dono saaf rahein.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Keep the turning space and car doors clear", list: ["Planting kept off the kerb line and the door-opening zone", "No tall shrubs at corners where drivers turn", "Planters sized so they do not catch car doors or luggage trolleys", "A clear lane for valet, luggage and emergency vehicles"] },
+      { h: "Plants that cope with traffic and dust", p: ["Plants at a drop-off take exhaust, dust and footfall every day. Choose hardy, low and dense plants that recover well after trimming, and avoid soft, brittle or fruit-dropping plants at the kerb. Evergreen hedges and tough ground covers keep the frontage neat between busy hours."] },
+      { h: "Guest routes and lighting", p: ["Guests step out under the canopy and walk to the lobby, often in the evening. The route is paved and lit, and planting beside it stays below hip height so the path stays open. Uplighting on a few feature plants or the canopy edge adds presence without glare for drivers."] },
+      { h: "Water, drainage and the canopy", p: ["Ground under a canopy stays dry because rain does not reach it. Drip irrigation on its own zone keeps the planting alive, and the surface drain is checked so water does not run across the drive. Where planters sit on a slab, the slab's drainage and load are checked first."] },
+      { h: "Upkeep for a busy entrance", p: ["A hotel entrance needs a daily routine: litter removal, a quick trim of edges and a check of the drip lines. Use a small number of plant types so replacement is simple, and keep spare plants in a nursery bed nearby for quick swaps."] },
+      { h: "Booking a Free Site Visit", p: ["Send the entrance plan, the canopy size, the kerb line and photos of the drop-off on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the turning space, the drains and the lighting, and agree the scope. Cost depends on the scope, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can trees be planted under a porte cochere?", a: "Usually not under the canopy itself, because headroom, roots and drainage are limited. Trees are placed at the edge of the drop-off, away from the car door zone, after checking their mature size." },
+      { q: "Hotel ke entrance par kaunse paudhe kam jhaad wale hain?", a: "Mazboot, kam unchai wale aur ghani paudhe behtar rehte hain, jo dhool aur gaari ke dhuein ko bardasht kar saken. Phal girane wale ya nazuk paudhe kinaray par na rakhein." },
+      { q: "Does planting affect the valet and luggage routes?", a: "It should not. The routes are drawn on the plan first, planting is set outside them, and clearances are agreed on site at the Free Site Visit." }
+    ],
+    services: ["landscape-design", "landscape-lighting", "hardscape-paving"]
+  },
+  {
+    slug: "small-office-frontage-planters", kw: "small office frontage planters Lahore / office entrance planters with steps / narrow office frontage landscaping",
+    title: "Small Office Frontage Planters with Steps | Free Site Visit",
+    desc: "Planters for a small office frontage with steps and a narrow entrance in Pakistan: a clear doorway, safe edges and simple upkeep. Free Site Visit.",
+    badge: "🏢 Small Offices", h1a: "Small Office", h1b: "Frontage Planters",
+    answer: "Planters for a small office frontage with steps should sit at the sides of the steps and beside the door, leaving the walking line and the doorway clear. Low, stable containers with flat bases and firm edges work best, and the planting uses a few plant types that need little attention.",
+    lead: "Chhote office ka darwaza, seedhiyan aur footpath ka kinara aksar ek hi jagah par hote hain. Yahan dekhein ke planters kis tarah rakhay jayein ke rasta aur entrance khula rahe.",
+    image: "images/projects/indoor-greening.jpg",
+    sections: [
+      { h: "Keep the walking line clear", list: ["A clear width along the steps for people carrying bags or files", "No planter on the top step or on the landing", "Planters with a flat, stable base that will not tip near the edge of a step", "Pots set back from the kerb so car doors do not hit them"] },
+      { h: "Planters on steps and ramps", p: ["Steps need planters that sit firmly and do not slide. Use wide, heavy-bottomed containers at the sides of the steps, and avoid stacking planters on a step edge where they can be knocked off. Where a ramp is used for wheelchair access, planters must not narrow the ramp or its landing."] },
+      { h: "A narrow entrance needs compact planting", p: ["A narrow entrance cannot take large shrubs. Choose compact plants with a tidy habit, such as dwarf hedge plants in front, and use vertical or trailing plants on a wall-mounted planter where the wall is sound. Keep the sign, the door handle and the letterbox easy to reach."] },
+      { h: "Water and upkeep", p: ["Office frontages are often watered by staff or a contractor, so watering must be simple. A small drip line on a timer or self-watering planters cut the work. Leaves and dust are cleared at a fixed time each week, and pots are checked for cracks after the monsoon."] },
+      { h: "Lighting the steps at night", p: ["A small entrance with steps needs light at the step edges and at the door. Low fittings at the step edges, placed away from the planting, show the steps without glare. Cables are kept in conduit and clear of the watering lines."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the steps, the doorway width, the plot edge and the sign on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the entrance, check the steps and agree the planters. Cost depends on the scope, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How many planters fit on a small office entrance?", a: "The number depends on the width of the steps and the doorway, and on the walking line that must stay open. We measure the entrance at the Free Site Visit and plan the planters around it." },
+      { q: "Chhote office ke darwaze par bada paudha laga sakte hain?", a: "Aksar nahi. Chhote darwaze par bada paudha rasta aur roshni rok deta hai. Kam unchai, mazboot aur ghani paudhe behtar hain, jo chhangaai ke bagair saaf dikhein." },
+      { q: "Can planters go on a shared building entrance?", a: "Only with the building's agreement, and only where they do not block shared stairs, fire routes or neighbours' access. We check these rules before placing anything." }
+    ],
+    services: ["landscape-design", "vertical-gardens", "landscape-lighting"]
   },
 ];

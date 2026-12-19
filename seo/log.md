@@ -129,3 +129,13 @@
 2026-12-19 FAQ /sprinkler-system-price-pakistan (how pipe routes and heads are planned for an existing lawn)
 2026-12-19 FAQ /services/rooftop-terrace-gardens: already covered by existing load and drainage FAQ, ticked without new text
 2026-12-19 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-19 NEW /balcony-planters-apartment (all Pakistan, home)
+2026-12-19 NEW /heritage-house-garden-restoration (all Pakistan, home)
+2026-12-19 NEW /children-play-lawn-home (all Pakistan, home)
+2026-12-19 NEW /home-privacy-terrace-screen (all Pakistan, home)
+2026-12-19 NEW /hotel-porte-cochere-planting (all Pakistan, commercial)
+2026-12-19 NEW /small-office-frontage-planters (all Pakistan, commercial)
+2026-12-19 IMPROVED /lawn-grass-price-pakistan (answer-first lead rewritten to answer the grass price question, no figures) (all Pakistan, grass)
+2026-12-19 IMPROVED /landscaping-price-pakistan (FAQ "How do I start a project?" now explains the Free Site Visit steps) (all Pakistan, cost)
+2026-12-19 QUEUE ticked 6 NEW; skipped 8 near-duplicates; added 8 distinct items and 6 more (open NEW count 30)
+2026-12-19 RUNNING COUNT: NEW pages in this log = 77 (all Pakistan; no city-only pages added today)

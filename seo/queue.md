@@ -61,19 +61,19 @@
 - [x] NEW PAGE /gated-community-gate-landscaping: entry gate greenery and a welcoming approach road
 - [x] NEW PAGE /tree-pruning-home-garden: safe pruning and shaping of mature trees around a home
 - [x] NEW PAGE /car-showroom-frontage-greenery: showroom frontage greenery that leaves display bays and test-drive routes clear
-- [ ] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
-- [ ] NEW PAGE /farmhouse-kitchen-garden: vegetable and herb beds laid out for a farmhouse
-- [ ] NEW PAGE /roundabout-planting-scheme: low planting for a public roundabout that keeps sightlines clear
-- [ ] NEW PAGE /pool-deck-planting-home: planting and shade around a home pool deck, with slip-safe paving
-- [ ] NEW PAGE /shopping-street-planters: shopfront planters along a commercial street, kept clear of footpaths
-- [ ] NEW PAGE /gated-community-entrance-garden: entrance garden for a gated society, with gate sightlines and lighting
-- [ ] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
-- [ ] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
+- [x] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
+- [x] NEW PAGE /farmhouse-kitchen-garden: SKIPPED 2026-12-19, near-duplicate of /home-kitchen-garden-beds vegetable and herb beds laid out for a farmhouse
+- [x] NEW PAGE /roundabout-planting-scheme: SKIPPED 2026-12-19, near-duplicate of /roadside-green-belt-median low planting for a public roundabout that keeps sightlines clear
+- [x] NEW PAGE /pool-deck-planting-home: SKIPPED 2026-12-19, near-duplicate of /villa-swimming-pool-surround planting and shade around a home pool deck, with slip-safe paving
+- [x] NEW PAGE /shopping-street-planters: SKIPPED 2026-12-19, near-duplicate of /shop-frontage-planters shopfront planters along a commercial street, kept clear of footpaths
+- [x] NEW PAGE /gated-community-entrance-garden: SKIPPED 2026-12-19, near-duplicate of /gated-community-gate-landscaping entrance garden for a gated society, with gate sightlines and lighting
+- [x] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
+- [x] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
 - [ ] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
-- [ ] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
+- [x] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
 - [ ] NEW PAGE /hospital-entrance-planters: entrance planters for a hospital that keep ambulance and patient routes clear
 - [ ] NEW PAGE /school-assembly-lawn: hardwearing lawn and shade for a school assembly ground
-- [ ] NEW PAGE /hotel-porte-cochere-planting: planting for a hotel drop-off canopy that keeps car doors and guest paths clear
+- [x] NEW PAGE /hotel-porte-cochere-planting: planting for a hotel drop-off canopy that keeps car doors and guest paths clear
 - [ ] NEW PAGE /dental-clinic-frontage: small frontage and waiting-area planting for a dental clinic
 - [ ] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
 - [ ] NEW PAGE /university-campus-courtyard: shaded courtyard and benches between teaching blocks on a campus
@@ -83,13 +83,13 @@
 - [ ] NEW PAGE /museum-forecourt-planting: forecourt planting for a public museum or library, clear of the entrance
 - [ ] NEW PAGE /mosque-courtyard-garden: shaded courtyard and ablution-area drainage for a mosque
 - [ ] NEW PAGE /hotel-pool-deck-planting: poolside planting and shade for a hotel or banquet pool
-- [ ] NEW PAGE /gym-fitness-centre-garden: outdoor garden and entrance planting for a gym or sports club
-- [ ] NEW PAGE /library-reading-garden: quiet reading garden with shade and seating for a library
+- [x] NEW PAGE /gym-fitness-centre-garden: SKIPPED 2026-12-19, near-duplicate of /gym-outdoor-training-zone outdoor garden and entrance planting for a gym or sports club
+- [x] NEW PAGE /library-reading-garden: SKIPPED 2026-12-19, near-duplicate of /museum-library-grounds quiet reading garden with shade and seating for a library
 - [ ] NEW PAGE /warehouse-boundary-planting: boundary tree belt and office frontage for a warehouse
 - [ ] NEW PAGE /home-small-front-lawn: small front lawn and edging for a house with a narrow plot
 - [ ] NEW PAGE /cinema-entrance-planters: entrance planters and lighting for a cinema or multiplex
-- [ ] NEW PAGE /showroom-frontage-planting: showroom frontage planting that keeps vehicle displays visible
-- [ ] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
+- [x] NEW PAGE /showroom-frontage-planting: SKIPPED 2026-12-19, near-duplicate of /car-showroom-frontage-greenery showroom frontage planting that keeps vehicle displays visible
+- [x] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
 - [ ] NEW PAGE /bungalow-driveway-planting: driveway edge planting for a bungalow that keeps the gate view clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
@@ -141,3 +141,17 @@
 - [ ] OWNER DECISION: consolidate or differentiate about 30 service-city pages (same template, only the city changes) and about 20 thin single-sector pages (doorway risk, flagged by the 2026-12-16 review)
 - [ ] OWNER DECISION: confirm or remove the "12-acre mother nursery, Bedian Road" claim (about page) and "Coastal Paspalum" grass mention; neither is in the confirmed facts
 - [ ] Google Business Profile: set up as a service-area business (no street address), add Islamabad as a service area, never a second profile
+- [ ] NEW PAGE /elder-care-centre-garden: garden for an elder care or rehabilitation centre, with level paths, handrails and shade
+- [ ] NEW PAGE /church-compound-garden: compound lawn, shade and drainage for a church
+- [ ] NEW PAGE /rooftop-tank-screen-planting: screening a rooftop water tank and solar frame with planting, with load and access checks
+- [ ] NEW PAGE /car-wash-forecourt-planting: planting that copes with water splash, soap run-off and vehicle traffic
+- [ ] NEW PAGE /commercial-building-setback-garden: front setback garden for commercial plots, planned around access and frontage rules
+- [ ] NEW PAGE /ground-cover-plants-pakistan: ground covers for bare soil, shade and paths, with a plant-by-plant guide
+- [ ] NEW PAGE /monsoon-lawn-care-pakistan: lawn care through the monsoon: drainage, mowing height and fungus checks
+- [ ] NEW PAGE /winter-planting-calendar-lahore: what to plant and when in Lahore's cooler months, with a laying calendar
+- [ ] NEW PAGE /airport-approach-planting: approach and drop-off planting for an airport or terminal forecourt, with security and sightline rules
+- [ ] NEW PAGE /tree-lined-residential-street: street trees for a housing society road, with root room, footpath and driveway clearance
+- [ ] NEW PAGE /roadside-dhaba-shade-trees: shade trees and seating for a roadside restaurant, with parking and sightline checks
+- [ ] NEW PAGE /young-tree-protection-guards: guards and watering for newly planted trees against animals, traffic and heat
+- [ ] NEW PAGE /saline-soil-planting-pakistan: choosing plants and soil fixes where the ground is saline or hard-pan
+- [ ] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
