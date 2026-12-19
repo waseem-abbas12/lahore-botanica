@@ -86,6 +86,21 @@
 2026-12-16 FAQ /villa-farmhouse-landscaping-islamabad
 2026-12-16 FAQ /rooftop-terrace-gardens-lahore
 2026-12-16 SKIPPED /5-marla-front-garden, /10-marla-house-garden-design (near-duplicates); owner photo item left open (needs owner photos)
+2026-12-16 NEW /commercial-garden-maintenance-contract [all Pakistan, commercial]
+2026-12-16 NEW /corporate-office-roof-terrace [all Pakistan, commercial]
+2026-12-16 NEW /townhouse-front-court [all Pakistan, residential]
+2026-12-16 NEW /rental-property-low-maintenance-garden [all Pakistan, residential]
+2026-12-16 NEW /courtyard-garden-design-pakistan [all Pakistan, residential]
+2026-12-16 NEW /new-house-garden-checklist [all Pakistan, residential]
+2026-12-16 NEW /farmhouse-pond-edge-planting [all Pakistan, farmhouse]
+2026-12-16 IMPROVE /car-showroom-frontage-greenery [all Pakistan, commercial] 4th FAQ: what the Free Site Visit covers
+2026-12-16 IMPROVE /tree-pruning-home-garden [all Pakistan, residential] 4th FAQ: what the Free Site Visit covers
+2026-12-16 IMPROVE /gated-community-gate-landscaping [all Pakistan, commercial] 4th FAQ: what the Free Site Visit covers
+2026-12-16 IMPROVE /gym-outdoor-training-zone [all Pakistan, commercial] 4th FAQ: what the Free Site Visit covers
+2026-12-16 IMPROVE /commercial-entrance-lighting [all Pakistan, commercial] 4th FAQ: what the Free Site Visit covers
+2026-12-16 QUEUE 4 items skipped as overlapping (pharmacy-frontage-planters, bungalow-parking-court, country-club-golf-edge-planting, coworking-space-terrace-garden); 24 buyer questions added; 43 open
+2026-12-16 KEYWORD CHECK none: no keyword targeted, no paid API used
+COUNTS (unique NEW slugs logged, by slug): Lahore 0 · Islamabad 0 · other city 0 · all Pakistan/sector 48 · total 48
 2026-12-16 FIX removed unconfirmed claims on /faisalabad (3-4C cooling, 7-10 day turf) and /gujranwala (24-hour delivery, nursery drive time)
 2026-12-16 FIX titles/descriptions with Free Site Visit: /lahore /islamabad /multan /faisalabad /gujranwala /landscaping-price-pakistan /lawn-grass-price-pakistan
 2026-12-16 FIX services schema image pointed to an existing file; llms wording "based in Lahore"

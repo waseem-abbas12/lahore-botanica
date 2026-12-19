@@ -20,6 +20,15 @@
 - [x] NEW PAGE /rain-garden-drainage: handling standing water with planting
 - [x] NEW PAGE /10-marla-house-garden-design: SKIPPED 2026-12-16, near-duplicate of /house-front-garden-small-plot front and side garden layout ideas
 - [x] NEW PAGE /1-kanal-house-lawn-design: lawn, beds, pathway and irrigation layout
+- [ ] NEW PAGE /terrace-seating-garden-ideas: load, shade and planters for terraces
+- [x] NEW PAGE /new-house-garden-checklist: what to settle before construction ends
+- [x] NEW PAGE /commercial-garden-maintenance-contract: what a maintenance plan should cover
+- [ ] NEW PAGE /front-elevation-planter-design: planters and boundary greenery
+- [ ] NEW PAGE /water-saving-garden-pakistan: plants and drip layout for low water
+- [ ] NEW PAGE /shade-garden-plants-pakistan: what grows in shaded courtyards
+- [x] NEW PAGE /courtyard-garden-design-pakistan: drainage and light in internal courtyards
+- [x] NEW PAGE /corporate-office-roof-terrace: staff terrace garden on an office roof, with load and waterproofing checks
+- [ ] NEW PAGE /plot-development-site-clearing: landscaping after construction, with levelling, topsoil and first planting
 - [x] NEW PAGE /terrace-seating-garden-ideas: load, shade and planters for terraces
 - [x] NEW PAGE /new-house-garden-checklist: what to settle before construction ends
 - [x] NEW PAGE /commercial-garden-maintenance-contract: what a maintenance plan should cover
@@ -30,6 +39,16 @@
 - [x] NEW PAGE /corporate-office-roof-terrace: staff terrace garden on an office roof, with load and waterproofing checks
 - [x] NEW PAGE /plot-development-site-clearing: landscaping after construction, with levelling, topsoil and first planting
 - [x] NEW PAGE /rental-property-low-maintenance-garden: easy garden for landlords, with low-water planting and simple upkeep
+- [ ] NEW PAGE /commercial-plot-boundary-screen: boundary screening for commercial plots, with dust and noise buffer planting
+- [x] NEW PAGE /pharmacy-frontage-planters: pharmacy entrance planters that keep the sign and the door clear SKIPPED 2026-12-16, near-duplicate of /shop-frontage-planters and /clinic-small-frontage-garden
+- [ ] NEW PAGE /community-hall-garden: community hall lawn and shaded seating for family events
+- [x] NEW PAGE /farmhouse-pond-edge-planting: pond edge planting, bank stability and safe paths for a farmhouse
+- [x] NEW PAGE /coworking-space-terrace-garden: shared terrace garden for a coworking space, with shade and seating SKIPPED 2026-12-16, overlaps the office roof terrace topic
+- [x] NEW PAGE /townhouse-front-court: small shared front court for townhouses, with planting and parking edge
+- [x] NEW PAGE /bungalow-parking-court: parking court with grass pavers, planting edge and drainage for a bungalow SKIPPED 2026-12-16, overlaps /bungalow-driveway-greenery
+- [x] NEW PAGE /country-club-golf-edge-planting: planting along a golf course edge with low water use and clear sightlines SKIPPED 2026-12-16, overlaps /club-resort-landscape-care
+- [ ] NEW PAGE /bakery-cafe-outdoor-seating: outdoor seating planters and shade for a bakery or cafe frontage
+- [ ] NEW PAGE /sales-gallery-show-garden: show garden and entrance greenery for a property sales gallery
 - [x] NEW PAGE /commercial-plot-boundary-screen: boundary screening for commercial plots, with dust and noise buffer planting
 - [x] NEW PAGE /pharmacy-frontage-planters: pharmacy entrance planters that keep the sign and the door clear
 - [x] NEW PAGE /community-hall-garden: community hall lawn and shaded seating for family events
@@ -138,6 +157,30 @@
 - [x] /services/rooftop-terrace-gardens: FAQ "How is the weight of a rooftop garden checked?" answering with the structural check and load planning from the site visit
 - [ ] /services/commercial-society-landscaping: FAQ "What should a society committee approve before work starts?" answering with the plan, phasing and approval steps
 - [ ] /garden-maintenance-lahore: FAQ "Can you maintain a garden you did not design?" answering with the site review and routine agreed before handover
+- [ ] NEW PAGE /restaurant-outdoor-seating-garden: planters, shade and a safe distance from kitchen exhaust
+- [ ] NEW PAGE /hotel-entrance-drive-planting: arrival drive planting and lighting that keeps vehicle lanes clear
+- [ ] NEW PAGE /school-playground-shade-planting: shade trees and planting kept clear of play areas and fences
+- [ ] NEW PAGE /campus-walkway-planting: hardy planting and bench zones for heavy student foot traffic
+- [ ] NEW PAGE /factory-canteen-garden: canteen garden with shade, seating and daily upkeep
+- [ ] NEW PAGE /cinema-forecourt-planting: forecourt planting that keeps queue space and exits open
+- [ ] NEW PAGE /parking-lot-shade-trees: shade trees with root space, leaf litter and car clearance
+- [ ] NEW PAGE /hostel-courtyard-garden: low-upkeep courtyard with seating and drainage for a hostel
+- [ ] NEW PAGE /pet-friendly-garden-pakistan: pet-safe plants, lawn wear and a simple dog-run layout
+- [ ] NEW PAGE /home-children-play-garden: play garden at home with safe plants and soft ground
+- [ ] NEW PAGE /accessible-garden-paths: level, wide garden paths with handrails and raised beds
+- [ ] NEW PAGE /compound-wall-climbers: climbing plants on compound walls, with supports that protect the wall
+- [ ] NEW PAGE /soil-testing-before-garden: what a soil check tells you before planting
+- [ ] NEW PAGE /ground-cover-for-slopes-pakistan: ground covers that hold sloped and bare ground
+- [ ] NEW PAGE /palm-transplanting-guide-pakistan: palm selection, root ball and transplant aftercare
+- [ ] NEW PAGE /rainwater-collection-garden: collecting roof rain for garden use, with tank and filter basics
+- [ ] NEW PAGE /solar-garden-lights-pakistan: where solar garden lights work and where mains lighting is needed
+- [ ] NEW PAGE /office-cycle-shelter-greenery: planting around a staff cycle shelter, with clear access
+- [ ] NEW PAGE /school-entrance-planters: school entrance planters that keep the gate and sign clear
+- [ ] NEW PAGE /bus-stop-shelter-greenery: low-upkeep planting at a bus stop with clear sightlines
+- [ ] NEW PAGE /railway-station-forecourt-planting: forecourt planting for a public station, with clear drop-off space
+- [ ] NEW PAGE /balcony-railing-planters: railing planters with wind, load and drainage limits
+- [ ] NEW PAGE /terrace-privacy-screening: privacy screen planting between neighbouring terraces or balconies
+- [ ] NEW PAGE /bungalow-side-lane-greenery: side lane planting for a bungalow, with access and drainage kept clear
 - [ ] OWNER DECISION: consolidate or differentiate about 30 service-city pages (same template, only the city changes) and about 20 thin single-sector pages (doorway risk, flagged by the 2026-12-16 review)
 - [ ] OWNER DECISION: confirm or remove the "12-acre mother nursery, Bedian Road" claim (about page) and "Coastal Paspalum" grass mention; neither is in the confirmed facts
 - [ ] Google Business Profile: set up as a service-area business (no street address), add Islamabad as a service area, never a second profile
