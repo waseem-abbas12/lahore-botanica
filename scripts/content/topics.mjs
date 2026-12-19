@@ -927,4 +927,234 @@ export const TOPICS = [
     services: ['landscape-design', 'lawn-grass-installation', 'landscape-lighting']
   },
 
+  {
+    slug: "student-hostel-courtyard", kw: "hostel courtyard landscaping Pakistan",
+    title: "Hostel Courtyard Landscaping in Pakistan | Free Site Visit",
+    desc: "Hostel courtyard landscaping in Pakistan with shaded seating, hardwearing lawn and paved paths for students. Book a Free Site Visit to plan the space.",
+    badge: "🎓 Hostel Courtyards", h1a: "Hostel Courtyard", h1b: "Landscaping in Pakistan",
+    answer: "A student hostel courtyard works best with shaded seating, a hardwearing lawn or paved area, and planting that copes with daily foot traffic. We start by mapping how students walk through the space, then place seating, paving and planting along those routes.",
+    lead: "Hostel ka courtyard students ke liye milne, parhne aur aaram karne ki jagah hai. Yahan dekhein ke shade, seating aur mazboot ghaas kaise plan kiye jaate hain taake jagah roz istemal ho sake.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "How students use the courtyard", p: ["Students cross a hostel courtyard to reach rooms, the mess, the gate and the parking area, often in a hurry and at set times. We first note where people walk every day and where they sit or wait, because those lines decide where paving, lawn and benches should go. A lawn that is crossed in every direction will thin out, so the design gives it clear edges and a paved walkway on the worn lines."] },
+      { h: "Shade and seating", p: ["Shade matters most in the afternoon, when the courtyard is used for study breaks and conversation. A tree with a clean trunk and an open canopy keeps the seating area bright without blocking the view. Benches sit on firm ground with their backs to a wall or a tree, and they are placed away from the main walkway so they do not interrupt the flow of people."] },
+      { h: "Lawn that handles foot traffic", list: ["Tough warm-season grass such as American Bermuda or Royal Zoysia (Korean) is commonly used on busy areas", "Soil preparation and drainage before laying, so the lawn recovers after heavy use", "Paved paths or stepping stones on the lines people always use", "Edging that keeps grass out of the planting beds"] },
+      { h: "Planting that can take the wear", p: ["Choose plants that tolerate crowding, dust and occasional knocks. Shrubs at the edges of the courtyard act as a barrier, and planting beds are edged with stone or set slightly higher than the lawn so people do not step into them. Final plant choices are confirmed on site, with the local climate and the water supply in mind."] },
+      { h: "Water, drainage and upkeep", p: ["A courtyard with a lot of paving collects water, so the slope and the drain points are checked before any planting. Irrigation is set in zones, with the lawn on one zone and the beds on another, so the lawn gets the water it needs without soaking the paths. A simple routine of mowing, edging, leaf clearing and seasonal feeding keeps the courtyard in use all year."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the courtyard, the plan of the hostel block and the times when the space is busiest on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the courtyard, check drainage and agree the scope. Cost depends on the scope, and we explain each factor during the visit."] }
+    ],
+    faqs: [
+      { q: "What grass suits a hostel courtyard with heavy foot traffic?", a: "Warm-season grasses such as American Bermuda or Royal Zoysia (Korean) are often chosen for busy areas because they recover well. The right choice depends on sun, shade and how much of the courtyard is walked on, which we check at the Free Site Visit." },
+      { q: "Hostel ke courtyard mein seating kahan rakhni chahiye?", a: "Benches ko shady aur pakki zameen par rakhein, deewar ya ped ke saath, aur rasta khula rakhein taake log ruk kar baith sakein bina kisi ka rasta roke. Exact jagah site visit par tay hoti hai." },
+      { q: "Can the courtyard stay in use while work is going on?", a: "Yes, if the work is phased. We split the courtyard into zones so the main entrance and one walkway stay open at a time, and noisy work is planned outside study hours where possible." }
+    ],
+    services: ["landscape-design", "lawn-grass-installation", "hardscape-paving"]
+  },
+  {
+    slug: "bus-terminal-forecourt", kw: "bus terminal forecourt landscaping Pakistan",
+    title: "Bus Terminal Forecourt Planting in Pakistan | Free Site Visit",
+    desc: "Forecourt planting for bus terminals in Pakistan that keeps bus bays, pedestrian lines and sightlines clear. Plan the space with a Free Site Visit.",
+    badge: "🚌 Transport Hubs", h1a: "Bus Terminal Forecourt", h1b: "Planting in Pakistan",
+    answer: "Bus terminal forecourt planting should keep bus bays, pedestrian crossings and driver sightlines clear, using low, tough plants and durable edging. The plan is checked against the traffic layout and the operator's routes before any plant is chosen.",
+    lead: "Bus terminal ka forecourt roz hazaron logon ka pehla manzar hota hai. Yahan dekhein ke planting kaise karein ke gaadiyan, passengers aur rasta teeno aasani se chalein.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Start with the traffic layout", p: ["Before any plant is chosen, we need the traffic plan: where buses turn, where they stop, where passengers wait and where the crossings are. Planting placed inside a turning path gets damaged and makes manoeuvres tight, so beds are set only where the layout has room for them. We walk the forecourt at the busiest times of day to see where people actually cut across."] },
+      { h: "Keeping sightlines open", p: ["Drivers and passengers need to see each other and the bays clearly. Planting near bays and crossings stays low, and trees are placed so their trunks are clear of the line of sight and the canopy sits well above the height of a bus. Signs and pick-up points stay visible from the main approach."] },
+      { h: "Plants that tolerate dust and exhaust", p: ["A terminal is dusty and exposed to exhaust and heat. We choose plants that are tough, slow to outgrow their space and easy to clean. Hardy shrubs and ground covers are preferred over soft, delicate plants, and beds are set slightly above the paving so that road dirt and rainwater do not wash over the plants."] },
+      { h: "Edging, paving and drainage", list: ["Raised kerb or stone edging to protect beds from vehicles and foot traffic", "Paved crossings and clear walkways between the bays", "Drainage checked so water does not pond at bay entrances", "Bollards or planters where vehicles could reach the beds"] },
+      { h: "Watering and upkeep", p: ["A forecourt is usually watered on a timed drip or spray system, with a separate zone for each bed so paved areas do not get soaked. A regular maintenance routine covers pruning low shrubs, clearing litter from the beds, replacing plants that fail and checking the edging after heavy rain."] },
+      { h: "Booking a Free Site Visit", p: ["Send the terminal layout plan, photos of the forecourt and the operating hours on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the traffic routes and agree the scope. Cost depends on the scope, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting block the buses or the passengers?", a: "It should not. Beds are placed only where the traffic plan leaves room, planting near bays stays low, and crossings and walkways are kept clear. The layout is confirmed with the terminal team before any planting starts." },
+      { q: "Terminal ke forecourt par kaunse paudhe lagaye jaate hain?", a: "Aise paudhe chunein jo dhool aur garmi bardasht kar saken aur jo zyada bade hokar raasta na rokein. Final list site par dhoop, pani aur traffic ke hisab se tay hoti hai." },
+      { q: "Can the work be done without closing the terminal?", a: "Usually yes, when the work is phased. We close one bay or one section at a time, keep passenger routes open with barricades and signage, and plan heavy work for quieter hours." }
+    ],
+    services: ["landscape-design", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "commercial-parking-lot-greenery", kw: "parking lot landscaping Pakistan office mall",
+    title: "Parking Lot Greenery and Shade Trees | Free Site Visit",
+    desc: "Parking lot greenery for offices and malls in Pakistan: shade trees, planting islands and clear driving lanes. Plan the car park with a Free Site Visit.",
+    badge: "🌳 Car Park Greenery", h1a: "Parking Lot Greenery", h1b: "and Shade in Pakistan",
+    answer: "Parking lot greenery for an office or mall works best with shade trees in planting islands, clear driving lanes and irrigation kept apart from the car bays. The layout is planned around vehicle movement, tree root room and drainage before any tree goes in.",
+    lead: "Office ya mall ki car park par garmi aur dhool sab se zyada mehsoos hoti hai. Yahan dekhein ke shade wale ped aur planting islands kaise lagaye jaate hain bina gaadiyon ki aamad o raft rokay.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Why a car park needs planning first", p: ["A car park is a working surface: cars turn, doors open, trolleys pass and people walk between the rows. Any planting in the wrong place will be hit, so we begin with the parking layout, the turning circles and the pedestrian routes, and then place planting islands where they will not block a lane or a door."] },
+      { h: "Shade trees and planting islands", p: ["Trees in car parks need room for their roots and a trunk that stays clear of reversing vehicles. Planting islands are sized for the tree and its root growth, with edging that protects the trunk from cars. Where the layout allows, a tree sits at the end of a row so it shades the bays without reducing the number of spaces."] },
+      { h: "Surface, drainage and root protection", list: ["Planting islands raised or edged so oil, dirt and rainwater drain away from the tree", "Root barrier or a planted zone that stops roots lifting the paving", "Drain points checked so water does not pond in the lane", "Clear space under the canopy for pedestrians and maintenance"] },
+      { h: "Lighting and safety", p: ["Planting near car bays should not hide people or the paths they walk. Low planting is kept along walkways, and tree canopies are lifted so the light from car park fittings reaches the ground. Landscape lighting can be added on the routes between the cars and the entrance."] },
+      { h: "Irrigation and upkeep", p: ["Car park planting is usually watered on its own zones, separate from the bays and paths, so water does not run across the asphalt. A maintenance plan covers pruning of trees near vehicles, replacing plants stressed by dust and heat, and checking the islands after rain."] },
+      { h: "Booking a Free Site Visit", p: ["Send the parking plan, photos of the car park and your operating hours on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the layout, drainage and tree positions, and agree the scope with you. Cost depends on the scope, and the factors are explained at the visit."] }
+    ],
+    faqs: [
+      { q: "Will trees reduce the number of parking spaces?", a: "They can, if they are placed in the bays. Where possible we place islands at the row ends and between blocks of bays, so the shade comes without losing spaces. The final count is agreed with you on the plan." },
+      { q: "Car park mein ped lagane se gaari ko nuqsan hota hai?", a: "Sahi jagah par lagaye gaye ped aur unke islands gaari ko nuqsan nahi dete. Trunk gaari ke raaste se door rakha jata hai aur edging se hifazat ki jati hai." },
+      { q: "Can the car park be landscaped while it stays open?", a: "Yes, in sections. We close a small part of the car park at a time, keep the entrance and the main walking route open, and plan digging for quieter hours." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "community-park-walking-track", kw: "walking track landscaping community park Pakistan",
+    title: "Park Walking Track Landscaping | Free Site Visit",
+    desc: "Walking track landscaping for community parks in Pakistan: edge planting, benches, drainage and lighting along the route. Plan your park with a Free Site Visit.",
+    badge: "🌿 Public Parks", h1a: "Park Walking Track", h1b: "Landscaping in Pakistan",
+    answer: "A community park walking track needs firm edges, a well drained surface, shade and seating along the route, and planting that stays low enough to keep the path visible. The track is planned as a loop with resting points, and the planting and lighting follow that route.",
+    lead: "Park ka walking track sab ke liye hota hai: bachon, buzurgon aur morning walkers ke liye. Yahan dekhein ke track ke kinaare, bench, drainage aur raushni kaise tay ki jaati hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Plan the route first", p: ["We start by walking the track with the park team and noting the entry points, the favourite shortcuts and the places where people stop. A good track is a clear loop with resting points rather than a straight line with no reason to pause. The route sets where edging, benches and lights should go."] },
+      { h: "Edges and planting along the track", p: ["Planting along a track should frame the path without spilling onto it. Shrubs are set back from the edge, grass is edged so it does not creep across, and trees are placed for shade on the sunny side. Low planting is kept on open stretches so people can see who is coming."] },
+      { h: "Benches, shade and rest points", list: ["Benches on firm, level ground with a paved pad", "Shade from trees or a pergola at the main rest point", "Bins and signs placed away from the walking line", "Water points where the park management wants them"] },
+      { h: "Drainage and surface", p: ["Tracks fail when water sits on them or runs across them. The cross-fall of the path, the drain points and the edge levels are checked during the design. Turf next to the track is laid on prepared soil so it does not wash out after heavy rain."] },
+      { h: "Lighting and irrigation", p: ["Lights along the track are placed to light the path rather than the faces of passing people, and cables are run in conduit. Irrigation is set in zones so lawn, beds and trees get what they need and the track is not soaked."] },
+      { h: "Booking a Free Site Visit", p: ["Share the park plan, photos of the track and the times it is busiest on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the route and agree the scope. Cost depends on the scope, and we explain the factors during the visit."] }
+    ],
+    faqs: [
+      { q: "Can the track be planted without blocking the view of the park?", a: "Yes. Planting is kept low along open stretches and set back from the edge, and taller trees are placed where they frame the route rather than close it in." },
+      { q: "Park ka track kab tak mazboot rehta hai?", a: "Track ki life surface, drainage aur base par depend karti hai. Achhi drainage aur sahi edging se track zyada der tak theek rehta hai. Maintenance plan site visit par tay hota hai." },
+      { q: "Do you maintain parks after the work is done?", a: "Yes, through an annual maintenance agreement. It covers mowing, pruning, replacing failed plants and checking the track edges, with a visit schedule agreed in advance." }
+    ],
+    services: ["commercial-society-landscaping", "lawn-grass-installation", "landscape-lighting"]
+  },
+  {
+    slug: "funeral-hall-garden", kw: "funeral hall garden landscaping Pakistan",
+    title: "Funeral Hall Garden Design | Free Site Visit",
+    desc: "Quiet, low-maintenance garden and entrance planting for funeral halls in Pakistan, with clear paths for guests and vehicles. Book a Free Site Visit.",
+    badge: "🕊️ Community Spaces", h1a: "Funeral Hall Garden", h1b: "Design in Pakistan",
+    answer: "A funeral hall garden should feel calm and dignified, with a clear entrance for guests, shaded seating and low-maintenance planting that looks neat all year. The design favours evergreen planting, a firm lawn and paths that suit older visitors and vehicles.",
+    lead: "Funeral hall ka bagh sukoon aur izzat ka ehsas dena chahiye. Yahan dekhein ke entrance, rasta, seating aur paudhe kis tarah ek saaf aur kam mehnat wala manzar banate hain.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "A calm and dignified setting", p: ["Guests arrive in many moods and often with older relatives, so the garden is planned to be calm and easy to read. Clean lines, a restful lawn and a simple planting scheme work better than busy colours or loud features. We discuss the feel with the hall management before choosing the plants."] },
+      { h: "Entrance and guest paths", list: ["Level, non-slip paving from the gate to the hall entrance", "Clear drop-off space for cars and a safe edge for pedestrians", "Handrails or planting edges where there is a step", "Lighting along the entrance for evening use"] },
+      { h: "Low-maintenance planting", p: ["Evergreen shrubs, hedges and ground covers keep their shape without constant pruning and look neat in every season. Flowering plants are kept to a few places where they will not drop heavy litter on the paths. Plants are chosen for the local climate and the amount of sun the entrance gets."] },
+      { h: "Lawn and shade", p: ["A firm lawn gives a calm backdrop and is easy to keep trim. Shade from a tree or a pergola makes the seating area comfortable for guests waiting outside. Seating is placed on paved pads rather than soft ground, so chairs stay steady."] },
+      { h: "Water and upkeep", p: ["Irrigation is set on timers, with separate zones for lawn and planting, so the entrance stays neat without manual watering. The maintenance plan covers mowing, hedge trimming, leaf and litter clearing, and replacing plants that fail in the heat."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the entrance, the plot plan and the hall's busiest times on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the entrance with the management and agree the scope. Cost depends on the scope, and we explain each factor during the visit."] }
+    ],
+    faqs: [
+      { q: "Can the garden be kept low-maintenance?", a: "Yes. Evergreen planting, a simple lawn and timer irrigation keep the work low. The routine is agreed before handover, so the hall knows what is done and how often." },
+      { q: "Hall ke bagh mein kaunsi seating behtar rehti hai?", a: "Pakki zameen par mazboot benches jo dhoop aur shade dono mein aaram de saken sab se behtar hain. Seating ko rasta rokne se bachayein aur buzurgon ke liye aasan rasta rakhein." },
+      { q: "Can the entrance be lit for evening use?", a: "Yes. Low, warm lights are set along the path and the entrance, placed so they do not shine into faces, and the cables run in conduit for safety." }
+    ],
+    services: ["landscape-design", "garden-maintenance", "lawn-grass-installation"]
+  },
+  {
+    slug: "police-station-compound", kw: "police station compound landscaping Pakistan",
+    title: "Police Station Compound Landscaping | Free Site Visit",
+    desc: "Compound planting for police stations in Pakistan that keeps gate sightlines, CCTV views and vehicle access clear. Plan the grounds with a Free Site Visit.",
+    badge: "🏛️ Public Compounds", h1a: "Police Station Compound", h1b: "Landscaping in Pakistan",
+    answer: "Police station compound landscaping should keep gate sightlines, camera views and vehicle access clear, using low planting near the entrance, tidy hedges and a firm lawn. The plan is checked against the station's own requirements before any planting goes in.",
+    lead: "Police station ke compound mein paudhe aur lawn aise lagaye jaane chahiye ke gate, camera aur gaadi ka raasta saaf nazar aaye. Yahan dekhein ke planning kaise hoti hai.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "Sightlines come first", p: ["Gates, parking areas and the approach to the building need clear views in both directions. Planting near these points stays low, and trees are lifted so their canopy does not block a camera or a light. We walk the compound with the station's staff to see where views matter most."] },
+      { h: "Planting that does not hide things", list: ["Low hedges along boundaries and walkways", "Trees placed away from walls, fences and camera mounts", "No dense climbers on walls or fences", "Clear edges so no bed becomes a hiding space"] },
+      { h: "Vehicle access and turning", p: ["Patrol vehicles and visitors' cars need room to turn and park. Beds are set outside the turning path, and kerbs or planters protect the lawn from tyre marks. Gate approaches are paved so that wet weather does not leave mud on the road."] },
+      { h: "Lawn, paving and drainage", p: ["A firm, level lawn is easy to keep neat and gives a clear, open look. Paved paths are drained so water does not sit near the entrance or the parking. Drainage is checked before any planting is laid."] },
+      { h: "Lighting and upkeep", p: ["Lights are placed to light the approaches and the parking without glaring into the eyes of people at the gate. A maintenance routine covers hedge trimming to keep sightlines open, mowing, and clearing litter and weeds from the edges."] },
+      { h: "Booking a Free Site Visit", p: ["Send the compound plan, photos of the gate and parking area and the station's requirements on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check sightlines and access and agree the scope with the people responsible for the site. Cost depends on the scope, and the factors are explained at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the planting block the CCTV or gate views?", a: "The plan is made to keep those views clear. Planting near cameras and gates is kept low, and trees are placed so their canopy stays out of the camera field. We check each view on site before planting." },
+      { q: "Compound mein hedges ki unchai kaise tay hoti hai?", a: "Hedges ki unchai wahan tay hoti hai jahan nazar aur rasta khula rehna zaroori ho. Site visit par gate, camera aur parking ke hisab se height batai jaati hai." },
+      { q: "Can the work be done without disturbing the station?", a: "Usually yes, when the work is phased. We agree work hours with the station, keep the gate and vehicle routes open, and close only small areas at a time with clear signs." }
+    ],
+    services: ["landscape-design", "hardscape-paving", "landscape-lighting"]
+  },
+  {
+    slug: "urban-pocket-park", kw: "pocket park design Pakistan urban",
+    title: "Urban Pocket Park Design in Pakistan | Free Site Visit",
+    desc: "Pocket park design for small urban plots in Pakistan: seating, shade planting and lighting planned for a dense area. Book a Free Site Visit to plan it.",
+    badge: "🌳 Pocket Parks", h1a: "Urban Pocket Park", h1b: "Design in Pakistan",
+    answer: "An urban pocket park on a small plot works when it has shade, a few well placed seats, layered planting along the edges and paths that cross the space easily. The design is shaped by the surrounding streets and the people who will use it every day.",
+    lead: "Ghani abadi mein chhoti si khali jagah bhi ek sukoon wali park ban sakti hai. Yahan dekhein ke seating, shade aur planting kaise ek chhoti jagah ko kaam ka bana dete hain.",
+    image: "images/projects/pergola-gazebo.jpg",
+    sections: [
+      { h: "Read the site and its neighbours", p: ["A pocket park is shaped by the streets around it. We check where people enter, which side gets the sun, where shops and homes overlook the space, and where people already cut across the corner. Those points decide the entrances, the seating and the planting."] },
+      { h: "Seating and shade in a small space", p: ["In a small park every square metre counts. Seats are set in two or three places, with one bench in shade and one in the open, so people can choose. A small pergola or a tree with a clean trunk gives shade without taking up the centre of the plot."] },
+      { h: "Layered planting along the edges", list: ["Tall trees or large shrubs at the back to frame the park", "Mid-height shrubs along the sides for privacy and softness", "Low ground covers and grass in front, kept clear of the paths", "Planting beds edged so they stay tidy"] },
+      { h: "Paths and surface", p: ["Simple paths connect the entrances, the seats and the main planting. Paving is set to a gentle slope so rain drains off, and path edges are firm so people do not step onto soft soil."] },
+      { h: "Lighting, water and upkeep", p: ["Lights are placed along the paths and the seating, aimed downward, so the park feels safe after dark. Irrigation is set in zones so the lawn, beds and trees each get their share. A maintenance plan keeps the park clean, pruned and in good shape."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the plot, its dimensions and the streets around it on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the plot with you and agree the scope. Cost depends on the scope, and we explain the factors at the visit."] }
+    ],
+    faqs: [
+      { q: "Can a very small plot still become a useful park?", a: "Yes, when the design is simple. A few seats, shade and well planned edges can make a small plot comfortable to use. The plan is set after the site visit, based on the plot size and how people will walk through it." },
+      { q: "Chhoti park mein bench kahan rakhni chahiye?", a: "Ek bench shade mein aur ek khuli jagah par rakhein taake log apni pasand se baith saken. Rasta bench ke saamne se guzarna chahiye, beech mein nahi." },
+      { q: "Who keeps the park maintained?", a: "We can offer a maintenance agreement for the park, or the planting and lawn can be handed over with a written routine for the owner or the local committee." }
+    ],
+    services: ["landscape-design", "pergolas-gazebos", "garden-maintenance"]
+  },
+  {
+    slug: "home-dog-friendly-lawn", kw: "dog friendly lawn garden Pakistan home",
+    title: "Dog-Friendly Lawn and Garden Design | Free Site Visit",
+    desc: "Dog-friendly lawn and garden design for homes in Pakistan: tough grass, pet-safe plant choices and drainage. Book a Free Site Visit to plan it.",
+    badge: "🐕 Pet-Friendly Homes", h1a: "Dog-Friendly Lawn", h1b: "for Homes in Pakistan",
+    answer: "A dog-friendly lawn uses tough grass that recovers from running, pet-safe plant choices, good drainage and a path the dog can use without wearing a patch in the middle of the lawn. Pet-safe products and a clear routine keep the garden healthy for the dog and the family.",
+    lead: "Ghar mein kutta ho to lawn ko bhi uska hissa samajh kar plan karna chahiye. Yahan dekhein ke ghaas, paudhe, drainage aur rasta kaise tay hote hain taake lawn dono ke liye achha rahe.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Choose grass for running and digging", p: ["Dogs run, turn and sometimes dig, so the lawn needs grass that recovers quickly. Warm-season grasses such as American Bermuda or Royal Zoysia (Korean) are often chosen for busy lawns. The final choice depends on sun, shade and how much the dog uses the lawn, and we check that at the Free Site Visit."] },
+      { h: "Make a run path and a play zone", p: ["Give the dog a defined path or a corner for play, so the lawn in front of the house stays green. A firm edge around the path keeps grass from spreading into the beds and gives the dog a clear line to follow."] },
+      { h: "Plants that are safe around pets", list: ["Ask your vet for a list of plants to avoid, and check every plant against it before planting", "Avoid thorny or sharp plants along the run path", "Keep fruit and seed plants that dogs like to chew out of the main play area", "Use raised beds where a dog likes to dig"] },
+      { h: "Drainage and urine spots", p: ["Urine spots show most on lawns with poor drainage and dry soil. Good soil preparation and regular watering help spread the load and let the grass grow back. Spots that keep appearing are noted and the soil is checked, rather than treated only on the surface."] },
+      { h: "Products and maintenance", p: ["Where fertilisers or pest products are used, we choose pet-safe options and keep loose chemicals off the lawn while the dog is outside. A regular routine covers mowing at a set height, removing dog waste, checking for bare patches and repairing them early."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the lawn, the plot plan and a note on your dog's daily routine on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to plan the lawn and the path and agree the scope. Cost depends on the scope, and we explain the factors at the visit."] }
+    ],
+    faqs: [
+      { q: "Which grass is best for a home with a dog?", a: "A warm-season grass with good recovery, such as American Bermuda or Royal Zoysia (Korean), is often used for dog lawns. The right grass depends on sun, shade and how much the dog runs, so we advise after the site visit." },
+      { q: "Ghar ke lawn par kutte ke peshab ke nishan kaise kam karein?", a: "Achhi drainage, sahi mitti aur regular paani se nishan kam hote hain. Jahan baar baar nishan aate hain wahan mitti dekhi jati hai, ghaas dobara lagayi jati hai aur paani ka route badla jata hai." },
+      { q: "Are pet-safe plants and products available?", a: "Yes. We ask about your pets, check plants against a list you get from your vet, and use pet-safe products where a lawn treatment is needed." }
+    ],
+    services: ["lawn-grass-installation", "garden-maintenance", "landscape-design"]
+  },
+  {
+    slug: "home-cooling-garden-design", kw: "cooling garden design home heat Pakistan",
+    title: "Cooling Garden Design for Homes | Free Site Visit",
+    desc: "Shade and planting plans that reduce heat on the walls and windows of homes in Pakistan. Learn the layout options and book a Free Site Visit.",
+    badge: "☀️ Heat Relief", h1a: "Cooling Garden", h1b: "Design for Homes",
+    answer: "A cooling garden design for a home uses shade trees, climbers and shrubs placed on the sunniest walls and windows, plus lawn and paving choices that do not hold heat. The actual effect depends on the building and the site, so the expected result is explained at the Free Site Visit rather than promised.",
+    lead: "Garmi mein ghar ke deewar aur khirkiyan bahut tez garam hoti hain. Yahan dekhein ke shade, planting aur layout kaise dhoop ko kam karne mein madad dete hain.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Find the hot sides first", p: ["Heat comes in through the walls and windows that get afternoon sun, especially on the west side. We walk the plot in the afternoon to see which walls, windows and paved areas take the most heat, then plan shade for those points first."] },
+      { h: "Trees and shrubs for shade", p: ["A tree on the sunny side of a house can shade the wall and the windows, and shrubs along the wall add a layer of shade and leaf cover. Trees are kept clear of the foundation and the drains so their roots do not cause damage."] },
+      { h: "Climbers and wall planting", p: ["Climbers on a trellis or wire keep a wall in shade and add greenery without taking up floor space. They need support that is fixed correctly and a watering point, and their growth is checked so they do not reach the roof or the gutters."] },
+      { h: "Lawn, paving and surfaces", list: ["Lawn instead of bare soil or hot paving where possible", "Light-coloured paving or stone on the sunny edges, which holds less heat", "Shade over seating areas from a pergola or a tree", "Planting beds between paved areas and the wall"] },
+      { h: "Water and maintenance", p: ["Cooling planting depends on watering. Drip lines for beds and shrubs and a zone for the lawn keep plants alive through the hottest months. Mulch over the beds reduces water loss, and the maintenance plan includes pruning trees and climbers and checking the irrigation."] },
+      { h: "Booking a Free Site Visit", p: ["Share the house plan, photos of the sunny sides and the times you use the garden on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the sunny sides and agree the scope. Cost depends on the scope, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How much cooler will the house be after planting?", a: "We cannot promise a fixed temperature drop, because it depends on the building, its orientation, insulation and the site. At the Free Site Visit we explain which shade and planting will help most and why." },
+      { q: "Deewar par bail (climber) lagane se ghar ko nuqsan hota hai?", a: "Sahi support aur sahi plant chunne se nuqsan kam hota hai. Bail ko deewar se thora door rakhein taake hawa guzar sake, aur chhat ya gutter tak na pahunche." },
+      { q: "Do I need an architect's plan first?", a: "Not always. A site visit and the house plan are usually enough to plan shade and planting. If you have structural changes in mind, such as a pergola fixed to the wall, a structural check may be needed." }
+    ],
+    services: ["landscape-design", "villa-farmhouse-landscaping", "pergolas-gazebos"]
+  },
+  {
+    slug: "farmhouse-entrance-avenue", kw: "farmhouse entrance avenue trees landscaping Pakistan",
+    title: "Farmhouse Entrance Avenue Trees and Planting | Free Site Visit",
+    desc: "Avenue trees and drive planting for farmhouse entrances in Pakistan, with spacing, root room and clear sightlines. Book a Free Site Visit to plan the drive.",
+    badge: "🌴 Farmhouse Entrance", h1a: "Farmhouse Entrance Avenue", h1b: "Trees and Planting",
+    answer: "A farmhouse entrance avenue is a row of trees and planting along the drive that frames the approach. Trees are spaced for their full adult size, root room is kept clear of the drive and drains, and planting keeps the drive edges visible. Spacing and tree choice are planned for the long term, not only the first year.",
+    lead: "Farmhouse ka entrance wo pehla manzar hai jo mehmaan dekhte hain. Yahan dekhein ke drive ke dono taraf ped aur planting kaise lagaye jaate hain taake rasta khula aur khoobsurat lage.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Plan the spacing for full size", p: ["Avenue trees look small when they are planted, so the spacing must be planned for their adult size. Too close and the trees compete and crowd the drive; too far and the avenue never forms a frame. We set spacing and tree species together, after checking the width of the drive and the space on each side."] },
+      { h: "Root room and drains", p: ["Tree roots need soil, air and water, and they can lift a drive or crack a drain if they have no room. Planting pits are set back from the drive edge, and a root barrier is used where the drive or a drain runs close. Irrigation is kept to the tree zone so the drive is not soaked."] },
+      { h: "Drive edges and sightlines", list: ["Clear view for cars at the gate and at any turn", "Planting beds edged so grass and soil stay off the drive", "Low shrubs at the entrance so the house is visible from the gate", "Trunks lifted so the canopy does not hit vehicles"] },
+      { h: "Lawn and planting under the trees", p: ["Lawn under mature trees can thin out, so the ground under the canopy is planted with shade-tolerant ground covers or mulched beds where grass will not grow well. The lawn is kept on the open areas next to the drive."] },
+      { h: "Lighting and water", p: ["Lights along the drive mark the route after dark. They are placed at the edges and aimed at the ground, with cables run in conduit. Irrigation is set in zones for trees, shrubs and lawn so each gets what it needs."] },
+      { h: "Booking a Free Site Visit", p: ["Send the farmhouse plan, the drive width and photos of the entrance on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the drive, check the soil and agree the scope. Cost depends on the scope, and we explain the factors at the visit."] }
+    ],
+    faqs: [
+      { q: "Which trees suit a farmhouse avenue?", a: "Tree choice depends on the local climate, soil, water and the size you want at maturity. We suggest species after the site visit and explain how each will grow over the years." },
+      { q: "Farmhouse ke rasta mein ped kitne door lagane chahiye?", a: "Doori ped ke pooray size ke hisab se tay hoti hai, taake badhe hone par bhi rasta aur jaden ek doosre se na takraayen. Site visit par width aur mitti dekh kar doori batai jaati hai." },
+      { q: "Will the trees damage the driveway over time?", a: "Not if they are planted with root room and a barrier where needed. Planting pits are kept back from the drive, and the tree zone is watered separately so the drive does not crack from roots or soaking." }
+    ],
+    services: ["villa-farmhouse-landscaping", "landscape-design", "irrigation-sprinkler-systems"]
+  },
 ];
