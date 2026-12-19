@@ -1157,13 +1157,4 @@ export const TOPICS = [
     ],
     services: ["villa-farmhouse-landscaping", "landscape-design", "irrigation-sprinkler-systems"]
   },
-  {
-    slug: 'commercial-parking-lot-greenery', kw: 'commercial parking lot greenery Pakistan / office car park planting / mall parking tree shade',
-    title: 'Office Car Park Greenery and Shade Planting | Free Site Visit',
-    desc: 'Office and mall car park greenery: tree shade islands, planting that keeps driver sightlines clear and easy upkeep. Book a Free Site Visit.',
-    badge: '🅿️ Car Parks', h1a: 'Commercial Car Park', h1b: 'Greenery and Shade',
-    answer: 'Car park greenery works best with shade islands set into the paving, low planting at the bay ends that keeps driver sightlines clear and tree pits sized for root growth. Plan the islands with the parking layout, drainage and lighting before any tree is chosen.',
-    lead: 'Office ya mall ki car park par chhaon aur hariyali ho to gaari garam bhi kam hoti hai aur rasta bhi saaf nazar aata hai.',
-    image: 'images/projects/commercial-park.jpg',
-    sections: [
-    ];
+];
