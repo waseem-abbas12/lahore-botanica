@@ -143,3 +143,17 @@
 2026-12-20 FAQ /services/commercial-society-landscaping: "What should a society committee approve before work starts?" (plan, phasing, approval points)
 2026-12-20 FAQ /garden-maintenance-lahore: "Can you maintain a garden you did not design?" (site review and routine before handover)
 2026-12-20 QUEUE added 11 distinct NEW PAGE topics (open NEW count back to 30)
+
+2026-12-20 NEW /hospital-entrance-planters | sector | https://www.thelivinggarden.online/hospital-entrance-planters
+2026-12-20 NEW /restaurant-rooftop-garden | sector | https://www.thelivinggarden.online/restaurant-rooftop-garden
+2026-12-20 NEW /factory-staff-canteen-garden | sector | https://www.thelivinggarden.online/factory-staff-canteen-garden
+2026-12-20 NEW /home-privacy-terrace-screen | sector | https://www.thelivinggarden.online/home-privacy-terrace-screen
+2026-12-20 NEW /court-building-forecourt-planting | sector | https://www.thelivinggarden.online/court-building-forecourt-planting
+2026-12-20 NEW /home-utility-area-screening | sector | https://www.thelivinggarden.online/home-utility-area-screening
+2026-12-20 IMPROVE /sprinkler-system-price-pakistan | all Pakistan | https://www.thelivinggarden.online/sprinkler-system-price-pakistan (answer-first lead, 3rd FAQ pop-up vs drip)
+2026-12-20 IMPROVE /landscaping-price-pakistan | all Pakistan | https://www.thelivinggarden.online/landscaping-price-pakistan (wording fix, Free Site Visit CTA)
+2026-12-20 IMPROVE /lawn-grass-price-pakistan | all Pakistan | https://www.thelivinggarden.online/lawn-grass-price-pakistan (new section: what to confirm in a grass quote)
+2026-12-20 IMPROVE /garden-maintenance-islamabad | Islamabad | https://www.thelivinggarden.online/garden-maintenance-islamabad (answer-first lead)
+2026-12-20 IMPROVE /vertical-gardens-lahore | Lahore | https://www.thelivinggarden.online/vertical-gardens-lahore (answer-first lead with wall orientation)
+2026-12-20 QUEUE 6 distinct NEW PAGE topics added (open NEW count back to 30)
+2026-12-20 COUNTS segment tags start today: new sector 6 (Lahore 0, Islamabad 0, other city 0, all Pakistan 0); improved all Pakistan 3, Lahore 1, Islamabad 1; log NEW total 87

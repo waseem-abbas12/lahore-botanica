@@ -71,13 +71,13 @@
 - [x] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
 - [x] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
 - [x] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
-- [ ] NEW PAGE /hospital-entrance-planters: entrance planters for a hospital that keep ambulance and patient routes clear
+- [x] NEW PAGE /hospital-entrance-planters: entrance planters for a hospital that keep ambulance and patient routes clear
 - [ ] NEW PAGE /school-assembly-lawn: hardwearing lawn and shade for a school assembly ground
 - [x] NEW PAGE /hotel-porte-cochere-planting: planting for a hotel drop-off canopy that keeps car doors and guest paths clear
 - [ ] NEW PAGE /dental-clinic-frontage: small frontage and waiting-area planting for a dental clinic
-- [ ] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
+- [x] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
 - [ ] NEW PAGE /university-campus-courtyard: shaded courtyard and benches between teaching blocks on a campus
-- [ ] NEW PAGE /factory-staff-canteen-garden: shaded canteen garden for factory staff with low-upkeep planting
+- [x] NEW PAGE /factory-staff-canteen-garden: shaded canteen garden for factory staff with low-upkeep planting
 - [ ] NEW PAGE /industrial-estate-boundary-trees: tree belt along an industrial estate boundary for dust and sightlines
 - [ ] NEW PAGE /office-lobby-indoor-plants: indoor plants for a corporate lobby, with light levels and a watering plan
 - [ ] NEW PAGE /museum-forecourt-planting: forecourt planting for a public museum or library, clear of the entrance
@@ -89,19 +89,25 @@
 - [ ] NEW PAGE /home-small-front-lawn: small front lawn and edging for a house with a narrow plot
 - [ ] NEW PAGE /cinema-entrance-planters: entrance planters and lighting for a cinema or multiplex
 - [ ] NEW PAGE /showroom-frontage-planting: showroom frontage planting that keeps vehicle displays visible
-- [ ] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
+- [x] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
 - [ ] NEW PAGE /bungalow-driveway-planting: driveway edge planting for a bungalow that keeps the gate view clear
 - [ ] NEW PAGE /school-main-gate-frontage: school main gate planting and drop-off zone that keeps gate sightlines clear
 - [ ] NEW PAGE /beauty-salon-entrance-planters: entrance planters and small waiting-area greenery for a salon or spa
 - [ ] NEW PAGE /vet-clinic-garden-entrance: entrance planting and a safe, shaded waiting garden for a veterinary clinic
 - [ ] NEW PAGE /yoga-studio-rooftop-garden: rooftop planting, wind screening and a quiet seating area for a studio
-- [ ] NEW PAGE /court-building-forecourt-planting: forecourt planting for a court building that keeps security lines and access clear
+- [x] NEW PAGE /court-building-forecourt-planting: forecourt planting for a court building that keeps security lines and access clear
 - [ ] NEW PAGE /railway-station-platform-planters: platform-edge planters and shade that keep the walkway and signage clear
 - [ ] NEW PAGE /guest-house-front-garden: small front garden and entrance planting for a guest house with parking
 - [ ] NEW PAGE /home-lawn-drainage-fix: fixing a home lawn that waterlogs after rain, with regrading and drain lines
 - [ ] NEW PAGE /hospital-staff-parking-screen: tree and shrub screen for a hospital staff parking area and its boundary
-- [ ] NEW PAGE /home-utility-area-screening: screening planting for water tanks, meters and service yards at a home
+- [x] NEW PAGE /home-utility-area-screening: screening planting for water tanks, meters and service yards at a home
 - [ ] NEW PAGE /diplomatic-residence-garden: secure garden design for a residence with a boundary wall and guard post
+- [ ] NEW PAGE /rooftop-solar-panel-garden: planting around home rooftop solar panels, with shade, cleaning access and drip lines
+- [ ] NEW PAGE /car-wash-forecourt-planting: car wash forecourt planting that keeps hoses, bays and water runoff away from plants
+- [ ] NEW PAGE /tennis-court-surround-planting: hedge and tree surround for a tennis or padel court, with ball safety and shade for players
+- [ ] NEW PAGE /pet-boarding-kennel-garden: kennel and pet boarding garden with run-safe planting, drainage and hygiene
+- [ ] NEW PAGE /home-garage-side-strip: narrow side strip beside a home garage, for drainage, climbers and easy upkeep
+- [ ] NEW PAGE /spa-wellness-courtyard: enclosed spa courtyard with calm planting, shade and a simple water routine
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text

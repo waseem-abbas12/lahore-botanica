@@ -24,12 +24,12 @@ export const TOPICS = [
       ['Farmhouse (2–8 kanal+)', 'Custom scope', 'After site visit']
     ]},
     sections: [
-      { h: 'Supply-only vs installed work', p: ['Market me grass ki supply aur installed kaam ka scope alag hota hai. Online listings aksar sirf grass ki supply dikhati hain. Our scope is for installed work: old soil and debris removal, sweet soil and compost layer, leveling, laying, rolling and first watering are included. Always compare like with like.'] },
+      { h: 'Supply-only vs installed work', p: ['Market me grass ki supply aur installed kaam ka scope alag hota hai. Online listings aksar sirf grass ki supply dikhati hain. Our scope covers installed work: old soil and debris removal, sweet soil and compost layer, leveling, laying, rolling and first watering are included. Always compare like with like.'] },
       { h: 'What changes the price', list: ['Condition of the plot: construction debris or rubble adds cost', 'How much new sweet soil (bhal mitti) is needed', 'Grass type and lawn area', 'Hardscape: stone paths, patios, pergolas', 'Irrigation, lighting and water features', 'Mature vs young plants', 'Access: rooftops and narrow lanes need more labour', 'Distance from Lahore for out-of-city projects'] },
       { h: 'How to keep cost under control', list: ['Get one master plan, then build in phases', 'Lay sprinkler pipes before the grass', 'Spend on soil and leveling, save on decorative extras first', 'Use hardy local plants and young hedges', 'Ask for a clear scope, not a lump sum'] }
     ],
     faqs: [
-      { q: 'What is covered after the free site visit?', a: 'Soil work, grass, plants, hardscape and irrigation are discussed as separate parts of the scope. Book a free site visit on WhatsApp or call +92 309 4720705.' },
+      { q: 'What is covered after the free site visit?', a: 'Soil work, grass, plants, hardscape and irrigation are discussed as separate parts of the scope. Book a Free Site Visit on WhatsApp or call +92 309 4720705.' },
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'Why do two quotes for the same garden differ?', a: 'Quotes differ when they cover different work: soil depth and correction, grass or plant grade, irrigation zones, drainage, hardscape finish and site preparation. Ask each provider to list the same scope line by line, and check how site conditions such as levels, access and existing trees were assessed. A Free Site Visit records the scope for your garden so the comparison is fair.' },
@@ -53,6 +53,7 @@ export const TOPICS = [
     sections: [
       { h: 'Why installed work costs more than grass supply', p: ['Property portals list supply-only grass prices, which cover the grass alone and are usually much lower. Installed work also covers removing old soil and debris, adding sweet soil and compost, leveling with a drainage slope, laying, rolling and first watering. Bad soil prep is the main reason new lawns fail.'] },
       { h: 'Which grass should you buy?', list: ['Full sun and kids or pets: American Bermuda', 'Neat front lawn with regular mowing: Fine Dhaka', 'Light shade or low mowing: Korean (Zoysia)', 'Salty water near the coast (Karachi): Paspalum or salt-tolerant Bermuda', 'Deep shade: ground covers or paving instead of grass'] },
+      { h: 'What to confirm in any grass quote', list: ['Supply-only or installed: confirm which one the price covers', 'Old soil, debris and rubble removal included, or priced separately', 'Sweet soil, compost, leveling, rolling and first watering listed line by line', 'Sprinkler or hose routes ready before the turf goes down', 'Who waters and mows during the first two weeks after laying'] },
       { h: 'Best time to lay grass', p: ['Late February to April and late summer to early autumn are the best windows. Grass laid in peak winter roots slowly because warm-season grasses go dormant.'] }
     ],
     faqs: [
@@ -366,10 +367,11 @@ export const TOPICS = [
     title: "Sprinkler System Cost in Pakistan | What Affects Cost",
     desc: "Sprinkler system cost in Pakistan: what changes the cost of home lawn systems, pop-up vs drip irrigation, and what to check before buying.",
     badge: "💧 Irrigation Cost", h1a: "Sprinkler System Cost", h1b: "in Pakistan",
+    answer: "Sprinkler system cost in Pakistan is set by the lawn size and shape, the number of pop-up heads and zones, the existing pump pressure, the pipe run and whether the system is timer-controlled. Pop-up heads suit lawns, while drip lines suit beds, hedges and planters, and a Free Site Visit checks pressure and flow before any scope is agreed.",
     lead: "Standard home lawn ke liye automatic sprinkler system ka cost lawn ke size, heads ki tadaad, pump aur pipe run par depend karta hai. Final cost project ke scope ke hisab se tay hota hai.",
     image: "images/projects/turf-maintenance.jpg",
     sections: [{"h": "What decides the cost", "list": ["Lawn size and shape", "Number of pop-up heads and zones", "Existing pump pressure and tank", "Pipe length and digging", "Timer or manual control"]}, {"h": "Pop-up sprinklers or drip?", "p": ["Pop-up sprinklers lawn ke liye hain. Drip lines beds, hedges, pots aur rooftop planters ke liye behtar hain kyun ke paani seedha jarr tak jata hai. Aksar ghar me dono ek saath lagte hain."]}, {"h": "Install before the grass", "p": ["Pipes ghaas lagane se pehle bichhaye jayen to lawn dobara khodna nahi parta."]}],
-    faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
+    faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}, {"q": "Pop-up ya drip, kaun sa behtar hai?", "a": "Lawn ke liye pop-up heads behtar hain, aur beds, hedges aur planters ke liye drip lines. Aksar ghar me dono ek saath lagaye jate hain, aur scope site visit par tay hota hai."}],
     services: ["irrigation-sprinkler-systems", "lawn-grass-installation", "garden-maintenance"]
   },
   {
@@ -1386,5 +1388,143 @@ export const TOPICS = [
       { q: "Can the planting be lit at night?", a: "Yes. Low lights are placed to show the guest walk and the planting edges without shining into the eyes of drivers. We set the lighting plan at the visit and explain the cable routing." }
     ],
     services: ["landscape-design", "landscape-lighting", "commercial-society-landscaping"]
+  },
+  {
+    slug: "restaurant-rooftop-garden", kw: "restaurant rooftop garden Pakistan / rooftop dining garden Lahore",
+    title: "Restaurant Rooftop Garden in Pakistan | Free Site Visit",
+    desc: "Rooftop garden for a restaurant in Pakistan: load checks, waterproofing, shade, food-safe planting and seating. Book a Free Site Visit.",
+    badge: "🍽️ Restaurant Rooftop", h1a: "Restaurant Rooftop", h1b: "Garden",
+    answer: "A restaurant rooftop garden is planting, shade and seating laid out on a roof that has been checked for load, waterproofing and drainage first. Planters are kept light and set where the roof can carry them, and the planting avoids fruit, sap and heavy pollen that land on tables and dishes. The layout is agreed at a Free Site Visit, with the roof checked before any soil goes up.",
+    lead: "Restaurant ki chhat par garden mehmaan ko thandi hawa aur hariyali deta hai, lekin ghalat planting khane aur tables ko kharab kar sakti hai. Yahan dekhein ke chhat par kya rakha jaye aur kya nahi.",
+    image: "images/projects/rooftop-terrace.jpg",
+    sections: [
+      { h: "Check the roof before the soil", p: ["A restaurant roof often carries kitchen exhaust units, water tanks, guest seating and staff traffic, so the structure is the first check. Soil and planters are heavy when wet, so their weight is worked out against what the roof can carry. Where the roof was not built for planting, we recommend a structural check before any soil or large planter goes on."] },
+      { h: "Waterproofing and drainage", list: ["Confirm the membrane is intact before any bed is built", "Raise planters on pads so the membrane can be inspected", "Keep drain outlets clear of soil and leaf litter", "Set a clear fall so rainwater leaves through the outlets, not across the tables"] },
+      { h: "Planting that suits food service", p: ["Choose plants without heavy fruit, strong pollen or sticky sap over tables and the service route. Low, dense planting works along the parapet, while taller plants sit at the edges so they do not shade the seating. Herbs can be grown in a separate planter away from the kitchen exhaust, on a timer-fed drip line."] },
+      { h: "Shade, wind and seating", p: ["Rooftop dining is exposed to hot afternoon sun and gusts. Shade cover or a pergola can cut glare and wind, while keeping seating clear of falling leaves. Furniture is placed so that waiters and guests have a clear route to the stairs and the service lift."] },
+      { h: "Watering and upkeep without spills", p: ["Drip lines on a timer keep water off the tables and the floor. Container plants on a roof usually need daily watering in summer, so a routine is set before handover: daily checks, weekly trimming and seasonal replacement of tired plants."] },
+      { h: "Booking a Free Site Visit", p: ["Send roof photos, the roof's approximate size, the kitchen exhaust position and the access route on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the roof and agree the layout. Cost depends on the roof work, the planter count and the seating, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can a restaurant rooftop take a garden without a structural check?", a: "Not safely. Soil, wet planters and seating add weight, so the roof's capacity should be confirmed before planting. The Free Site Visit includes a visual check, and a structural engineer should confirm any doubt." },
+      { q: "Rooftop par plants kitchen ki smell ya dhuwen se kharab hongi?", a: "Zyada tar paudhe kitchen ki halki smell se masla nahi karte, lekin exhaust ke seedhe rukh par bade paudhe na rakhein. Hum exhaust ki position dekh kar planter ki jagah tay karte hain." },
+      { q: "Do the plants need much care on a rooftop?", a: "Rooftop plants dry out faster than ground beds, so they need a timer-based drip line and regular checks in summer. A maintenance routine is agreed before handover." }
+    ],
+    services: ["rooftop-terrace-gardens", "landscape-design", "garden-maintenance"]
+  },
+  {
+    slug: "home-utility-area-screening", kw: "home utility area screening plants Pakistan / water tank screen planting / service yard hedge",
+    title: "Home Utility Area Screening Plants | Free Site Visit",
+    desc: "Screening plants for water tanks, meters and service yards at a Pakistani home. Keeps utilities reachable and tidy. Book a Free Site Visit.",
+    badge: "🏠 Home Service Yard", h1a: "Home Utility Area", h1b: "Screening",
+    answer: "Home utility area screening is hedge, shrub or climber planting that hides water tanks, meter boxes, the generator area and the bin store, while leaving a clear route for meter readers and maintenance staff. The screen is set back from the meters and tank lids, uses plants that do not drop heavy litter, and never blocks the tap, valve or access panel. The exact layout is set at a Free Site Visit.",
+    lead: "Ghar ka service area (tanki, meter, generator aur kooda) aksar gali se saaf nazar aata hai. Yahan dekhein ke paudhon se use chhupayen magar rasta, valve aur meter khula rahe.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "List what must stay reachable", list: ["Water tank lid, outlet and float or pump switch", "Electricity and gas meters, which the utility needs to read", "The generator, its fuel and its exhaust", "The bin store and the route the bin collector uses"] },
+      { h: "Set the screen back", p: ["A screen planted tight against a tank or a meter box traps damp, invites insects and blocks the reading. We leave a clear strip in front of every access point, usually wide enough to open a lid or stand while reading a meter. Plants go beside and behind that strip, not on top of it."] },
+      { h: "Choose plants that are easy to manage", list: ["Dense evergreen shrubs for a permanent screen", "Compact flowering shrubs where space is tight", "Climbers only on a trellis, never on a meter box", "Nothing with thorns along a route people walk"] },
+      { h: "Keep heat and exhaust in mind", p: ["A generator and its exhaust give off heat and fumes, so planting stays away from the exhaust outlet and the vents. Plants beside a hot wall need extra water and shade-tolerant choices on the side that faces the wall."] },
+      { h: "Water supply and drainage", p: ["Water the screen from its own drip zone so the tank area does not stay wet, and point drain outlets away from meter boxes. Standing water near electrical boxes is avoided by the layout, not left to chance."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the tank, the meters and the generator area, and the route you use, on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the clear strips and agree the screen. Cost depends on the length of screen, the plants and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can a screen be planted in front of the electricity meter?", a: "Not directly. A clear strip is kept in front of every meter so the reader and utility staff can reach it. The screen goes beside and behind that strip." },
+      { q: "Tanki ke aas-paas paudhe lagane se paani ganda to nahi hoga?", a: "Agar tanki ke gird paani jama na ho aur paudhe dhakkan aur pipe se door hon, to paani kharab hone ka khatra kam hota hai. Tanki ke dhakkan ke aas-paas koi paudha nahi lagaya jata." },
+      { q: "How tall should a utility screen be?", a: "The height depends on what you need to hide and how much space there is. A low screen covers a tank base, while a taller screen hides a generator or a bin store. We set the height at the Free Site Visit." }
+    ],
+    services: ["landscape-design", "garden-maintenance", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "home-privacy-terrace-screen", kw: "home terrace privacy screen plants Pakistan / balcony privacy planting / terrace edge screen",
+    title: "Privacy Screen for Home Terrace Edge | Free Site Visit",
+    desc: "Privacy screen planting for a home terrace or balcony edge in Pakistan, with safe load, shade and easy watering. Book a Free Site Visit.",
+    badge: "🌿 Terrace Privacy", h1a: "Home Terrace", h1b: "Privacy Screen",
+    answer: "A home terrace privacy screen is a row of tall planters, climbers on a frame or dense shrubs placed along the parapet or balcony edge, set to block sightlines from neighbouring windows and roofs. Planters are chosen for weight, root space and wind, and are placed so they do not block the door or the drain. The height and line are set at a Free Site Visit, after the view from the terrace is checked.",
+    lead: "Chhat ya balcony par aas-paas ki khidkiyan aur chhatein aksar seedha nazar aati hain. Yahan dekhein ke paudhon se parda kaise banaya jaye aur wazan, hawa aur paani ka dhyan kaise rakhen.",
+    image: "images/projects/rooftop-terrace.jpg",
+    sections: [
+      { h: "Work out what you are blocking", p: ["A screen only needs to block the lines that matter, such as a neighbour's bedroom window or a lower roof. We stand on the terrace at seated and standing height and mark the sightlines, so the screen height is set to the view and not to a guess. A screen that is too tall can cast shade and trap wind, and one that is too short leaves the gap."] },
+      { h: "Weight and fixing", p: ["Planters on a terrace add weight at the parapet, so tall planters are kept light, with a lightweight soil mix and a moderate depth. Frames and climbers are fixed to the parapet or a free-standing frame, never through the waterproofing membrane. Wet soil weighs much more than dry soil, so the watering plan is part of the load check."] },
+      { h: "Plants for a privacy screen", list: ["Dense evergreen shrubs for a permanent screen", "Bamboo or tall grasses in deep planters, cut back in the dusty months", "Climbers on a frame, trained in spring and tied in", "Compact plants in front to hide the base of the screen"] },
+      { h: "Wind and sun on a high edge", p: ["A terrace edge is windy, and a dense screen can catch gusts. Planting is set so that wind passes through, with gaps between planters or an open-weave screen. Plants on the sunny side are chosen for heat, and shade-loving plants go on the side that faces a wall."] },
+      { h: "Keep the door and drain clear", p: ["The screen should not block the terrace door, the drain outlet or the water tank access. A clear path runs along the screen so the drain can be cleared and each planter can be reached for watering."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the terrace from the view you want to block, the terrace size and the parapet height on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the sightlines and the load, and agree the screen. Cost depends on the length of screen, the planter type and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How tall should a terrace privacy screen be?", a: "It depends on the view you are blocking and where you stand. We check the sightline from the terrace at the Free Site Visit and set the height to block that view, not a fixed number." },
+      { q: "Chhat par paudhe lagane se parapet ya waterproofing ko nuqsan to nahi hoga?", a: "Agar frame parapet par lagaya jaye aur membrane ko na chhede, aur paudhon ki jagah ka wazan check ho, to nuqsan ka khatra kam hota hai. Hum waterproofing ki halat dekh kar hi planter ki jagah tay karte hain." },
+      { q: "Do privacy plants need much water?", a: "Planters on a terrace dry out faster than ground beds, so a drip line on a timer is recommended. Summer watering is checked daily, and the routine is set before handover." }
+    ],
+    services: ["vertical-gardens", "rooftop-terrace-gardens", "landscape-design"]
+  },
+  {
+    slug: "court-building-forecourt-planting", kw: "court building forecourt planting Pakistan / courthouse landscaping / public building forecourt Lahore",
+    title: "Court Building Forecourt Planting | Free Site Visit",
+    desc: "Forecourt planting for a court building in Pakistan that keeps security lines, entry queues and emergency access clear. Book a Free Site Visit.",
+    badge: "⚖️ Public Building", h1a: "Court Building", h1b: "Forecourt Planting",
+    answer: "Court building forecourt planting is low, hardy planting and firm paving at the entrance, arranged so that security lines, queue space and emergency access stay clear. Planting sits outside the screening area, uses low shrubs and lawn edges that do not hide people or vehicles, and keeps dense planting away from fences and gates. The layout is agreed with the building's security and facilities staff at a Free Site Visit.",
+    lead: "Adalat ka pehla manzar saaf, mehfooz aur bharosemand hona chahiye. Yahan dekhein ke forecourt par greenery kaise lagayein ke rasta, queue ki jagah aur security ki nazar khuli rahe.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Plan around the security line", p: ["A court forecourt has screening points, barriers and a line of sight from the gate to the entrance. Planting is kept clear of the screening area and the lines that staff use to watch the gate. We agree those lines with the facilities and security staff before any bed is marked, because their rules come first."] },
+      { h: "Queue space and access", p: ["People wait in lines on the forecourt, sometimes for a long time, so planters must not narrow the queue area or the step-free route. Emergency and service vehicles need a clear route to the building, and that route stays open with no planters or trees in the way."] },
+      { h: "Low and open planting", list: ["Low, dense shrubs along the edges where people do not walk", "Trees planted well away from the building and the gates", "No dense planting close to fences, gates or walls where it could hide people or objects", "Hardy lawn edges that do not need heavy mowing near the entrance"] },
+      { h: "Shade and seating for waiting", p: ["Where people wait outside, a shaded bench or a pergola-style cover gives comfort in summer. Benches sit off the main route and in view of staff, and the shade is set so that the seating does not block the entrance."] },
+      { h: "Upkeep and daily routine", p: ["A forecourt is swept and watered in the morning, before the public arrives. A maintenance plan sets the trimming schedule, the leaf clearing and the checks on the lawn edges, so the forecourt looks maintained without blocking the route."] },
+      { h: "Booking a Free Site Visit", p: ["Send the site plan, the gate and entrance photos and a note of the usual crowd flow on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the facilities team to agree the lines and the planting. Cost depends on the paving, the planter count and the irrigation, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planters affect security screening?", a: "They can, if placed in the screening area. Planters are kept outside the screening line and the lines staff use to observe the gate. The security team's rules are agreed before any planter is marked." },
+      { q: "Court ke samne planter se log lines mein kharab to nahi honge?", a: "Agar planter queue ki jagah aur step-free rasta na roke, to lines theek chalti hain. Hum forecourt ka route naap kar planter ki jagah tay karte hain, taake log aur gaadiyan dono aasani se guzar sakein." },
+      { q: "What should a facilities team ask for at the visit?", a: "Ask for the security line, the emergency route, the queue area and the water supply. We cover these at the Free Site Visit so the plan fits the building's rules." }
+    ],
+    services: ["commercial-society-landscaping", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "factory-staff-canteen-garden", kw: "factory staff canteen garden Pakistan / canteen shade garden industrial / staff break area planting",
+    title: "Factory Staff Canteen Garden | Free Site Visit",
+    desc: "Shaded canteen garden for factory staff in Pakistan: low-upkeep planting, shade and safe paths kept clear of dust and trucks. Book a Free Site Visit.",
+    badge: "🏭 Staff Canteen", h1a: "Factory Staff", h1b: "Canteen Garden",
+    answer: "A factory staff canteen garden is a shaded, low-upkeep planting and seating area beside the canteen, kept apart from loading bays and vehicle routes. It uses hardy plants that cope with dust, a shade structure that lasts the working day, and a simple watering routine. The layout is set at a Free Site Visit, after the vehicle routes and dust sources are marked on site.",
+    lead: "Factory mein kaam ke beech ka waqt canteen ke bahar ki jagah se taaza hota hai. Yahan dekhein ke shade, seating aur paudhay kaise lagayein ke dhool aur gaadiyon se bachav ho.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Keep the break area apart from traffic", p: ["A canteen next to a loading bay or a truck route gets dust, noise and exhaust. We mark the vehicle routes first and place the garden on the side away from them, with a screen of hardy planting between the two where space allows. A safe walk from the canteen door to the garden is kept clear of forklifts and trucks."] },
+      { h: "Shade that lasts through the day", p: ["Staff eat in the middle of the day, when the sun is at its strongest. A pergola, a shade sail or a row of trees gives cover. Trees are planted far enough from the building and drains that their roots do not lift paving, and the seating is set where it stays dry after rain."] },
+      { h: "Low-upkeep planting for dusty sites", list: ["Hardy shrubs with leaves that wash clean after a dusty day", "Ground cover in beds where people do not sit", "Grass only in a small, shaded patch, because it wears quickly", "Plants in containers near the seating, watered on a timer"] },
+      { h: "Seating and paths", p: ["Benches and tables sit on firm, level paving, not loose gravel that gets carried into the canteen. Paths are wide enough for two people carrying trays, and the seating stays in shade for most of the day."] },
+      { h: "Water, drains and cleaning", p: ["A tap near the garden lets staff rinse their hands and lets cleaners wash the paving. Drains are sloped so washing water does not run back into the canteen. A daily sweep and a weekly hose-down keep the garden looking cared for."] },
+      { h: "Booking a Free Site Visit", p: ["Send a site plan, the canteen position, the truck route and photos of the open space on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to mark the routes and agree the layout. Cost depends on the shade structure, the paving and the planting, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Which plants cope best with factory dust?", a: "Hardy shrubs with firm leaves that wash clean after rain cope best. We agree the list at the Free Site Visit, because light and water supply on your site change the choice." },
+      { q: "Factory canteen ke bahar paudhon ki dekh bhaal kaun karega?", a: "Routine maintenance ka plan banaya jata hai, jis mein paani dena, safai aur trimming shamil hai. Staff ko bhi simple kaam bataya ja sakta hai, jaise bin ke aas-paas kachra na phenkna." },
+      { q: "Can the garden be used during shift changes?", a: "Yes, if the walking route and seating are kept clear of vehicle routes. The routes are checked at the Free Site Visit so staff can move between the canteen and the garden safely." }
+    ],
+    services: ["commercial-society-landscaping", "pergolas-gazebos", "garden-maintenance"]
+  },
+  {
+    slug: "hospital-entrance-planters", kw: "hospital entrance planters Pakistan / ambulance route planting / hospital forecourt greenery",
+    title: "Hospital Entrance Planters in Pakistan | Free Site Visit",
+    desc: "Entrance planters for a hospital in Pakistan that keep ambulance, wheelchair and patient routes clear. Hardy planting, easy upkeep. Free Site Visit.",
+    badge: "🏥 Hospital Entrance", h1a: "Hospital Entrance", h1b: "Planters",
+    answer: "Hospital entrance planters are low, hardy containers and beds placed along the forecourt and walls, set so that ambulance routes, wheelchair access and the main entrance stay clear. They use plants that do not drop sap, thorns or heavy pollen onto the walk, and they never block the emergency bay or the doors. Positions are marked on site at a Free Site Visit with the hospital's facilities team.",
+    lead: "Hospital ka entrance mareez, rishtedar aur ambulance ke liye sab se zaroori jagah hoti hai. Yahan dekhein ke planters kaise rakhen ke rasta khula rahe aur paudhon se kisi ko takleef na ho.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Keep the emergency route clear", p: ["The ambulance bay and its turning circle must never be narrowed by a planter. Before any container is placed, the emergency route is measured from the gate to the bay, and the planters sit outside that line with a margin for a stretcher trolley and a parked vehicle. The hospital's own emergency plan is followed first, because it sets the route rules."] },
+      { h: "Wheelchair and step-free access", p: ["Patients and visitors in wheelchairs need a level, wide route to the doors. Planters are kept off the ramp and the main walk, and beds are edged so that wheels do not catch on the soil line. Tall planters near the doors are avoided, because they block the view of people coming out."] },
+      { h: "Plants that suit a hospital entrance", list: ["No thorny or spiny plants along the walking route", "Low-pollen plants near the doors and the waiting area", "No plants that drop sap or sticky fruit onto the walk", "Clear sightlines from the entrance to the drop-off bay"] },
+      { h: "Hygiene and upkeep", p: ["Entrance planting is kept clean, because leaves and litter on the forecourt get carried in on shoes. A daily sweep and a weekly check of the planters keep the area tidy, and dead leaves are removed quickly so they do not gather in corners."] },
+      { h: "Light, water and drainage", p: ["Entrance planters are watered from a drip line on a timer, so the walk stays dry. Drains are kept clear so water does not pool at the doors, and lights along the route show the planters after dark without shining into the eyes of drivers."] },
+      { h: "Booking a Free Site Visit", p: ["Send the site plan, the entrance and ambulance bay photos and the route you use on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the facilities team to mark the routes and agree the planters. Cost depends on the planter count, the watering setup and the lighting, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can planters go near the ambulance bay?", a: "Not inside the emergency route or its turning space. We measure the route at the Free Site Visit and place planters only outside it, with room for a stretcher and a parked vehicle." },
+      { q: "Hospital ke entrance par paudhon ki list kaun tay karega?", a: "Low-pollen aur bina sap wale paudhon ko tarjeeh di jati hai, khaas kar darwaze aur intezar wali jagah ke aas-paas. Hum paudhon ki list hospital ke facilities team ke saath tay karte hain." },
+      { q: "Who decides the planter layout?", a: "The hospital's facilities and emergency teams set the rules, and we work to them. The layout is marked on site and agreed before any planter is placed." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-lighting", "garden-maintenance"]
   },
 ];
