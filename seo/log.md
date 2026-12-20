@@ -116,15 +116,13 @@
 2026-12-18 FAQ /landscaping-price-pakistan (why quotes differ, answer-first lead)
 2026-12-18 FAQ /lawn-grass-price-pakistan (summer laying FAQ, answer-first lead)
 2026-12-18 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
-2026-12-18 [run 2] NEW /balcony-planters-apartment (all Pakistan, residential)
-2026-12-18 [run 2] NEW /heritage-house-garden-restoration (all Pakistan, residential)
 2026-12-18 [run 2] IMPROVE /garden-maintenance-islamabad (Islamabad): monthly plan FAQ
 2026-12-18 [run 2] IMPROVE /vertical-gardens-lahore (Lahore): cost FAQ pointing to Free Site Visit, no figures
 2026-12-18 [run 2] IMPROVE /villa-farmhouse-landscaping-islamabad (Islamabad): planting season FAQ
 2026-12-18 [run 2] IMPROVE /rooftop-terrace-gardens-lahore (Lahore): structural check FAQ
 2026-12-18 [run 2] IMPROVE /gujranwala (other city): removed unconfirmed nursery claim, added home cooling link
 2026-12-18 [run 2] QUEUE 2 NEW PAGE items ticked; 6 distinct topics added (open count 34)
-2026-12-18 [run 2] TALLY this run: NEW all Pakistan 2 (4 duplicates dropped, already published 2026-12-19) · Lahore 0 · Islamabad 0 · other city 0 | IMPROVE Lahore 2 · Islamabad 2 · other city 1
+2026-12-18 [run 2] TALLY this run: NEW 0 (2 duplicates of main dropped, already published 2026-12-20) · Lahore 0 · Islamabad 0 · other city 0 | IMPROVE Lahore 2 · Islamabad 2 · other city 1
 2026-12-19 NEW /student-hostel-courtyard
 2026-12-19 NEW /bus-terminal-forecourt
 2026-12-19 NEW /commercial-parking-lot-greenery
@@ -138,3 +136,17 @@
 2026-12-19 FAQ /sprinkler-system-price-pakistan (how pipe routes and heads are planned for an existing lawn)
 2026-12-19 FAQ /services/rooftop-terrace-gardens: already covered by existing load and drainage FAQ, ticked without new text
 2026-12-19 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-20 NEW /balcony-planters-apartment
+2026-12-20 NEW /farmhouse-kitchen-garden
+2026-12-20 NEW /roundabout-planting-scheme
+2026-12-20 NEW /pool-deck-planting-home
+2026-12-20 NEW /shopping-street-planters
+2026-12-20 NEW /heritage-house-garden-restoration
+2026-12-20 NEW /children-play-lawn-home
+2026-12-20 NEW /plaza-tree-pits-planting
+2026-12-20 NEW /small-office-frontage-planters
+2026-12-20 NEW /hotel-porte-cochere-planting
+2026-12-20 SKIP /gated-community-entrance-garden (near-duplicate of /gated-community-gate-landscaping)
+2026-12-20 FAQ /services/commercial-society-landscaping: "What should a society committee approve before work starts?" (plan, phasing, approval points)
+2026-12-20 FAQ /garden-maintenance-lahore: "Can you maintain a garden you did not design?" (site review and routine before handover)
+2026-12-20 QUEUE added 11 distinct NEW PAGE topics (open NEW count back to 30)

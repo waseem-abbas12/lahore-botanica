@@ -62,18 +62,18 @@
 - [x] NEW PAGE /tree-pruning-home-garden: safe pruning and shaping of mature trees around a home
 - [x] NEW PAGE /car-showroom-frontage-greenery: showroom frontage greenery that leaves display bays and test-drive routes clear
 - [x] NEW PAGE /balcony-planters-apartment: balcony planters for flats, with load, drainage and wind limits
-- [ ] NEW PAGE /farmhouse-kitchen-garden: vegetable and herb beds laid out for a farmhouse
-- [ ] NEW PAGE /roundabout-planting-scheme: low planting for a public roundabout that keeps sightlines clear
-- [ ] NEW PAGE /pool-deck-planting-home: planting and shade around a home pool deck, with slip-safe paving
-- [ ] NEW PAGE /shopping-street-planters: shopfront planters along a commercial street, kept clear of footpaths
-- [ ] NEW PAGE /gated-community-entrance-garden: entrance garden for a gated society, with gate sightlines and lighting
+- [x] NEW PAGE /farmhouse-kitchen-garden: vegetable and herb beds laid out for a farmhouse
+- [x] NEW PAGE /roundabout-planting-scheme: low planting for a public roundabout that keeps sightlines clear
+- [x] NEW PAGE /pool-deck-planting-home: planting and shade around a home pool deck, with slip-safe paving
+- [x] NEW PAGE /shopping-street-planters: shopfront planters along a commercial street, kept clear of footpaths
+- [x] NEW PAGE /gated-community-entrance-garden: SKIPPED 2026-12-20, near-duplicate of /gated-community-gate-landscaping
 - [x] NEW PAGE /heritage-house-garden-restoration: restoring an older house garden while keeping mature trees and old paths
-- [ ] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
-- [ ] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
-- [ ] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
+- [x] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
+- [x] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
+- [x] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
 - [ ] NEW PAGE /hospital-entrance-planters: entrance planters for a hospital that keep ambulance and patient routes clear
 - [ ] NEW PAGE /school-assembly-lawn: hardwearing lawn and shade for a school assembly ground
-- [ ] NEW PAGE /hotel-porte-cochere-planting: planting for a hotel drop-off canopy that keeps car doors and guest paths clear
+- [x] NEW PAGE /hotel-porte-cochere-planting: planting for a hotel drop-off canopy that keeps car doors and guest paths clear
 - [ ] NEW PAGE /dental-clinic-frontage: small frontage and waiting-area planting for a dental clinic
 - [ ] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
 - [ ] NEW PAGE /university-campus-courtyard: shaded courtyard and benches between teaching blocks on a campus
@@ -97,6 +97,17 @@
 - [ ] NEW PAGE /showroom-frontage-planting: showroom frontage planting that keeps vehicle displays visible
 - [ ] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
 - [ ] NEW PAGE /bungalow-driveway-planting: driveway edge planting for a bungalow that keeps the gate view clear
+- [ ] NEW PAGE /school-main-gate-frontage: school main gate planting and drop-off zone that keeps gate sightlines clear
+- [ ] NEW PAGE /beauty-salon-entrance-planters: entrance planters and small waiting-area greenery for a salon or spa
+- [ ] NEW PAGE /vet-clinic-garden-entrance: entrance planting and a safe, shaded waiting garden for a veterinary clinic
+- [ ] NEW PAGE /yoga-studio-rooftop-garden: rooftop planting, wind screening and a quiet seating area for a studio
+- [ ] NEW PAGE /court-building-forecourt-planting: forecourt planting for a court building that keeps security lines and access clear
+- [ ] NEW PAGE /railway-station-platform-planters: platform-edge planters and shade that keep the walkway and signage clear
+- [ ] NEW PAGE /guest-house-front-garden: small front garden and entrance planting for a guest house with parking
+- [ ] NEW PAGE /home-lawn-drainage-fix: fixing a home lawn that waterlogs after rain, with regrading and drain lines
+- [ ] NEW PAGE /hospital-staff-parking-screen: tree and shrub screen for a hospital staff parking area and its boundary
+- [ ] NEW PAGE /home-utility-area-screening: screening planting for water tanks, meters and service yards at a home
+- [ ] NEW PAGE /diplomatic-residence-garden: secure garden design for a residence with a boundary wall and guard post
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
@@ -142,8 +153,8 @@
 - [x] /lawn-grass-price-pakistan: FAQ "Can grass be laid in summer?" answering with the planting seasons and watering needs (no numbers)
 - [x] /sprinkler-system-price-pakistan: FAQ "Can a sprinkler system be added to an existing lawn?" answering with pipe routing and head layout checks (no numbers)
 - [x] /services/rooftop-terrace-gardens: FAQ "How is the weight of a rooftop garden checked?" answering with the structural check and load planning from the site visit
-- [ ] /services/commercial-society-landscaping: FAQ "What should a society committee approve before work starts?" answering with the plan, phasing and approval steps
-- [ ] /garden-maintenance-lahore: FAQ "Can you maintain a garden you did not design?" answering with the site review and routine agreed before handover
+- [x] /services/commercial-society-landscaping: FAQ "What should a society committee approve before work starts?" answering with the plan, phasing and approval steps
+- [x] /garden-maintenance-lahore: FAQ "Can you maintain a garden you did not design?" answering with the site review and routine agreed before handover
 - [ ] OWNER DECISION: consolidate or differentiate about 30 service-city pages (same template, only the city changes) and about 20 thin single-sector pages (doorway risk, flagged by the 2026-12-16 review)
 - [ ] OWNER DECISION: confirm or remove the "12-acre mother nursery, Bedian Road" claim (about page) and "Coastal Paspalum" grass mention; neither is in the confirmed facts
 - [ ] Google Business Profile: set up as a service-area business (no street address), add Islamabad as a service area, never a second profile

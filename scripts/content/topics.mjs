@@ -928,54 +928,6 @@ export const TOPICS = [
   },
 
   {
-    slug: 'balcony-planters-apartment', kw: 'balcony planters for flats in Pakistan / apartment balcony garden',
-    title: 'Balcony Planters for Apartments in Pakistan | Free Site Visit',
-    desc: 'Balcony planters for flats: check the floor load, drainage, railing and wind exposure before buying pots. Plan your balcony on a Free Site Visit.',
-    badge: '🏢 Apartment Balconies', h1a: 'Balcony Planters', h1b: 'for Apartments',
-    answer: 'Balcony planters for an apartment work when weight, drainage and wind exposure are planned before any pot is bought: use light containers with drainage holes and trays, keep the heaviest pots close to the wall line, and secure everything against wind on higher floors. The sun direction of the balcony then decides which plants survive and how often the planters need water.',
-    lead: 'Flat ki balcony par gamle rakhne se pehle wazan, paani ke nikas aur hawa ka khatra dekhein. Halke gamle, sahi tray aur dhoop ke hisab se paudon ka chunao sab se zyada farq daalta hai.',
-    image: 'images/projects/vertical-green-wall.jpg',
-    sections: [
-      { h: 'Check the balcony before you buy planters', list: ['Building or society rules: some buildings limit hanging planters and heavy pots', 'Railing type and fixing points: hanging planters need a solid rail or a rated bracket', 'Floor finish: a tiled floor with a drain is simpler than a sealed floor with none', 'Sun direction: east, west and shaded balconies need different plants', 'Water source: a tap or hose line nearby saves daily carrying'] },
-      { h: 'Weight and where to place it', p: ['Wet soil is the heaviest part of a planter, and a large pot full of wet garden soil can weigh far more than the pot itself. Use a light potting mix with compost, coco peat and perlite instead, because garden soil compacts in containers and holds too much water. Spread the heavy pots across the balcony rather than stacking them in one corner, and keep them near the wall line. If the balcony is an extension or a large cantilever, have a qualified engineer confirm the load before adding heavy planters.'] },
-      { h: 'Drainage without leaks', p: ['Every planter needs drainage holes, a saucer or tray that lifts the pot off the floor, and a habit of emptying the tray after heavy watering. Water dripping onto the floor below is the most common complaint in shared buildings. Pots on small stands or wheels let you lift them to clean the floor underneath.'] },
-      { h: 'Wind and safety on higher floors', list: ['Heavy pots at the base and lighter trailing plants above', 'Hanging baskets fixed with rated brackets and checked after storms', 'Nothing placed on the rail edge where it can fall into the street', 'Tall plants and shade cloth staked so they do not catch the wind'] },
-      { h: 'Plants that suit a flat balcony', list: ['East-facing: marigold, petunia, dianthus and pots of mint or basil', 'West-facing: heat-tolerant portulaca, lantana and bougainvillea in large pots', 'Low light: pothos, peace lily and ferns placed near the balcony door'] },
-      { h: 'Watering and upkeep', list: ['Check the soil with a finger each morning in summer', 'Water until it drains from the holes, then empty the tray', 'Feed every few weeks during the growing season', 'Replace planters that show salt crust or roots circling the base'] },
-      { h: 'Booking a Free Site Visit', p: ['Send the balcony size, the direction it faces, the railing type and a photo on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the load points, drainage and wind exposure, and agree a planter plan for your flat.'] }
-    ],
-    faqs: [
-      { q: 'Can I hang planters on the balcony railing?', a: 'Only if the railing is solid, rated for the load and allowed by the building. Use brackets fixed into the structure rather than clamps on thin railing bars, and check them after every storm.' },
-      { q: 'Balcony par gamle rakhne se paani neeche kaise rokein?', a: 'Har gamle me drainage hole, saucer ya tray rakhein, aur zyada paani dene ke baad tray khali karein. Gamle ko stand ya wheels par rakhne se farsh saaf rehta hai aur paani neeche nahi tapakta.' },
-      { q: 'How heavy can a balcony planter be?', a: 'The safe load depends on the slab and the balcony design rather than on a fixed number. Keep large soil planters few and near the wall, use a light potting mix, and have a qualified engineer confirm the load for any extension or cantilever before heavy planters go on it.' }
-    ],
-    services: ['vertical-gardens', 'rooftop-terrace-gardens', 'garden-maintenance']
-  },
-  {
-    slug: 'heritage-house-garden-restoration', kw: 'old house garden restoration Pakistan / heritage garden renovation',
-    title: 'Heritage House Garden Restoration | Free Site Visit',
-    desc: 'Restoring an older house garden: keep mature trees and old paths, fix drainage and soil, then rebuild lawns in stages. Book a Free Site Visit.',
-    badge: '🏛️ Heritage Homes', h1a: 'Heritage House', h1b: 'Garden Restoration',
-    answer: 'Restoring an older house garden means keeping what still works, such as mature trees, old stone or brick paths and sound walls, and repairing what does not, such as blocked drains, tired soil and overgrown beds. The work is done in stages: survey the trees and levels first, fix water and soil next, then rebuild lawns and planting so the garden is not dug up twice.',
-    lead: 'Purane ghar ka bagh uski pehchan hota hai. Pehle purane darakht, rastay aur deewarein dekhein, phir paani aur mitti theek karein, aur aakhir me lawn aur paudon ka kaam karein.',
-    image: 'images/projects/cobblestone-walkway.jpg',
-    sections: [
-      { h: 'Survey before you dig', list: ['Mature trees: species, health, roots and distance from paths and walls', 'Old paths and paving: what can be reused and what has sunk', 'Levels and low corners where water collects', 'Old drains, tanks and pipes that still carry water', 'Boundary walls with cracks or damp patches'] },
-      { h: 'Protect the mature trees', p: ['A large tree is the most valuable part of an old garden and the easiest part to damage. Keep digging and heavy machinery out of the root zone, which often spreads wider than the canopy, and do not pile soil or building material over the roots. Remove dead or weak branches rather than cutting healthy ones back for a view. If a tree leans or looks diseased, have a qualified arborist assess it before any work near it.'] },
-      { h: 'Fix water and soil first', p: ['Most old gardens lose their lawns because drainage has failed or the soil is worn out. Clear the old drains, create a fall towards an outlet, and add sweet soil and compost where the surface has compacted. Planting into poor soil wastes time, so the soil work comes before any new bed.'] },
-      { h: 'Reuse what works', list: ['Lay old stone or brick edging back where it still holds', 'Keep established shrubs that flower or give shade', 'Repair paths with matching stone rather than a different material', 'Move plants that sit in the wrong place instead of removing them'] },
-      { h: 'Rebuild in stages', p: ['Work the garden in zones so the house stays usable. A common order is drainage and boundary repairs, then trees and pruning, then paths, then lawn and beds, and lighting last. Each stage finishes before the next starts, so new turf is not walked on by builders.'] },
-      { h: 'Upkeep for an older garden', list: ['Yearly pruning of mature trees by a skilled worker', 'Drains checked before every monsoon', 'Beds mulched to keep roots cool and cut weeds', 'A simple record of what was planted and when'] },
-      { h: 'Booking a Free Site Visit', p: ['Send photos of the trees, paths and any damp walls, plus the approximate plot size, on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the garden with you, note what to keep and agree the stages of the work.'] }
-    ],
-    faqs: [
-      { q: 'Should old trees be removed during restoration?', a: 'Not usually. Mature trees give shade and character that take decades to replace. A tree should be removed only when it is dead, unsafe or damaging a wall or drain, and that should be checked by a qualified person first.' },
-      { q: 'Purane ghar ke bagh ki mitti kaise sudhar sakti hai?', a: 'Pehle drainage theek karein, phir jahan mitti sakht ho chuki ho wahan sweet soil aur compost milayein. Naye paudon ko mitti tayar hone ke baad hi lagayein, taake jaden achhi tarah bas saken.' },
-      { q: 'Can a restoration be done without digging up the whole garden?', a: 'Often yes, if the work is staged. Drains, small repairs and tree care can be done one zone at a time, so the house stays in use. Full re-levelling is only needed where water is trapped or the surface has failed.' }
-    ],
-    services: ['landscape-design', 'hardscape-paving', 'garden-maintenance']
-  },
-  {
     slug: "student-hostel-courtyard", kw: "hostel courtyard landscaping Pakistan",
     title: "Hostel Courtyard Landscaping in Pakistan | Free Site Visit",
     desc: "Hostel courtyard landscaping in Pakistan with shaded seating, hardwearing lawn and paved paths for students. Book a Free Site Visit to plan the space.",
@@ -1204,5 +1156,235 @@ export const TOPICS = [
       { q: "Will the trees damage the driveway over time?", a: "Not if they are planted with root room and a barrier where needed. Planting pits are kept back from the drive, and the tree zone is watered separately so the drive does not crack from roots or soaking." }
     ],
     services: ["villa-farmhouse-landscaping", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "balcony-planters-apartment", kw: "balcony planters for apartments Pakistan load drainage wind",
+    title: "Balcony Planters for Apartments | Free Site Visit",
+    desc: "Balcony planters for flats in Pakistan: load limits, drainage that spares the flat below, wind safety and plant choice. Book a Free Site Visit.",
+    badge: "🪴 Apartment Balcony", h1a: "Balcony Planters", h1b: "for Apartments",
+    answer: "Balcony planters for an apartment are sized to the load the slab and railing can carry, drained so water does not run into the flat below, and fixed so wind cannot move them. Plant choice follows the sun direction and the watering time the owner can give. The load and drainage limits are checked at the Free Site Visit before any planter is ordered.",
+    lead: "Flat ki balcony mein chhoti si hariyali bhi bahut farq daalti hai. Lekin balcony par bhaari gamle aur ghaleez paani ka intezam sochay bina kuch nahi lagana chahiye. Yahan dekhein ke planters kaise chune jaate hain.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Check the load before the planters", p: ["A balcony is built for people and furniture, not for a large amount of soil and water. Wet soil in a deep planter can weigh far more than the empty container. Before choosing planter sizes we ask for the building's age, check the balcony with the owner or society, and keep the heavy soil along the wall where the structure is strongest. Large tree planters are not placed on a cantilevered balcony without a proper structural check."] },
+      { h: "Drainage that does not reach the flat below", p: ["Water leaving a planter can stain walls, rust railings and drip onto the balcony below. Each planter gets drainage holes, a tray or a gravel layer, and a small gap so water runs out to the floor drain or an outlet. Planters on a raised stand keep the base clear of standing water."] },
+      { h: "Wind and railing safety", list: ["Heavy planters placed on the inside of the railing, not on the edge", "Lightweight planters fixed with brackets where wind is strong", "No planter placed where it can fall onto the street or a neighbour's area", "Trailing plants kept clear of the railing gap and the ground floor"] },
+      { h: "Choosing plants for a small balcony", p: ["A south or west balcony gets strong sun and needs plants that handle heat and dry soil, such as herbs and some succulents. A north or shaded balcony suits leafy plants that need less light. Plants are chosen for the space and the watering you can give, so the planter does not become a source of dry leaves."] },
+      { h: "Watering without spills", p: ["A drip line on a timer or a self-watering tray keeps watering regular when you are away. Water stays in the planter instead of pouring over the railing, and a mat under each container protects the tiles."] },
+      { h: "Booking a Free Site Visit", p: ["Send the floor, the balcony size, photos from the railing side and the direction the balcony faces on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the load, drainage and wind exposure, and explain the factors that affect cost. The cost is confirmed at the visit, not before."] }
+    ],
+    faqs: [
+      { q: "How heavy can a balcony planter be?", a: "There is no single weight that suits every flat. The safe load depends on the balcony structure, its age and how the planter is placed. We check this at the Free Site Visit and advise on size and placement before you buy." },
+      { q: "Balcony par planters rakhne se building ko nuqsan hota hai?", a: "Agar bhaari planters balcony ke kinare par, ya zyada soil aur paani ke saath rakhe jayen to structure par dabao barh sakta hai. Isliye planter ka size aur jagah pehle check karni chahiye. Sahi jagah aur drainage se nuqsan kam hota hai." },
+      { q: "Will water from the planters drip onto the flat below?", a: "It should not, if each planter has drainage holes, a tray and a clear outlet. We set up drainage so water runs to the floor drain or to a tray you can empty, and we explain the setup at the visit." }
+    ],
+    services: ["vertical-gardens", "irrigation-sprinkler-systems", "rooftop-terrace-gardens"]
+  },
+  {
+    slug: "farmhouse-kitchen-garden", kw: "farmhouse kitchen garden vegetable beds herb beds Pakistan",
+    title: "Farmhouse Kitchen Garden Beds | Free Site Visit",
+    desc: "Vegetable and herb beds laid out for a farmhouse kitchen garden in Pakistan: full sun, drip water lines and easy harvest paths. Book a Free Site Visit.",
+    badge: "🥬 Kitchen Garden", h1a: "Farmhouse Kitchen", h1b: "Garden Beds",
+    answer: "A farmhouse kitchen garden is a set of vegetable and herb beds placed where they get full sun, close to the kitchen door and a water supply. Beds run in straight rows with paths wide enough to carry a basket, and each bed has its own drip line. Crops and bed size are chosen around the owner's cooking and the seasons, and the layout is agreed at the Free Site Visit.",
+    lead: "Farmhouse par apni sabzi aur taazi jari ugana ek alag khushi hai. Yahan dekhein ke kitchen garden ka layout kaise banaya jata hai taake dhoop, paani aur kaam ki aasani teeno theek rahen.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Sun first, then position", p: ["Most vegetables and herbs need several hours of direct sun every day. We walk the farmhouse plot to find the ground that gets the most sun in the morning and early afternoon, away from the shade of large trees and walls. The beds go there, and the kitchen door and water point are kept close so harvesting is not a long trip."] },
+      { h: "Bed size and layout", p: ["Beds are kept narrow enough to reach across from both sides, usually around an arm's width, so nobody has to step on the soil. Paths between beds are wide enough for a wheelbarrow or a basket. A straight row layout is easy to water, weed and rotate."] },
+      { h: "Soil and compost", p: ["Garden soil on a farmhouse is often heavy clay or loose sand. We test drainage in a sample pit, then mix in compost and organic matter to suit the crops. Raised beds are used where the ground stays wet after rain, so roots do not sit in water."] },
+      { h: "Water lines and timers", list: ["A drip line for each bed, so water goes to the roots and not the leaves", "A separate valve for each bed group, for control", "A filter at the tap so the drip holes stay open", "Mulch on the paths and beds to keep the soil moist in the heat"] },
+      { h: "Herbs, greens and seasonal crops", p: ["Herbs such as coriander, mint and basil sit near the kitchen, while larger crops go further out. The planting calendar follows the seasons, so the beds keep producing through the year and the owner knows what goes in and when it comes out. We do not promise yields, because they depend on weather, care and the variety chosen."] },
+      { h: "Booking a Free Site Visit", p: ["Send the farmhouse plan, the kitchen door position and photos of the sunniest ground on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check sun, drainage and water, and agree the scope. Cost depends on the bed count, soil work and irrigation, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How many hours of sun does a kitchen garden need?", a: "Most vegetables and herbs need about six hours of direct sun, though some leafy greens and herbs manage with less. We measure the sun on your plot at the Free Site Visit and place the beds where they get the most." },
+      { q: "Farmhouse ke kitchen garden ko roz paani dena padta hai?", a: "Zyadatar bagicha roz ya do din ke wakfay se paani maangta hai, mausam aur mitti ke hisab se. Drip line lagane se paani kam zaya hota hai aur har bed ko barabar paani milta hai. Schedule site visit par bataya jata hai." },
+      { q: "Can I plant the same crop in the same bed every year?", a: "It is better to rotate crops so the soil does not lose the same nutrients or build up the same pests. We include a simple rotation plan with the bed layout, so the owner knows where each crop moves next season." }
+    ],
+    services: ["villa-farmhouse-landscaping", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "roundabout-planting-scheme", kw: "roundabout planting scheme low planting sightlines public Pakistan",
+    title: "Roundabout Planting Scheme | Free Site Visit",
+    desc: "Low planting for public roundabouts in Pakistan that keeps sightlines clear for drivers, with safe kerbs and maintenance access. Book a Free Site Visit.",
+    badge: "🔄 Public Roundabout", h1a: "Roundabout", h1b: "Planting Scheme",
+    answer: "A roundabout planting scheme uses low, dense planting in the central island and clear edges along the kerb, so drivers can see traffic on the circle and pedestrians at the crossings. Planting heights are set to a limit that keeps the sightline open, the island is reachable for maintenance, and plants are chosen for heat, dust and little water. The scheme is checked against the road layout at a Free Site Visit.",
+    lead: "Roundabout ki hariyali sirf sajawat nahi, drivers ki nazar ka bhi sawal hai. Yahan dekhein ke low planting, kinare aur maintenance kaise plan hote hain taake sadak mehfooz rahe.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Sightlines come first", p: ["A driver approaching a roundabout needs to see traffic already on the circle and any pedestrians at the crossing. Island planting is kept low so the line of sight across the circle stays open. We mark the sightline lines on the plan and set planting height against them before choosing any shrub or ground cover."] },
+      { h: "Plant heights and spacing", list: ["Ground cover and low grasses in the centre of the island", "Shrubs kept below the approved height at the approach corners", "Taller trees placed on the outer edge, away from the crossing", "Spacing that lets plants fill in without growing into the road"] },
+      { h: "Edges, kerbs and crossings", p: ["Kerbs and edging keep soil and mulch off the carriageway and stop plant material spreading onto the road. Planting is set back from crossings so pedestrians can see and reach the kerb safely. Any tree is lifted to the height needed for vehicles and is not placed where it hides a sign."] },
+      { h: "Access for maintenance", p: ["A roundabout island has to be reached by a crew with a hose, a trimmer and a cart, sometimes from a closed lane. The scheme includes access points, a water point on the island and plants that can be cut back without special equipment."] },
+      { h: "Dust, heat and water", p: ["Roadside planting takes dust, exhaust and heat. Plants are chosen for these conditions, mulch keeps the soil moist, and irrigation runs on a timer in a zone for the island, so water is not wasted on the road."] },
+      { h: "Booking a Free Site Visit", p: ["Send the layout drawing, the approach directions and photos of the island on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check sightlines, access and water, and agree the scheme with you. Cost depends on the island size, plant count and irrigation, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How tall can roundabout planting be?", a: "The safe height depends on the sightline distance and the road layout on each approach. We set a height limit for each arm of the roundabout at the Free Site Visit and mark it on the plan." },
+      { q: "Roundabout ke beech ka paudha sadak ko dhundla to nahi karega?", a: "Agar planting low rakhi jaye aur kinaron par sightline mehfooz ho, to nazar saaf rehti hai. Hum har approach ka sightline check karte hain aur sirf wohi paudhay lagate hain jo unki hadd mein rahen." },
+      { q: "Who maintains the roundabout after planting?", a: "The maintenance routine is agreed before handover. It covers cutting, weeding, watering and replacing plants, and sets out who does each task and how often." }
+    ],
+    services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "pool-deck-planting-home", kw: "pool deck planting home shade slip-safe paving Pakistan",
+    title: "Home Pool Deck Planting and Shade | Free Site Visit",
+    desc: "Planting, shade and slip-safe paving around a home pool deck in Pakistan, with plants that cope with splash and heat. Book a Free Site Visit.",
+    badge: "🏊 Pool Deck", h1a: "Pool Deck Planting", h1b: "for Homes",
+    answer: "Pool deck planting for a home keeps planting away from the water edge, uses plants that tolerate chlorine splash and heat, adds shade where people sit, and uses slip-resistant paving with a gentle slope that drains water away from the pool. The layout keeps leaves and soil out of the water, and the paving is chosen for bare feet as well as looks. The plan is set at a Free Site Visit.",
+    lead: "Ghar ke swimming pool ke aas-paas ki planting sirf khoobsurti nahi, safety aur saaf paani ka bhi maamla hai. Yahan dekhein ke kaunse paudhe, shade aur paving sahi rehte hain.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Keep planting back from the water", p: ["Leaves, soil and petals fall into a pool and clog the filter. Planting beds are set back from the coping, with a clear strip of hard paving between the water and the nearest plant. Large trees are kept away from the pool so their roots and leaf fall do not reach the water or the pool structure."] },
+      { h: "Plants that cope with splash and heat", list: ["Plants with tough leaves that handle chlorinated splash", "Low shrubs and grasses at the deck edge, so the view of the water stays clear", "Palms or trees on the far side for shade", "No thorny plants where people walk barefoot"] },
+      { h: "Slip-safe paving", p: ["Wet paving around a pool is a common cause of falls. We use textured, slip-resistant paving with a fine slope that drains water toward a gully or drain, away from the pool. Smooth polished stone is avoided on the walkway edge, and joints are kept tight so heels do not catch."] },
+      { h: "Shade and seating", p: ["Shade over the seating is set on the side that gets afternoon sun, from a tree, a pergola or a sail. The position keeps people out of the hottest part of the deck while still giving a view of the water."] },
+      { h: "Drainage and water control", p: ["Irrigation for the beds runs on a separate zone kept away from the pool edge, so the deck is not soaked. Drain lines catch runoff from the beds and the deck, and the outlet is planned so water cannot flow back into the pool."] },
+      { h: "Booking a Free Site Visit", p: ["Send the pool size and position, the deck plan and photos of the edges on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the slope, shade and drainage, and agree the scope. Cost depends on the paving area, the planting and the drainage work, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the plants damage the pool liner or the filter?", a: "Plants placed well back from the coping, with roots kept away from the pool structure, do not cause damage. Large trees are avoided near the pool, and we check the layout against the pool position at the visit." },
+      { q: "Pool ke aas-paas phisalan se bachne ke liye kya karein?", a: "Textured aur slip-resistant paving lagayein, halki dhalaan rakhein jo paani ko pool se door le jaye, aur walkway par polished patthar se bachein. Site visit par paving ka surface aur dhalaan tay ki jati hai." },
+      { q: "Can I add a pool deck garden to an existing pool?", a: "In many cases yes, though it depends on the deck width, the drainage and the position of the filter and pipes. We check these on site before any digging starts." }
+    ],
+    services: ["hardscape-paving", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "shopping-street-planters", kw: "shopfront planters commercial street footpath clearance Pakistan",
+    title: "Shopping Street Planters | Free Site Visit",
+    desc: "Shopfront planters for a commercial street in Pakistan, placed so footpaths and shop entrances stay clear. Plan the layout with a Free Site Visit.",
+    badge: "🛍️ Commercial Street", h1a: "Shopping Street", h1b: "Planters",
+    answer: "Shopping street planters are containers or planted beds along shop fronts and the kerb that add greenery without blocking footpaths, shop entrances, parking bays or fire access. Each planter is sized and placed to suit the footpath width, with clear gaps for wheelchairs and pushchairs, and planned with the shop owners in mind. The layout is agreed at a Free Site Visit.",
+    lead: "Bazaar ya commercial street par planter sirf sajawat nahi, rasta bhi hai. Yahan dekhein ke planters kis jagah lagaye jayen taake dukandon ki entrance aur footpath khuli rahe.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Measure the footpath first", p: ["A shopping street footpath is often narrow, with signs, poles and parked motorbikes competing for the same space. We measure the clear width the footpath must keep, usually enough for two people to pass, and place planters only in the space that is left. Planters that take the clear width are not placed at all."] },
+      { h: "Keep shop entrances and signs visible", p: ["Each shopfront has a door, a display and a sign that customers look for. Planters sit beside the door, low enough that the sign and display stay visible from the road. Tall plants are kept away from the signboard so it is not hidden."] },
+      { h: "Planter size and weight", list: ["Planters sized so one person can move them with help", "Heavy planters placed clear of the shutter line and fixed against movement", "Light containers used where the footpath sits on a structure", "Drainage at the base so water does not run across the footpath"] },
+      { h: "Plants that handle the street", p: ["Street planting takes dust, heat, traffic and the occasional knock. Plants are chosen for toughness, with roots that fill the planter and low upkeep. Plants with spines or sharp leaves are kept away from the walking side."] },
+      { h: "Watering and care", p: ["Watering from a tap by the planter, or a drip line on a timer, keeps the planters going when the shop is closed. A simple care routine covers watering, weeding and replacing damaged plants, and the owner or maintenance team agrees on it before handover."] },
+      { h: "Booking a Free Site Visit", p: ["Send the street frontage, the footpath width and photos of each shop entrance on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the clear width and agree the planter layout with you. Cost depends on the planter count, their size and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How wide should a footpath be to take planters?", a: "There is no single width. Planters must leave a clear path that is comfortable for pedestrians, including wheelchairs and pushchairs. We measure the footpath at the Free Site Visit and mark where planters can go." },
+      { q: "Dukan ke samne planter rakhne se customer ko rukawat to nahi hogi?", a: "Agar planter dukan ke darwaze aur bordh se hat kar aur footpath ki clear width ke bahar rakha jaye to rukawat nahi hoti. Hum har dukan ke samne ki jagah dekh kar layout tay karte hain." },
+      { q: "Who waters the shopfront planters?", a: "The watering routine is agreed before work starts. It can be a tap by each planter, a drip line on a timer, or a regular visit from the maintenance team, and we explain the options at the visit." }
+    ],
+    services: ["commercial-society-landscaping", "garden-maintenance", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "heritage-house-garden-restoration", kw: "old house garden restoration keep mature trees original paths Pakistan",
+    title: "Heritage House Garden Restoration | Free Site Visit",
+    desc: "Restoring an older house garden in Pakistan while keeping mature trees, original paths and sound drainage. Book a Free Site Visit for a careful plan.",
+    badge: "🏡 Heritage Garden", h1a: "Heritage House", h1b: "Garden Restoration",
+    answer: "Heritage house garden restoration renews an older garden in stages while keeping its mature trees, original paths and useful features where they are still sound. The work starts with a survey of the trees, drains, soil and boundary walls, then replaces only what has failed. Changes stay in keeping with the house, and the plan is agreed at a Free Site Visit before any tree or path is touched.",
+    lead: "Purane ghar ka bagh yaad aur khoobsurti ka hissa hota hai. Yahan dekhein ke purane ped, rastay aur drainage ko bachate hue bagh ko kaise behtar banaya jata hai.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Survey before any change", p: ["An older garden often has trees, paths and drains laid out decades ago. Before any work, we survey the trees for health and root spread, check drains for blockages, and look at the soil and any old irrigation lines. The survey decides what stays, what is repaired and what is replaced."] },
+      { h: "Keeping mature trees", p: ["Mature trees give shade and character that take years to replace, so they are kept where possible. Digging and paving near a tree are planned around its root zone, and pruning is done to keep the tree healthy rather than to make space. A tree that is unsafe or damaged is discussed with the owner before any removal."] },
+      { h: "Old paths and surfaces", list: ["Original stone or brick paths repaired where they are still sound", "Cracked edges re-laid with matching material where possible", "New paths routed around tree roots instead of across them", "Old concrete removed where it traps water"] },
+      { h: "Drainage and soil", p: ["Many older gardens have water that sits in low corners after rain. Drain lines are checked and cleared, and low beds are lifted or raised. The soil is improved with compost and organic matter to suit the plants that are kept or added."] },
+      { h: "Planting in keeping with the house", p: ["New planting is chosen to suit the house style and the plants already there, mixing shade plants with seasonal colour. The aim is a garden that looks settled, not a new layout pasted over the old one."] },
+      { h: "Booking a Free Site Visit", p: ["Send the house plan, photos of the garden and trees, and any old drawings you have, on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to survey the trees, paths and drains and agree the phases. Cost depends on the survey findings, the repairs and the planting, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can you keep the old trees in my garden?", a: "Most mature trees can be kept when their health is sound and the root zone is respected. The survey at the Free Site Visit tells us which trees can stay, and we explain the reasons for any tree that cannot." },
+      { q: "Purane rastay theek karwane ka tareeka kya hai?", a: "Pehle rastay ki halat dekhi jati hai. Jo pathar ya eent theek hai woh rakha jata hai, toota hissa milte julte material se bharta hai, aur jahan jad paani rokti hai wahan rasta door kiya jata hai." },
+      { q: "Will restoring the garden take a long time?", a: "It usually runs in phases, so the house stays usable. The phases are agreed at the Free Site Visit, and each phase has a clear start and finish." }
+    ],
+    services: ["garden-maintenance", "landscape-design", "hardscape-paving"]
+  },
+  {
+    slug: "children-play-lawn-home", kw: "safe play lawn for children at home Pakistan",
+    title: "Children's Play Lawn at Home | Free Site Visit",
+    desc: "A safe lawn and play zone for a home with children in Pakistan: hardwearing grass, no toxic plants, flat edges and easy upkeep. Book a Free Site Visit.",
+    badge: "🧒 Family Garden", h1a: "Children's Play Lawn", h1b: "at Home",
+    answer: "A children's play lawn at home is a hardwearing grass area with flat, safe edges, room to run and play, and planting that avoids toxic or thorny plants. Surfaces are chosen for falls and for the lawn's ability to recover, drainage keeps the lawn usable after rain, and the play area is kept away from pools, drains and hot paving. The layout is agreed with the family at a Free Site Visit.",
+    lead: "Bachon ke liye bagh ka sabse zaroori hissa wo jagah hai jahan we khul kar khel saken aur maa-baap bhi nazar rakh saken. Yahan dekhein ke lawn, planting aur edges kaise mehfooz banaye jaate hain.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Choose a hardwearing grass", p: ["Children run, turn and kick a ball across the same patch, so the grass must recover quickly. We choose a grass variety that handles foot traffic and can be repaired between games. A patch worn in the same place every day can be given a rest area or a second lawn zone."] },
+      { h: "Plan the play space", p: ["The play area needs open ground for running and enough room for a small game. It sits where an adult can see it from the house or the sitting area, away from the driveway, the gate and any pool or water feature."] },
+      { h: "Safe planting", list: ["No toxic berries, bulbs or sap plants within reach of the play area", "No thorny or spiky shrubs at the edge of the lawn", "Soft, low ground cover rather than hard-edged planting", "Trees with clear trunks so children cannot climb onto weak branches"] },
+      { h: "Edges, falls and surfaces", p: ["Lawn edges are kept flush with the paving, so there is no trip step. Where a swing or slide is planned, a soft surface such as bark chips or a rubber mat goes under it, and the fall zone is measured before any equipment is fixed."] },
+      { h: "Drainage and upkeep", p: ["After rain a children's lawn must dry quickly, so the ground is graded and drain lines are checked. A simple routine covers mowing, aeration in the busy months and repairing worn patches, so the lawn stays usable through the year."] },
+      { h: "Booking a Free Site Visit", p: ["Send the plot plan, the play area you have in mind and the ages of the children on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check sun, drainage and safe zones, and agree the plan with you. Cost depends on the lawn area, the surface and the drainage work, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Which grass is best for a play lawn?", a: "The right grass depends on the climate, the sun on the lawn and how much use it gets. We suggest a grass after the Free Site Visit and explain how it recovers from play." },
+      { q: "Bachon ke khelne wale lawn mein kaunse paudhe nahi lagane chahiye?", a: "Zehreeli beriyan, bulbs aur kaante wale jhaadiyan khelne ki jagah se door rakhein. Hum site visit par paudhon ki list dete hain jo bachon ke liye mehfooz hon." },
+      { q: "Can I put a swing on the lawn?", a: "Yes, in most homes, provided the fall zone is measured, a soft surface goes underneath and the area is kept clear of pools and drains. We check these points at the visit before anything is fixed." }
+    ],
+    services: ["lawn-grass-installation", "landscape-design", "garden-maintenance"]
+  },
+  {
+    slug: "plaza-tree-pits-planting", kw: "tree pits planting in paved plaza grates root room Pakistan",
+    title: "Plaza Tree Pits and Planting Edges | Free Site Visit",
+    desc: "Tree pits and planting edges inside a paved plaza in Pakistan, with root room, grates and drainage for long life. Book a Free Site Visit.",
+    badge: "🌳 Plaza Trees", h1a: "Plaza Tree Pits", h1b: "and Planting Edges",
+    answer: "Plaza tree pits are openings in paving where a tree is planted with enough soil, root room, drainage and protection to grow for years. Planting edges set around them protect the pit, keep the paving level and keep walkers clear of the root zone. Pit size, grate type and irrigation are chosen for the tree's mature size and the foot traffic, and the layout is checked at a Free Site Visit.",
+    lead: "Plaza mein pakka farsh hota hai, aur ped ki jad ke liye jagah kam padti hai. Yahan dekhein ke tree pits aur planting edges kaise banaye jaate hain taake ped barhta rahe aur rasta mehfooz rahe.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Size the pit for the tree", p: ["A tree pit must give roots enough soil to grow for many years. The size depends on the tree species and its mature spread, so pit dimensions are set with the tree choice, not as one size for every pit. A small pit around a large tree dries out quickly, and its roots lift the paving."] },
+      { h: "Soil and root room", p: ["Paved ground around a tree is compacted, so the soil in the pit is loosened and mixed with compost to hold water and air. Roots are guided below the surface with a root path or a deeper soil layer, so they do not push up the paving."] },
+      { h: "Grates, edges and levels", list: ["Tree grates set flush with the paving, for walkers and wheelchairs", "Edge kerbs that hold the soil and stop it spilling onto the walkway", "Paving levels set so water runs away from the pit", "Gaps sized so heels and wheels do not catch"] },
+      { h: "Planting edges around the pit", p: ["Low ground cover or shrubs around the pit soften the edge and protect the trunk from knocks. They stay low enough that they do not block the walkway or the sightline at the plaza corners."] },
+      { h: "Water and drainage", p: ["Each pit gets a drip line or a watering point so the root zone is soaked and the paving is not. A drain at the base of the pit keeps the soil from waterlogging after heavy rain, and irrigation runs on a timer."] },
+      { h: "Booking a Free Site Visit", p: ["Send the plaza layout, the number of pits you need and photos of the paved area on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the paving, drainage and tree choice, and agree the pit design. Cost depends on the pit count, the grates, the soil work and irrigation, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How big should a tree pit be in a plaza?", a: "There is no single size. The pit must suit the tree species at its mature size and the paving around it. We set the pit dimensions at the Free Site Visit and explain how they affect root growth." },
+      { q: "Paved plaza mein ped lagane se farsh tootta to nahi?", a: "Agar pit ka size, root path aur grate sahi hon to farsh nahi tootta. Jad ko neechay rasta diya jata hai taake woh paving ko uper na dhakele. Site visit par ye tay kiya jata hai." },
+      { q: "Do the grates need cleaning?", a: "Yes, leaves and litter can block a grate or a drain. A simple cleaning routine is set in the maintenance plan so the pits stay open and tidy." }
+    ],
+    services: ["hardscape-paving", "commercial-society-landscaping", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "small-office-frontage-planters", kw: "small office frontage planters entrance steps Pakistan",
+    title: "Small Office Frontage Planters | Free Site Visit",
+    desc: "Planters for a small office frontage in Pakistan, designed for narrow entrances, steps and clear access. Book a Free Site Visit for a compact plan.",
+    badge: "🏢 Small Office", h1a: "Small Office", h1b: "Frontage Planters",
+    answer: "Small office frontage planters are compact containers or narrow beds placed at the entrance, beside the steps and along the front wall, sized so the entrance stays clear for staff, visitors and deliveries. Planters are chosen for light, watering access and a tidy look that suits a business front. The layout is set at a Free Site Visit, with the entrance width and steps measured first.",
+    lead: "Chhote office ka pehla taassur darwaze aur seedhiyon se banta hai. Yahan dekhein ke kam jagah mein planters kaise rakhe jayen ke rasta khula rahe aur frontage saaf dikhe.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Measure the entrance first", p: ["A small office often has a narrow entrance, a short flight of steps and a door that opens outward. We measure the clear width at the door and along the steps, and leave a route that works for staff, visitors and a wheelchair where needed. Planters go only in the space left after the route is set."] },
+      { h: "Steps and landings", p: ["Planters on steps can trip people and block the handrail. They sit on the landing or the wall side, low and stable, and never on a step tread. A planter on a landing is sized so it does not reduce the landing width."] },
+      { h: "Light and shade", list: ["Check whether the frontage gets morning or afternoon sun", "Shade-tolerant plants for the side that gets little light", "Sun-tolerant plants on the bright side and near the glass", "Indoor-style plants in the lobby if the frontage is shaded"] },
+      { h: "Planter choice and look", p: ["A business front looks best with a few matching containers, one colour family and a simple planting plan, rather than many mixed pots. Planters are chosen for weight, finish and how they sit beside the sign and the door."] },
+      { h: "Watering without a mess", p: ["Watering a small frontage is easy to forget, so a drip line on a timer or a self-watering planter keeps the plants alive. Drainage is set so water does not run across the steps or the entrance floor."] },
+      { h: "Booking a Free Site Visit", p: ["Send frontage photos, the entrance width, the number of steps and the direction the front faces on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the entrance and agree the planters with you. Cost depends on the number of planters, their size and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planters block the entrance of a small office?", a: "They will not, if the clear route is measured first and the planters sit to the side of the door and off the steps. We mark the route at the Free Site Visit before any planter is placed." },
+      { q: "Office ke samne planter rakhne se staff ko rukawat to nahi hogi?", a: "Agar planter seedhiyon se hat kar aur darwaze ke bahar ki taraf rakha jaye, to rasta khula rehta hai. Hum entrance ki width naap kar hi jagah tay karte hain." },
+      { q: "Do the plants need much care?", a: "Most frontage plants need regular watering and a light trim. A simple routine is agreed before handover, and a drip line cuts the work of watering." }
+    ],
+    services: ["landscape-design", "garden-maintenance", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "hotel-porte-cochere-planting", kw: "hotel porte cochere planting drop-off canopy Pakistan",
+    title: "Hotel Porte-Cochere Planting | Free Site Visit",
+    desc: "Planting for a hotel drop-off canopy in Pakistan that keeps car doors, the guest walk and driver sightlines clear. Book a Free Site Visit.",
+    badge: "🏨 Hotel Drop-off", h1a: "Hotel Porte-Cochere", h1b: "Planting",
+    answer: "Hotel porte-cochere planting is the greenery around a covered drop-off canopy, set so car doors, the guest walk from vehicle to lobby and the driver's view all stay clear. Planters and beds sit outside the swing of car doors, with low planting near the vehicle lane and taller planting at the sides. The design is checked against the drop-off routine and the canopy height at a Free Site Visit.",
+    lead: "Hotel ke entrance par gaari se utar kar mehmaan ka pehla qadam sab se ahem hota hai. Yahan dekhein ke porte-cochere ke aas-paas planting kaise karein ke gaari aur paidal raasta dono mehfooz rahen.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Keep the car doors and lane clear", p: ["Cars stop under the canopy and open their doors onto the planting edge, so a planter placed too close to the lane gets hit or hides the kerb. The planting edge is set back from the lane by the width of an open car door, and the lane is kept free of any fixed object a driver must steer around."] },
+      { h: "The guest walk to the lobby", p: ["A guest steps from the car to the entrance with luggage, sometimes at night, so the walk must be level, lit and free of low planters that catch a foot. Planting goes on the far side of the walk, and the path is wide enough for two people."] },
+      { h: "Canopy height and planting", list: ["Trees planted away from the canopy so their crowns do not hit it", "Low planting near the drop-off bays so drivers can see the kerb", "Taller planting on the outer edge, away from the vehicle lane", "No planting that drops leaves or fruit onto cars"] },
+      { h: "Light and watering", p: ["Drop-off planting is often shaded by the canopy, so plant choice favours shade tolerance. Irrigation runs on a separate zone so the lane and canopy are not soaked, and low lights show the walk and the planting edges after dark."] },
+      { h: "Upkeep during busy hours", p: ["A drop-off area is cleaned and watered at set times, often before the morning rush. The maintenance plan sets when planting is trimmed, when beds are checked and how fallen leaves are removed, so the area looks fresh without blocking the lane."] },
+      { h: "Booking a Free Site Visit", p: ["Send the drop-off layout, the canopy height and photos of the lane on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the lane, the walk and the canopy, and agree the planting edge. Cost depends on the planter count, the lighting and the irrigation, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How far should planting be from the drop-off lane?", a: "The distance depends on the car doors and the kerb layout. We measure the open door swing and the lane width at the Free Site Visit, then set the planting edge outside that space." },
+      { q: "Porch ke neeche planting se gaari ko nuqsan hota hai?", a: "Agar planting lane se door rakhi jaye aur paudhay gaari par patte ya phal na girayein, to nuqsan nahi hota. Hum drop-off ki jagah dekh kar paudhon ki list aur doori tay karte hain." },
+      { q: "Can the planting be lit at night?", a: "Yes. Low lights are placed to show the guest walk and the planting edges without shining into the eyes of drivers. We set the lighting plan at the visit and explain the cable routing." }
+    ],
+    services: ["landscape-design", "landscape-lighting", "commercial-society-landscaping"]
   },
 ];
