@@ -139,3 +139,17 @@
 2026-12-19 IMPROVED /landscaping-price-pakistan (FAQ "How do I start a project?" now explains the Free Site Visit steps) (all Pakistan, cost)
 2026-12-19 QUEUE ticked 6 NEW; skipped 8 near-duplicates; added 8 distinct items and 6 more (open NEW count 30)
 2026-12-19 RUNNING COUNT: NEW pages in this log = 77 (all Pakistan; no city-only pages added today)
+2026-12-20 NEW /balcony-planters-apartment
+2026-12-20 NEW /farmhouse-kitchen-garden
+2026-12-20 NEW /roundabout-planting-scheme
+2026-12-20 NEW /pool-deck-planting-home
+2026-12-20 NEW /shopping-street-planters
+2026-12-20 NEW /heritage-house-garden-restoration
+2026-12-20 NEW /children-play-lawn-home
+2026-12-20 NEW /plaza-tree-pits-planting
+2026-12-20 NEW /small-office-frontage-planters
+2026-12-20 NEW /hotel-porte-cochere-planting
+2026-12-20 SKIP /gated-community-entrance-garden (near-duplicate of /gated-community-gate-landscaping)
+2026-12-20 FAQ /services/commercial-society-landscaping: "What should a society committee approve before work starts?" (plan, phasing, approval points)
+2026-12-20 FAQ /garden-maintenance-lahore: "Can you maintain a garden you did not design?" (site review and routine before handover)
+2026-12-20 QUEUE added 11 distinct NEW PAGE topics (open NEW count back to 30)

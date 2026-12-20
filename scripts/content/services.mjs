@@ -351,7 +351,8 @@ export const SERVICES = [
     faqs: [
       { q: 'Kya aap tender ya BOQ ke mutabiq kaam karte hain?', a: 'Ji haan. Hum drawings ya BOQ ke mutabiq kaam karte hain, aur zaroorat ho to design aur BOQ bhi tayar karte hain.' },
       { q: 'Do you offer annual maintenance contracts?', a: 'Yes. Commercial sites can take an annual contract with a fixed visit schedule, reporting and replacement of failed plants.' },
-      { q: 'Can an office or plaza stay in use during landscaping?', a: 'Yes. Work is split into zones so that one entrance, parking lane or walkway stays open at a time. Digging and tree planting are scheduled outside peak office or shop hours, and each phase has barricades and clear signage.' }
+      { q: 'Can an office or plaza stay in use during landscaping?', a: 'Yes. Work is split into zones so that one entrance, parking lane or walkway stays open at a time. Digging and tree planting are scheduled outside peak office or shop hours, and each phase has barricades and clear signage.' },
+      { q: 'What should a society committee approve before work starts?', a: 'A society committee should approve the site plan, the scope list, the phasing plan with the dates when parking or walkways are restricted, the planting and material list, and the maintenance routine after handover. At the Free Site Visit we set these out as written points the committee can review before any work starts.' }
     ],
     related: ['garden-maintenance', 'irrigation-sprinkler-systems', 'landscape-design']
   }
