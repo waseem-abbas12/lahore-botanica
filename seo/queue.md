@@ -1,3 +1,8 @@
+- [ ] IMPROVE /islamabad: align title and intro with "landscaping company in islamabad" (GSC 28d: 362 impr, pos 7.0, 1 click); no Islamabad office claim (not confirmed)
+- [ ] IMPROVE /landscaping-price-pakistan: meta description leads with cost factors and "Free Site Visit" (697 impr, pos 5.5, 1 click, CTR 0.14%); no figures
+- [ ] IMPROVE /blog/landscaping-cost-pakistan: title and meta to match cost-factor intent (189 impr, pos 8.7, 0 clicks); no figures
+- [ ] IMPROVE /blog/plants-for-heat-and-smog-pakistan: title and meta CTR rewrite, answer-first intro (26 impr, pos 6.3, 0 clicks)
+- [ ] IMPROVE homepage /: brand-query snippet for "the living garden" and "live garden" (17 impr, pos 13.5, 2 clicks); keep design, no new claims
 - [x] NEW PAGE /bank-branch-landscaping: entrance planters that keep signage and security sightlines clear
 - [x] NEW PAGE /marriage-hall-marquee-lawn: event lawn wear, recovery and lighting
 - [x] NEW PAGE /petrol-station-landscaping: safe low planting and clear vehicle sightlines
