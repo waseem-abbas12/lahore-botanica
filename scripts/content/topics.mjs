@@ -5,7 +5,7 @@ export const TOPICS = [
   {
     slug: 'landscaping-price-pakistan', kw: 'landscaping price in Pakistan / landscaping cost guide',
     title: 'Landscaping Price in Pakistan: What Sets It | Free Site Visit',
-    desc: 'Landscaping price in Pakistan depends on lawn area, grass type, rooftop work, sprinklers and lighting. Book a Free Site Visit to get your scope.',
+    desc: 'Landscaping price in Pakistan depends on lawn area, soil work, grass type, rooftop waterproofing, sprinklers and lighting. Get the scope at a Free Site Visit.',
     badge: '💰 Cost Guide 2026', h1a: 'Landscaping Cost', h1b: 'in Pakistan (2026)',
     answer: 'Landscaping price in Pakistan is set by the agreed scope: lawn area, soil work, grass type, hardscape, irrigation and lighting. Two quotes for the same garden differ mainly because they cover different scope, specification and site conditions, so compare the scope line by line before comparing totals.',
     lead: 'Garden banwane me kitna kharcha aata hai? Yahan dekhein ke cost kin cheezon par depend karta hai: lawn, grass, chhat, paani aur raushni. Final cost project ke scope ke hisab se tay hota hai.',
@@ -1388,26 +1388,233 @@ export const TOPICS = [
     services: ["landscape-design", "landscape-lighting", "commercial-society-landscaping"]
   },
   {
-    slug: "home-privacy-terrace-screen", kw: "privacy screen plants terrace Pakistan / balcony privacy planting / terrace privacy screen home Lahore",
-    title: "Terrace Privacy Screen Planting for Homes | Free Site Visit",
-    desc: "Privacy screens for home terraces and balcony edges in Pakistan: planters, climbers and light panels, with load and sun checks. Free Site Visit.",
-    badge: "🌿 Privacy Screens", h1a: "Terrace Privacy", h1b: "Screen Planting",
-    answer: "A privacy screen for a home terrace or balcony edge uses tall shrubs in planters, climbers on a trellis or wire, or a light screen panel fixed to the railing with planting in front. The right option depends on the terrace's load, the sun direction and the height you need, so the screen is designed after a check of the terrace.",
-    lead: "Chhat ya balcony par padosi ki nazar se bachna ho to hara parda sab se qudrati hal hai. Yahan dekhein ke planters, bail aur screen kaise milaye jaate hain.",
-    image: "images/projects/vertical-green-wall.jpg",
+    slug: "restaurant-rooftop-garden", kw: "restaurant rooftop garden design Pakistan roof load waterproofing seating",
+    title: "Restaurant Rooftop Garden in Pakistan | Free Site Visit",
+    desc: "Rooftop garden for a restaurant in Pakistan: roof load check, waterproofing, kitchen-safe planting and seating. Book a Free Site Visit for a plan.",
+    badge: "🍽️ Restaurant Rooftop", h1a: "Restaurant Rooftop", h1b: "Garden Design",
+    answer: "A restaurant rooftop garden is planting and seating laid out on a roof that has first been checked for load, waterproofing and drainage. Plant choice avoids heavy shedding over diners, and the layout keeps the kitchen exhaust and smoke route clear. The roof load and drainage are checked before any soil or planter goes up, and that check sets the scope at a Free Site Visit.",
+    lead: "Restaurant ki chhat par garden banane se diners ko khuli hawa aur hariyali milti hai. Yahan dekhein ke roof ka wazan, waterproofing aur kitchen ke dhuen ka rasta pehle kaise dekha jata hai.",
+    image: "images/projects/rooftop-terrace.jpg",
     sections: [
-      { h: "Three ways to screen a terrace", list: ["Planters of tall shrubs along the edge, which give a quick screen", "Climbers on a trellis or wire fixed to the railing or wall", "A light screen panel with planting in front, where wind is strong"] },
-      { h: "Check the load and the edge first", p: ["A tall shrub in a large planter adds weight quickly, and wet soil is heavy. The terrace's load capacity and its waterproofing are checked before any planter goes on the edge. Planters are raised off the membrane and kept away from the upturns where water could collect."] },
-      { h: "Choose plants that stay dense", p: ["A screen needs plants that stay dense at the height you want and respond well to trimming. Upright or hedge-type shrubs suit the boundary side, and climbers suit the wall side. Avoid fast, heavy climbers on a railing that was not built to carry them."] },
-      { h: "Sun, wind and water", p: ["Screens on the sunniest and windiest sides take the most stress. Plant shrubs in a deep planter so the root zone has room, run a drip line on a timer, and tie climbers so wind does not tear growth off its support. Water runs off the planter into its tray, not onto the floor below."] },
-      { h: "Privacy without blocking light and air", p: ["A screen should soften the view, not cut off the room below. Keep the planting at the edge rather than over doors or windows. Check that it does not shade a neighbour's solar panel or block a fire escape route. Small gaps in the screen let wind through, which lowers the load on the structure."] },
-      { h: "Booking a Free Site Visit", p: ["Send photos taken from the neighbour's side, the terrace plan, the railing height and the sun direction on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the terrace, the views and the load, and agree the screen. Cost depends on the scope, and we explain each factor at the visit."] }
+      { h: "Check the roof before anything else", p: ["Before design starts, the roof is checked for load, the condition of the waterproofing and where the water drains. Soil, planters, benches and people all add weight, and wet soil weighs far more than dry soil. Where the roof age or use is unclear, we recommend a structural check, and we keep the planting load within what the roof is shown to carry."] },
+      { h: "Keep the kitchen exhaust and smoke route clear", p: ["Restaurant kitchens push heat, grease and smoke out through a flue or extraction duct, often on the roof. Planting and benches stay clear of the outlet, and room is left around it for service access. Plants near the outlet are chosen for heat and oily air, and no planter or screen ever blocks the outlet itself."] },
+      { h: "Plant choice for diners", list: ["Low, non-shedding plants near tables so leaves do not fall into food or drink", "No thorny or fruiting trees over seating", "Hardy shrubs on the wind side, with shade plants under pergolas", "Sun-tolerant plants on the open edge of the roof", "Potted herbs kept on the service side, away from guests"] },
+      { h: "Seating and shade", p: ["Diners want shade in summer and shelter at night. A pergola or fabric canopy sits on fixed posts, with the fixings checked against the waterproofing. Benches and tables stand on pads or a light deck so the membrane is not punctured, and the seating plan keeps a clear walking route to the stair."] },
+      { h: "Drainage and watering", p: ["Roof gardens hold water, so the drain outlets are kept open and the soil sits above a drainage layer. Watering runs on a timer with a drip line, so the roof is not soaked during service hours and staff do not carry buckets across the tables."] },
+      { h: "Booking a Free Site Visit", p: ["Send the roof plan, the stair and lift access, photos of the kitchen outlet and your opening hours on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the roof with you. Cost depends on the roof load, the waterproofing work, the seating and the watering system, and we explain each factor at the visit."] }
     ],
     faqs: [
-      { q: "How tall will the screen be?", a: "The height depends on the plant and the planter depth. We choose plants that reach the height you need and can be trimmed to hold it, and explain the expected growth at the Free Site Visit." },
-      { q: "Chhat par privacy ke liye kaunsa paudha behtar hai?", a: "Ghani aur kaat-chaant wale paudhe, jaise hedge wale shrub, aksar behtar rehte hain. Bail ko mazboot support par chadhaya jata hai taake railing aur deewar par boj na pare." },
-      { q: "Will a screen damage the waterproofing?", a: "It can, if planters sit directly on the membrane or if drainage is blocked. Planter bases are raised, drain holes are kept open, and the waterproofing is checked before planting goes in." }
+      { q: "Can any roof take a restaurant garden?", a: "Not every roof can. The load, the waterproofing and the drainage decide what is safe. We check these at the Free Site Visit and recommend a structural check where the roof's capacity is not known." },
+      { q: "Chhat par kitchen ke dhuen wali jagah par paudhe lag sakte hain?", a: "Paudhe lag sakte hain, lekin kitchen ke outlet ke aas-paas jagah khuli rakhni hoti hai aur garmi aur tel wali hawa ko bardasht karne wale paudhe chune jate hain. Hum outlet ke hisab se layout tay karte hain." },
+      { q: "Do rooftop plants need daily watering?", a: "Most rooftop plants need a timed drip line rather than daily hand watering. The watering plan is agreed before planting, based on the soil depth and the sun on the roof." }
+    ],
+    services: ["rooftop-terrace-gardens", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "factory-staff-canteen-garden", kw: "factory staff canteen garden shade low maintenance Pakistan",
+    title: "Factory Staff Canteen Garden in Pakistan | Free Site Visit",
+    desc: "Shaded canteen garden for factory staff in Pakistan, with hardy low-upkeep planting, dust-tolerant beds and easy watering. Book a Free Site Visit.",
+    badge: "🏭 Staff Canteen", h1a: "Factory Staff Canteen", h1b: "Garden",
+    answer: "A factory staff canteen garden is a shaded, low-upkeep planting and seating area beside the canteen, built with hardy plants that handle dust and heat, and a watering system that needs little daily attention. Shade comes first, then planting that tolerates dust, then benches set out of the way of trucks and loading. The layout and plant list are set at a Free Site Visit, after the sun path and dust routes are seen on site.",
+    lead: "Factory ke staff ka lunch aur chai ka waqt ek chhoti si thandi jagah mein guzray, to kaam ke baad sukoon milta hai. Yahan dekhein ke canteen ka bagheecha kaise shaded, mazboot aur kam dekhbhal wala bane.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Shade before planting", p: ["Staff sit outside at lunch, so shade decides whether the garden is used. We check the sun path across the canteen front at meal times, and place a pergola, a shade tree or a shade sail where it blocks the afternoon sun. Planting goes where the shade falls, so each plant gets the light it needs."] },
+      { h: "Plants for dust and heat", list: ["Dust-tolerant shrubs that can be hosed down without damage", "Hardy trees with a light canopy that does not drop sticky sap", "Ground cover in beds that stops dust rising off bare soil", "Sun-tolerant plants on the open side and shade plants under the trees", "No plants that attract insects near the food counter"] },
+      { h: "Seating and the walking route", p: ["Benches sit on a firm, level base, away from the loading bay and the truck turning route. The path from the canteen door to the benches is paved so it stays clean after rain, and seating is spaced so groups of workers do not block the walkway."] },
+      { h: "Low upkeep by design", p: ["Factory gardens are often looked after between shifts, so the design is kept simple: fewer plant types, larger beds and a single watering zone. A drip or spray line on a timer covers the beds, and the routine for trimming and litter removal is written down before handover."] },
+      { h: "Safety and sightlines", p: ["Planting near the factory gate, the forklift route or the fire exit is kept low or left out. The canteen garden does not block the view of the road, the sign or the exit, and any night lighting is set to show the path without glare."] },
+      { h: "Booking a Free Site Visit", p: ["Send the canteen plan, photos of the outdoor area, your shift times and the lunch-break numbers on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the sun, dust and routes with your team. Cost depends on the shade structure, the planting area, the paving and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "What plants handle factory dust best?", a: "Hardy, dense-leaved shrubs and ground cover handle dust well, and they can be cleaned with a hose. The final list is chosen at the Free Site Visit with the sun and dust levels on site." },
+      { q: "Factory ke canteen ke bahar bagheecha dekhbhal kam kaise rakhein?", a: "Kam paudhon ki qisamein, bade beds aur ek hi watering zone rakhein. Trimming aur safai ka kaam pehle se likh kar diya jata hai, taa ke kisi shift par dekhbhal ka bojh na pare." },
+      { q: "Can the garden be used after dark?", a: "Yes, if there is lighting on the path and benches. We set the lighting for safety and comfort, without glare into the eyes of the people sitting there." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-design", "garden-maintenance"]
+  },
+  {
+    slug: "industrial-estate-boundary-trees", kw: "industrial estate boundary tree belt dust screen Pakistan",
+    title: "Industrial Boundary Tree Belt in Pakistan | Free Site Visit",
+    desc: "Tree belt along an industrial estate boundary in Pakistan to cut dust and noise and keep gates and sightlines clear. Book a Free Site Visit.",
+    badge: "🏗️ Industrial Boundary", h1a: "Industrial Estate", h1b: "Boundary Tree Belt",
+    answer: "An industrial estate boundary tree belt is a line of trees and tall shrubs planted along the outer edge of a plot to catch dust, soften noise and screen the work area, while keeping gates, sightlines and service roads clear. Species are chosen for dust tolerance and a clean canopy, and the belt is set back from walls, drains and overhead lines. The belt is planned at a Free Site Visit, with the boundary, the wind direction and the access routes measured first.",
+    lead: "Industrial estate ki boundary par darakhton ki qatar dhool aur shor kam karti hai aur andar ke kaam ko bahar se chhupati hai. Yahan dekhein ke ye belt kaise lagayi jaye ke gate aur service road khule rahen.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "Start with the boundary and the wind", p: ["A boundary belt works best when it is planted across the prevailing wind, not parallel to it. We note the wind direction on site, the dust sources inside the estate and the neighbours on the other side. The belt is set as a line of trees with a shrub layer, so dust is caught at the height where it travels."] },
+      { h: "Species for dust and noise", list: ["Dense-leaved trees with a clean canopy that cope with dust", "Tall, layered shrubs for the lower two metres", "Evergreen species for year-round cover", "Avoid fruit-drop and sticky-sap species along the road side", "Hardy local species that tolerate heat and poor soil"] },
+      { h: "Spacing and root safety", p: ["Trees are spaced for their mature crown, not their planting size, so the belt does not need cutting back every year. Roots are kept away from boundary walls, drains, pipes and foundations. Where the soil is compacted or contains rubble, a larger planting pit with fresh soil is dug."] },
+      { h: "Keep gates and sightlines clear", p: ["Gates, weighbridges, CCTV and the sign stay visible from the road. Trees are not planted where a lorry turns or where a driver needs to see a junction. Low planting sits near the gate, and taller trees start further back."] },
+      { h: "Watering the first years", p: ["A new belt needs regular water for the first two to three summers. A drip line along the planting row, on a timer, keeps the young trees alive without soaking the access road or the boundary wall."] },
+      { h: "Booking a Free Site Visit", p: ["Send the boundary length, gate positions, overhead line and drain routes, and photos of the wall on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the boundary and agree the belt with your team. Cost depends on the length, the tree size, the planting pits and the watering line, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How fast do boundary trees screen dust?", a: "Screening builds over several seasons. Faster-growing species give early cover, while slower species give the long-term screen. The mix is agreed at the Free Site Visit." },
+      { q: "Industrial boundary par darakhton se deewar ko nuqsan hoga?", a: "Agar darakht deewar se door lagaye jayen aur jadon ki jagah nalon aur buniyad se door rakhi jaye, to nuqsan kam hota hai. Hum deewar aur nalon se doori tay karte hain." },
+      { q: "Do the trees need pruning?", a: "Light pruning keeps the canopy clear of the road and the lines. The routine is set in the maintenance plan, and the trees are spaced so that heavy cutting is rarely needed." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "hotel-pool-deck-planting", kw: "hotel pool deck planting shade banquet poolside Pakistan",
+    title: "Hotel Pool Deck Planting in Pakistan | Free Site Visit",
+    desc: "Poolside planting and shade for a hotel or banquet pool in Pakistan, with drainage, slip-safe paving and low-leaf plants. Book a Free Site Visit.",
+    badge: "🏨 Hotel Pool Deck", h1a: "Hotel Pool Deck", h1b: "Planting & Shade",
+    answer: "Hotel pool deck planting is the shade, greenery and seating around a pool, chosen to drop few leaves into the water, stay clear of the walkway and drain well so the deck does not stay wet. Plants sit back from the pool edge and from the staff sightline, with shade from pergolas or trees planted away from the water. The planting plan is set at a Free Site Visit, after the pool layout, the sun path and the drainage are checked.",
+    lead: "Hotel ke pool ke aas-paas ki hariyali aur chhaon guest ke aaram ko badhati hai. Yahan dekhein ke paudhe aur chhaon kaise lagayen ke pani mein patte na girein aur deck fisle nahi.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Keep leaves out of the water", p: ["Pool water is checked daily, and falling leaves, flowers and seed add to the cleaning and the filter load. Planting is kept back from the pool edge, and species near the water are chosen for low leaf drop. Larger trees go on the far side, so their shade falls on the lounging area rather than the water."] },
+      { h: "Shade for lounging", p: ["Guests want shade by the loungers in the afternoon. Pergolas, shade sails and open-crowned trees are set so the shade moves across the deck during the day. Loungers are placed with the back to the sun, and the shade layout is checked at the time guests use the pool most."] },
+      { h: "Slip-safe deck and drainage", p: ["Wet tiles and spilled soil can be slippery. The deck falls to drains, planters are raised so water does not run into the beds, and the paving is slip-resistant at the pool edge. Drain grates are kept clear of soil and mulch."] },
+      { h: "Planting list for a pool deck", list: ["Low, non-shedding shrubs in planters at the deck edge", "Palms and open-canopy trees away from the pool", "Shade-tolerant ground cover under pergolas", "Scented plants near the lounge, not beside the diving area", "No thorny or sap-dropping species on the deck"] },
+      { h: "Watering and cleaning", p: ["Beds are watered on a separate drip zone, so the deck is not soaked during service hours. Cleaning routines cover leaf removal, bed edges and drain grates, and are agreed with the hotel's housekeeping before handover."] },
+      { h: "Booking a Free Site Visit", p: ["Send the pool and deck plan, photos from the loungers, the drain positions and your event use on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the deck with your team. Cost depends on the planter count, the shade structure, the drainage work and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Which trees are suitable near a hotel pool?", a: "Trees with a light, non-shedding canopy are placed away from the water. We choose the species at the Free Site Visit, based on the pool layout and the leaf drop the hotel can manage." },
+      { q: "Pool ke paas paudhe lagane se pani ganda to nahi hoga?", a: "Agar paudhe pani se door lagaye jayen aur patte kam girne wale chune jayen, to pani saaf rakhna aasan rehta hai. Hum pool ke filter aur drain ki jagah dekh kar planting tay karte hain." },
+      { q: "Can the deck be dressed up for events?", a: "Yes. Planters and shade can be arranged for events, with fixings and drainage checked first. Event lighting and seating are planned at the same visit." }
+    ],
+    services: ["landscape-design", "pergolas-gazebos", "garden-maintenance"]
+  },
+  {
+    slug: "cinema-entrance-planters", kw: "cinema multiplex entrance planters lighting Pakistan",
+    title: "Cinema Entrance Planters in Pakistan | Free Site Visit",
+    desc: "Entrance planters and lighting for a cinema or multiplex in Pakistan that keep the queue, the doors and the drop-off clear. Book a Free Site Visit.",
+    badge: "🎬 Cinema Entrance", h1a: "Cinema Entrance", h1b: "Planters & Lighting",
+    answer: "Cinema entrance planters are containers and low beds placed at a multiplex front to frame the doors without blocking the queue, the ticket counter or the drop-off. Planters are sized and placed to keep the fire route and crowd flow open, and their lighting is set so the frontage looks good after dark. The layout is fixed at a Free Site Visit, after the queue, the door swing and the drop-off are measured.",
+    lead: "Cinema ke entrance par pehli jhalak logon ko andar kheenchti hai. Yahan dekhein ke planters aur raushni kaise lagayein ke queue aur darwaza khule rahen aur frontage raat ko bhi achha lage.",
+    image: "images/projects/indoor-greening.jpg",
+    sections: [
+      { h: "Measure the queue and the door", p: ["A multiplex front fills at show times, so the queue is the first thing to plan for. We measure the space the queue needs at peak, the door swing and the drop-off lane. Planters go only in the space left after the queue and the fire route are set, and never where people wait in line."] },
+      { h: "Fire and crowd routes", p: ["Entrances are kept clear for emergency exit. Planters are low, stable and placed off the exit path, and no planter sits in front of a fire door, an extinguisher or a sign. The planting plan is checked against the building's exit plan before anything is set."] },
+      { h: "Planter style for a cinema", list: ["Large, matching containers in one colour family", "Tall planters at the corners, low ones along the walk", "Clipped hedges or box shapes for a formal look", "Evergreen plants that look good through the year", "Seasonal colour kept to a few pots for easy changes"] },
+      { h: "Lighting the frontage", p: ["Uplights on the planters and soft path lights make the entrance visible after dark. The lighting is weatherproof, the cables are routed out of the walk, and the light is aimed away from the screen and the road to avoid glare for drivers and guests."] },
+      { h: "Watering and cleaning", p: ["Planters are fed by a drip line on a timer, so the entrance does not need hand watering before each show. Leaves and litter are cleared at a set time before opening, and planters are checked weekly for soil level and plant health."] },
+      { h: "Booking a Free Site Visit", p: ["Send the entrance plan, photos of the frontage at peak time, the door positions and your opening hours on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the entrance with your management. Cost depends on the planter number and size, the lighting and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planters affect the queue at a cinema?", a: "They will not, if the queue space is measured at peak time first. Planters are placed beside the queue line and off the walk, and the layout is confirmed at the Free Site Visit." },
+      { q: "Cinema ke samne planter rakhne se fire exit par rukawat to nahi hogi?", a: "Nahi, agar planter exit ke rasta aur fire door se door rakhe jayen. Hum building ke exit plan ke hisab se jagah tay karte hain." },
+      { q: "Can the lighting run on a timer?", a: "Yes. The lighting can run on a timer, with a manual override for events. The control setup is agreed at the visit." }
+    ],
+    services: ["landscape-lighting", "landscape-design", "commercial-society-landscaping"]
+  },
+  {
+    slug: "home-privacy-terrace-screen", kw: "privacy screen plants terrace balcony home Pakistan",
+    title: "Home Terrace Privacy Screen Planting | Free Site Visit",
+    desc: "Privacy screen planting for a home terrace or balcony edge in Pakistan, with sightlines, weight and wind checked first. Book a Free Site Visit.",
+    badge: "🏡 Home Privacy", h1a: "Home Terrace", h1b: "Privacy Screen",
+    answer: "A home terrace privacy screen is a line of tall planters, climbers on a frame or screening shrubs along the terrace edge that blocks views from neighbouring windows and roofs while letting air and light through. Plant choice depends on the sun, the wind and the weight the terrace can take, and the screen stays inside the boundary of your roof. The screen is planned at a Free Site Visit, after the sightlines from neighbouring windows are checked.",
+    lead: "Chhat ya balcony par bethna tab achha lagta hai jab padosi ki nazar na pade. Yahan dekhein ke paudhon ka screen kaise banaye jaye ke hawa, roshni aur chhat ka wazan sab theek rahe.",
+    image: "images/projects/rooftop-terrace.jpg",
+    sections: [
+      { h: "Find the sightlines first", p: ["We stand on the terrace and note where the views come from: neighbouring windows, roofs and the street. The screen is set to block those lines at seated height, not at the top of the wall, so a modest planter in the right spot often does more than a tall one in the wrong place. The sightline check decides the height and length of the screen."] },
+      { h: "Plant options for a terrace", list: ["Tall, slim shrubs in planters for a narrow edge", "Climbers on a steel or timber frame, kept off the plaster", "Bamboo-type screens where the wind is strong", "Evergreen shrubs for year-round cover", "Flowering shrubs placed where they do not drop onto the neighbours"] },
+      { h: "Weight and waterproofing", p: ["Soil and water add weight quickly, so planter sizes and the number of planters are checked against the roof or floor. Planters sit on pads, not directly on the membrane, and drainage holes are kept open. Where the roof's capacity is unclear, a structural check comes first."] },
+      { h: "Wind and light", p: ["A solid screen catches wind and can blow over, so the screen is set open enough to let air through. Plants are chosen for the sun on the terrace, with shade plants on the north side and sun plants on the open edge."] },
+      { h: "Keep the screen inside your roof", p: ["The screen stays inside the boundary of your own roof and does not block a neighbour's light or view. Setting it back also keeps the frame and planters away from the parapet and the drain."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos from your seating spot on the terrace, the screen length you have in mind and the roof or floor plan on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the sightlines and the weight with you. Cost depends on the length, the planters or frame, the plant list and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How tall should a terrace privacy screen be?", a: "The height depends on the view you want to block and the height of the seated eye. We measure the sightlines at the Free Site Visit and set the height to match." },
+      { q: "Balcony par privacy ke liye kaunse paudhe achhe hain?", a: "Patle aur sadabahar jhaadiyan, aur frame par chadhne wali bail jo deewar ko nuqsan na de, achhe rehte hain. Balcony ka wazan aur roshni dekh kar paudhon ki list tay hoti hai." },
+      { q: "Will the screen damage the roof waterproofing?", a: "It will not if planters sit on pads, the frame is fixed at approved points and drainage is kept open. We check these details before anything is fixed." }
     ],
     services: ["rooftop-terrace-gardens", "vertical-gardens", "landscape-design"]
+  },
+  {
+    slug: "home-lawn-drainage-fix", kw: "home lawn waterlogging after rain drainage fix regrading Pakistan",
+    title: "Home Lawn Drainage Fix for Waterlogging | Free Site Visit",
+    desc: "Fixing a home lawn that waterlogs after rain in Pakistan with regrading, drain lines and soil work. Book a Free Site Visit to find the cause first.",
+    badge: "💧 Lawn Drainage", h1a: "Home Lawn", h1b: "Drainage Fix",
+    answer: "A home lawn that waterlogs after rain is fixed by finding where the water sits and why, then regrading the ground so it falls away from the house, adding drain lines where the fall is not enough, and rebuilding the soil so it drains and holds grass. The cause is found on site first, because a low corner, a compacted path or a blocked outlet each need a different fix. The fix is planned at a Free Site Visit, after the water path is traced on a wet day.",
+    lead: "Barish ke baad lawn mein pani khada rahe to ghas kharab hoti hai aur ghar ke qareeb nami rehti hai. Yahan dekhein ke pani kahan jama hota hai, kyun hota hai aur kaise theek kiya jata hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Find where the water sits", p: ["Waterlogging is usually in a low corner, a flat stretch or where the soil is packed hard. We walk the lawn after rain, mark the wet spots and trace the path the water takes. Knowing the path tells us whether the lawn needs regrading, a drain, better soil or all three."] },
+      { h: "Regrading for a fall", p: ["Lawns are shaped with a gentle fall away from the house, so water runs off rather than sitting. Regrading moves soil from high spots to low ones and is done before any new grass goes down. The lawn is firmed and levelled again after the work."] },
+      { h: "Drain lines and outlets", list: ["A surface channel along a low edge where the water runs in", "A gravel-and-pipe drain where the soil stays wet", "Outlets kept clear of soil, leaves and rubble", "Drain lines routed away from the foundation and the septic area", "Covers or grates where people walk"] },
+      { h: "Soil that drains and holds grass", p: ["Compacted soil and builder's rubble hold water and starve roots. The top layer is loosened and mixed with sweet soil and compost, so water moves through and grass roots can grow. Where the ground is heavy clay, the topsoil depth is increased before turf or seed goes in."] },
+      { h: "After the fix", p: ["Water the new lawn lightly and often for the first weeks, then deeply and less often. Check the wet spots after the next heavy rain and note any that remain. Aeration once a year keeps the soil open."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the wet areas taken after rain, your house plan and the place where the water leaves the plot, on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to trace the water with you on site. Cost depends on the amount of regrading, the drain length, the soil work and the lawn area, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Why does my lawn stay wet for days after rain?", a: "Usually the ground is flat or hollow, or the soil is compacted so water cannot drain. The Free Site Visit finds which of these applies before any work is recommended." },
+      { q: "Barish ke baad lawn kab tak geela rehta hai, aur ye kab theek hota hai?", a: "Agar pani do din se zyada khada rahe to mitti aur fall dono dekhne chahiye. Kaam ka waqt is par nirbhar karta hai ke fall aur drain kitna chahiye, jo visit par tay hota hai." },
+      { q: "Can the fix be done without re-laying the whole lawn?", a: "Often yes, when the problem is a low corner or a compacted strip. Only the affected area is regraded and re-sown or re-turfed. The visit shows how much of the lawn is involved." }
+    ],
+    services: ["lawn-grass-installation", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "home-utility-area-screening", kw: "screening planting water tank meter service yard home Pakistan",
+    title: "Home Utility Area Screening Planting | Free Site Visit",
+    desc: "Screening planting for water tanks, meters and service yards at a home in Pakistan, with access kept clear. Book a Free Site Visit for a plan.",
+    badge: "🏠 Utility Screen", h1a: "Utility Area", h1b: "Screening",
+    answer: "Utility area screening at a home is planting and simple screens that hide water tanks, meters, the generator and bins from the street and the garden, while keeping access for meter reading, tank cleaning and repairs clear. Plants stay back from the tank, the meter box and the pump, and the screen is kept low where a technician or meter reader needs to see the box. The screen is placed at a Free Site Visit, after the access points are marked.",
+    lead: "Ghar ki service area mein tank, meter aur generator aksar nazar mein aate hain. Yahan dekhein ke inhein kaise chupaya jaye ke mistri aur meter reader ka rasta bhi khula rahe.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Mark the access points first", p: ["Meter readers, the tank cleaner, the pump technician and the generator service all need access. We mark those points first and keep a clear route and working width at each. The screen is placed only in the space left after access is set."] },
+      { h: "Planting around tanks and pumps", list: ["Planting at least one metre back from a tank wall, so roots and leaves do not reach the lid or pipes", "No deep-rooted trees near drains, tanks or the septic line", "Low shrubs in front of meter boxes that can still be opened easily", "Climbing screens on a frame, kept off the wall", "Evergreen plants that hide bins all year"] },
+      { h: "Screen style and height", p: ["A screen can be a hedge, a planter line or a timber or metal frame with climbers. The height is set to hide the object from the street and the main garden, but low enough that the person working on it can see the controls. Screens are not placed in a way that traps heat around a generator or pump."] },
+      { h: "Ventilation and heat", p: ["Generators and pumps need airflow, so the screen is open at the top or at the sides. Planting that sits too close blocks the air and can cause overheating, so a gap is left around any machine that gets hot."] },
+      { h: "Watering and upkeep", p: ["Screen plants are watered on a simple drip zone, which keeps wet soil away from the meter box and the pump. The screen is trimmed to keep the access points clear for the utility and the technician."] },
+      { h: "Booking a Free Site Visit", p: ["Send photos of the tank, meter, pump and bin area, the access routes and the height you need to hide on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to mark the access and agree the screen with you. Cost depends on the length of the screen, the frame, the planting and the watering setup, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can planters be placed around a water tank?", a: "Yes, if they are kept back from the tank wall, the lid and the pipes, and the tank can still be opened and cleaned. The distance is marked at the Free Site Visit." },
+      { q: "Meter aur tank tak rasta khula kaise rakhein?", a: "Har access point ke saath chaudi jagah chhod kar screen lagayi jati hai aur paudhe us jagah se door rakhe jate hain. Ye nishan visit par lagaye jate hain." },
+      { q: "Does the screen trap generator heat?", a: "It can, if planted too close. The screen is set open at the top or the sides so the generator has airflow, and planting is kept a safe distance from the machine." }
+    ],
+    services: ["landscape-design", "garden-maintenance", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "railway-station-platform-planters", kw: "railway station platform planters walkway shade Pakistan",
+    title: "Railway Station Platform Planters | Free Site Visit",
+    desc: "Platform-edge planters and shade for a railway station in Pakistan that keep the walkway, signage and emergency access clear. Book a Free Site Visit.",
+    badge: "🚆 Station Planters", h1a: "Railway Station", h1b: "Platform Planters",
+    answer: "Railway station platform planters are low, stable planters and shade planting placed along the platform edge and the waiting shelter, set so the walkway, signage, emergency access and passengers' line of sight stay clear. Planters sit back from the platform edge and the track safety zone, and plant choice favours heat and dust tolerance. The layout is confirmed at a Free Site Visit, once the safety zone, the walking route and the operator's rules are known.",
+    lead: "Station ke platform par garmi aur dhool mein musafir intezaar karte hain. Yahan dekhein ke planters aur chhaon kaise lagayein ke rasta, signboard aur emergency ka raasta khula rahe.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Keep the track safety zone clear", p: ["Platform edges have a safety zone that must stay clear of fixed objects and anything that could fall toward the track. Planters are set back from the edge, kept low and heavy enough not to tip, and no tall planter stands at the edge. The operator's rules for the platform are checked before any planter is placed."] },
+      { h: "Walkway and passenger flow", p: ["Passengers move in peaks at arrival and departure times. The walkway width is kept clear at the busiest point, and planters sit at the sides and inside the waiting shelter rather than along the walking line. Seating and planters are spaced so queues do not spill onto the track edge."] },
+      { h: "Signage and sightlines", list: ["Platform name boards and the timetable stay visible from the walkway", "Staff and guards keep a clear view along the platform", "No planting over emergency call points or fire points", "Low planting in front of waiting-area signs", "Night lighting that does not blind the train driver"] },
+      { h: "Shade and plant choice", p: ["A platform gets full sun, so shade comes from a canopy or pergola, and planting is chosen for heat, dust and low water need. Hardy shrubs and grasses suit the dry edges, and planters are sized so the soil stays cool and moist in summer."] },
+      { h: "Watering and cleaning", p: ["Planters use a drip line on a timer, so staff do not carry water onto a busy platform. Leaves and litter are cleared before the morning peak, and planters are checked weekly for soil level and damage."] },
+      { h: "Booking a Free Site Visit", p: ["Send the platform plan, the safety zone marked by the operator, photos of the waiting area and the peak times on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the platform with the station team. Cost depends on the planter count and size, the shade structure, the watering line and any access work, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can planters be placed at the edge of a railway platform?", a: "Not inside the safety zone. Planters are set back from the edge and kept low and stable. The operator's rules decide the exact distance, and this is confirmed at the Free Site Visit." },
+      { q: "Station par planters se musafiron ka rasta to nahi ruke ga?", a: "Agar planters kinaray se door aur waiting area ke bahar rakhe jayen, to rasta khula rehta hai. Hum peak waqt ke hisab se jagah tay karte hain." },
+      { q: "Which plants cope with heat and dust on a platform?", a: "Hardy shrubs and grasses that tolerate heat and dust are chosen. The final list depends on the platform's sun and the watering that can be given." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "diplomatic-residence-garden", kw: "secure residence garden boundary wall guard post CCTV Pakistan",
+    title: "Secure Residence Garden Design | Free Site Visit",
+    desc: "Secure garden design for a residence in Pakistan with a boundary wall and guard post, keeping sightlines, CCTV and access routes clear. Book a Free Site Visit.",
+    badge: "🛡️ Secure Residence", h1a: "Secure Residence", h1b: "Garden Design",
+    answer: "A secure residence garden is designed inside a walled boundary with a guard post and camera coverage, where planting and features are chosen so the guard's sightlines, the CCTV view and vehicle and emergency routes stay clear. Tall planting is kept off the wall line, low planting sits near the gate and guard post, and every cable route is planned before planting. The design is agreed at a Free Site Visit, after the security requirements and sightlines are walked on site.",
+    lead: "Jahan boundary wall, guard post aur CCTV hon, wahan bhi garden sundar aur mehfooz ho sakta hai. Yahan dekhein ke planting aur raasta kaise tay kiya jaye ke nazar aur rasta na ruke.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Start with the security brief", p: ["The garden starts from the security team's brief: the guard post position, camera points, gate arrangement and any rules the household follows. We do not guess these. The layout is built around the brief, and any change to the security plan is agreed before planting."] },
+      { h: "Sightlines along the wall", p: ["Guards and cameras need to see along the boundary wall and the gate. Tall trees and dense shrubs are kept well back from the wall line, and the wall stays visible for a clear distance. Planting that would hide a camera or give cover close to the wall is not used."] },
+      { h: "Planting plan for a guarded home", list: ["Low, clipped planting near the gate and guard post", "Evergreen screening set back from the wall", "Hardy ground cover to stop soil and dust falling onto paths", "No climbers that help someone reach the top of the wall", "Thorny plants placed with care, away from walkways"] },
+      { h: "Cables, lights and drains", p: ["Camera cables, lighting cables and irrigation pipes are routed before planting, so trenches are not dug through roots later. Drains are kept open at the wall line, and lighting is set to show the wall and gate without glare on the guard post."] },
+      { h: "Access and emergency routes", p: ["Vehicles, the gate and the emergency route are kept clear. The planting plan leaves a working width for vehicles, and surfaces are firm after rain so the gate and path do not sink."] },
+      { h: "Booking a Free Site Visit", p: ["Share the boundary plan, guard post position, gate layout and camera plan with us on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the boundary with your security team. Cost depends on the wall length, the planting, the cable routing, the lighting and the watering, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will trees block the view from a guard post?", a: "They will not if they are planted back from the wall and the sightline is measured at the Free Site Visit. Canopies are kept high and open where the view matters." },
+      { q: "Boundary ke saath paudhe lagane se CCTV ka view to nahi rukega?", a: "Agar paudhe deewar se door aur sahi unchai par lagaye jayen, to CCTV ka view khula rehta hai. Hum camera ke points ke hisab se planting tay karte hain." },
+      { q: "Are cables routed before planting?", a: "Yes. Cable and pipe routes are set first, so planting and any later digging do not damage them. The route is marked on the plan at the visit." }
+    ],
+    services: ["landscape-design", "landscape-lighting", "villa-farmhouse-landscaping"]
   },
 ];
