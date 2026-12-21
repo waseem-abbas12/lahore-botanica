@@ -143,17 +143,24 @@
 2026-12-20 FAQ /services/commercial-society-landscaping: "What should a society committee approve before work starts?" (plan, phasing, approval points)
 2026-12-20 FAQ /garden-maintenance-lahore: "Can you maintain a garden you did not design?" (site review and routine before handover)
 2026-12-20 QUEUE added 11 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-21 NEW /restaurant-rooftop-garden
+2026-12-21 NEW /factory-staff-canteen-garden
+2026-12-21 NEW /industrial-estate-boundary-trees
+2026-12-21 NEW /hotel-pool-deck-planting
+2026-12-21 NEW /cinema-entrance-planters
+2026-12-21 NEW /home-privacy-terrace-screen
+2026-12-21 NEW /home-lawn-drainage-fix
+2026-12-21 NEW /home-utility-area-screening
+2026-12-21 NEW /railway-station-platform-planters
+2026-12-21 NEW /diplomatic-residence-garden
+2026-12-21 SKIP 20 NEW PAGE items (near-duplicate of existing pages: hospital, school, clinic, university, indoor office, museum, mosque, gym, warehouse, home front lawn, showroom, driveway, salon, vet, yoga, court, guest house, hospital parking)
+2026-12-21 IMPROVE /islamabad: title now "Landscaping Company in Islamabad | Villas, Lawns | Free Site Visit"
+2026-12-21 IMPROVE /landscaping-price-pakistan: meta description adds soil work and rooftop waterproofing as cost factors, ends with Free Site Visit (no figures)
+2026-12-21 QUEUE added 30 distinct NEW PAGE topics (open NEW count back to 30)
 
-2026-12-20 NEW /hospital-entrance-planters | sector | https://www.thelivinggarden.online/hospital-entrance-planters
-2026-12-20 NEW /restaurant-rooftop-garden | sector | https://www.thelivinggarden.online/restaurant-rooftop-garden
-2026-12-20 NEW /factory-staff-canteen-garden | sector | https://www.thelivinggarden.online/factory-staff-canteen-garden
-2026-12-20 NEW /home-privacy-terrace-screen | sector | https://www.thelivinggarden.online/home-privacy-terrace-screen
-2026-12-20 NEW /court-building-forecourt-planting | sector | https://www.thelivinggarden.online/court-building-forecourt-planting
-2026-12-20 NEW /home-utility-area-screening | sector | https://www.thelivinggarden.online/home-utility-area-screening
-2026-12-20 IMPROVE /sprinkler-system-price-pakistan | all Pakistan | https://www.thelivinggarden.online/sprinkler-system-price-pakistan (answer-first lead, 3rd FAQ pop-up vs drip)
-2026-12-20 IMPROVE /landscaping-price-pakistan | all Pakistan | https://www.thelivinggarden.online/landscaping-price-pakistan (wording fix, Free Site Visit CTA)
+2026-12-20 IMPROVE /sprinkler-system-price-pakistan | all Pakistan | https://www.thelivinggarden.online/sprinkler-system-price-pakistan (answer-first lead, third FAQ pop-up vs drip)
+2026-12-20 IMPROVE /landscaping-price-pakistan | all Pakistan | https://www.thelivinggarden.online/landscaping-price-pakistan (wording fix, Free Site Visit CTA; meta description left as on main)
 2026-12-20 IMPROVE /lawn-grass-price-pakistan | all Pakistan | https://www.thelivinggarden.online/lawn-grass-price-pakistan (new section: what to confirm in a grass quote)
 2026-12-20 IMPROVE /garden-maintenance-islamabad | Islamabad | https://www.thelivinggarden.online/garden-maintenance-islamabad (answer-first lead)
 2026-12-20 IMPROVE /vertical-gardens-lahore | Lahore | https://www.thelivinggarden.online/vertical-gardens-lahore (answer-first lead with wall orientation)
-2026-12-20 QUEUE 6 distinct NEW PAGE topics added (open NEW count back to 30)
-2026-12-20 COUNTS segment tags start today: new sector 6 (Lahore 0, Islamabad 0, other city 0, all Pakistan 0); improved all Pakistan 3, Lahore 1, Islamabad 1; log NEW total 87
+2026-12-20 WITHDRAWN /hospital-entrance-planters, /court-building-forecourt-planting: near-duplicates of existing hospital and court pages, not published. Restaurant, factory, home privacy and utility pages were already published on main.
