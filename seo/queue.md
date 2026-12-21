@@ -108,35 +108,42 @@
 - [x] NEW PAGE /home-utility-area-screening: screening planting for water tanks, meters and service yards at a home
 - [x] NEW PAGE /diplomatic-residence-garden: secure garden design for a residence with a boundary wall and guard post
 - [ ] NEW PAGE /car-wash-forecourt-drainage: forecourt planting and drainage that keeps water off the wash bays
-- [ ] NEW PAGE /data-centre-perimeter-screening: perimeter screen planting for a data centre, with access and fire lanes kept clear
+- [x] NEW PAGE /data-centre-perimeter-screening: perimeter screen planting for a data centre, with access and fire lanes kept clear
 - [ ] NEW PAGE /airport-forecourt-planting: forecourt and approach planting for an airport terminal, clear of kerbs and taxi bays
-- [ ] NEW PAGE /apartment-tower-podium-garden: podium garden above a parking level, with load, drainage and shade checked first
+- [x] NEW PAGE /apartment-tower-podium-garden: podium garden above a parking level, with load, drainage and shade checked first SKIPPED 2026-12-21, near-duplicate of /apartment-building-common-areas (podium, entrance and rooftop greenery)
 - [ ] NEW PAGE /boundary-wall-climbers-home: climbers on a home boundary wall, with supports that protect the plaster
 - [ ] NEW PAGE /fire-station-forecourt-planting: forecourt planting that keeps the appliance bay and hose route clear
 - [ ] NEW PAGE /it-park-campus-lawn: lawn and breakout planting for an IT park, with shaded seating between office blocks
 - [ ] NEW PAGE /pet-boarding-kennel-lawn: hardy lawn and drainage for a pet boarding kennel run that is easy to clean
 - [ ] NEW PAGE /equestrian-stable-garden: stable-yard planting and arena-edge trees for an equestrian stable
 - [ ] NEW PAGE /church-compound-garden: shaded compound garden for a church or chapel with a quiet walk and seating
-- [ ] NEW PAGE /elderly-care-home-garden: level paths, handrails and fragrant planting for an elderly-care home
+- [x] NEW PAGE /elderly-care-home-garden: level paths, handrails and fragrant planting for an elderly-care home
 - [ ] NEW PAGE /accessible-garden-wheelchair-paths: wheelchair-friendly paths and raised beds for a home or clinic garden
 - [ ] NEW PAGE /narrow-side-passage-garden-home: planting for a narrow side passage at a house, with the service route kept clear
 - [ ] NEW PAGE /stadium-perimeter-planting: perimeter trees and planting for a stadium, with crowd and emergency routes clear
-- [ ] NEW PAGE /solar-farm-ground-cover: low ground cover and access lanes around a solar farm, with dust control
+- [x] NEW PAGE /solar-farm-ground-cover: low ground cover and access lanes around a solar farm, with dust control
 - [ ] NEW PAGE /hotel-spa-courtyard-garden: quiet courtyard planting and a water sound for a hotel spa
 - [ ] NEW PAGE /lakeside-house-garden-planting: planting for a house on a lake edge, with wind and damp soil considered
 - [ ] NEW PAGE /motel-roadside-garden: roadside frontage planting and parking edge for a motel
 - [ ] NEW PAGE /conference-centre-forecourt-planting: forecourt planting for an exhibition or conference centre, clear of coach bays
 - [ ] NEW PAGE /highway-rest-area-shade-trees: shade trees and seating planting for a highway rest area
 - [ ] NEW PAGE /toll-plaza-greening: low planting and shade for a toll plaza, with lanes and sightlines clear
-- [ ] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
+- [x] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
 - [ ] NEW PAGE /riverbank-erosion-planting-home: deep-rooted planting to slow erosion on a riverside property
 - [ ] NEW PAGE /basement-light-well-garden: small garden in a house basement light well, with drainage and light checked
-- [ ] NEW PAGE /sewage-treatment-plant-screen: screening planting for a treatment plant, with access and odour in mind
+- [x] NEW PAGE /sewage-treatment-plant-screen: screening planting for a treatment plant, with access and odour in mind
 - [ ] NEW PAGE /dhaba-roadside-shade-trees: shade trees and parking-edge planting for a roadside dhaba
 - [ ] NEW PAGE /terrace-solar-panel-planting: low planting beside and under solar panel rows on a roof
-- [ ] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
+- [x] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
 - [ ] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
 - [ ] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
+- [ ] NEW PAGE /stone-quarry-rehabilitation-planting: replanting a quarry edge with hardy native cover and soil stabilisation
+- [ ] NEW PAGE /brick-kiln-chimney-screen: screen planting for a brick kiln yard, with chimney, stacking and truck routes kept clear
+- [ ] NEW PAGE /dairy-farm-cattle-shade: shade trees and fodder-safe planting for a dairy farm, with feeding and milking lanes clear
+- [ ] NEW PAGE /rice-mill-yard-trees: shade trees and dust buffer for a rice mill yard, with loading bays and weighbridge clear
+- [ ] NEW PAGE /police-training-ground-trees: shade and boundary trees for a police training ground, with drill and firing lanes clear
+- [ ] NEW PAGE /school-bus-depot-screen: screen planting and shade for a school bus depot, with bus turning and parking kept clear
+- [ ] NEW PAGE /airport-cargo-yard-screen: boundary screen and dust control for an airport cargo yard, with apron and access routes clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text

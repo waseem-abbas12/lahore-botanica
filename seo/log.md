@@ -157,3 +157,17 @@
 2026-12-21 IMPROVE /islamabad: title now "Landscaping Company in Islamabad | Villas, Lawns | Free Site Visit"
 2026-12-21 IMPROVE /landscaping-price-pakistan: meta description adds soil work and rooftop waterproofing as cost factors, ends with Free Site Visit (no figures)
 2026-12-21 QUEUE added 30 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-21 NEW /data-centre-perimeter-screening [all Pakistan, sector: industrial]
+2026-12-21 NEW /elderly-care-home-garden [all Pakistan, sector: care home]
+2026-12-21 NEW /solar-farm-ground-cover [all Pakistan, sector: industrial]
+2026-12-21 NEW /poultry-farm-shelterbelt [all Pakistan, sector: farm]
+2026-12-21 NEW /sewage-treatment-plant-screen [all Pakistan, sector: public utility]
+2026-12-21 NEW /workshop-yard-screen [all Pakistan, sector: commercial]
+2026-12-21 IMPROVE /services/commercial-society-landscaping [all Pakistan, sector: commercial]: answer-first intro sentence (no figures, no title/desc change)
+2026-12-21 IMPROVE /garden-maintenance-lahore [Lahore]: English short-answer section added before the calendar
+2026-12-21 IMPROVE /shopping-street-planters [all Pakistan, sector: commercial]: FAQ on footpath permission
+2026-12-21 IMPROVE /roundabout-planting-scheme [all Pakistan, sector: public]: FAQ on road authority approval
+2026-12-21 IMPROVE /small-office-frontage-planters [all Pakistan, sector: commercial]: FAQ on serving clients outside Lahore
+2026-12-21 SKIP /apartment-tower-podium-garden (near-duplicate of /apartment-building-common-areas)
+2026-12-21 QUEUE added 7 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-21 COUNTS (second run today): Lahore 1 (IMPROVE 1), Islamabad 0, other city 0, all Pakistan 10 (NEW 6, IMPROVE 4). Earlier today's run is untagged.
