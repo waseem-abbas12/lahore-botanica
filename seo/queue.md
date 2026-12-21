@@ -1,3 +1,8 @@
+- [x] IMPROVE /islamabad: align title and intro with "landscaping company in islamabad" (GSC 28d: 362 impr, pos 7.0, 1 click); no Islamabad office claim (not confirmed)
+- [x] IMPROVE /landscaping-price-pakistan: meta description leads with cost factors and "Free Site Visit" (697 impr, pos 5.5, 1 click, CTR 0.14%); no figures
+- [ ] IMPROVE /blog/landscaping-cost-pakistan: title and meta to match cost-factor intent (189 impr, pos 8.7, 0 clicks); no figures
+- [ ] IMPROVE /blog/plants-for-heat-and-smog-pakistan: title and meta CTR rewrite, answer-first intro (26 impr, pos 6.3, 0 clicks)
+- [ ] IMPROVE homepage /: brand-query snippet for "the living garden" and "live garden" (17 impr, pos 13.5, 2 clicks); keep design, no new claims
 - [x] NEW PAGE /bank-branch-landscaping: entrance planters that keep signage and security sightlines clear
 - [x] NEW PAGE /marriage-hall-marquee-lawn: event lawn wear, recovery and lighting
 - [x] NEW PAGE /petrol-station-landscaping: safe low planting and clear vehicle sightlines
@@ -71,43 +76,73 @@
 - [x] NEW PAGE /children-play-lawn-home: safe lawn and play zone for a home with children
 - [x] NEW PAGE /plaza-tree-pits-planting: tree pits and planting edges inside a paved plaza
 - [x] NEW PAGE /small-office-frontage-planters: planters for a small office frontage with steps and a narrow entrance
-- [ ] NEW PAGE /hospital-entrance-planters: entrance planters for a hospital that keep ambulance and patient routes clear
-- [ ] NEW PAGE /school-assembly-lawn: hardwearing lawn and shade for a school assembly ground
+- [x] NEW PAGE /hospital-entrance-planters: SKIPPED 2026-12-21, near-duplicate of /hospital-landscaping-pakistan
+- [x] NEW PAGE /school-assembly-lawn: SKIPPED 2026-12-21, near-duplicate of /school-landscaping-pakistan
 - [x] NEW PAGE /hotel-porte-cochere-planting: planting for a hotel drop-off canopy that keeps car doors and guest paths clear
-- [ ] NEW PAGE /dental-clinic-frontage: small frontage and waiting-area planting for a dental clinic
-- [ ] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
-- [ ] NEW PAGE /university-campus-courtyard: shaded courtyard and benches between teaching blocks on a campus
-- [ ] NEW PAGE /factory-staff-canteen-garden: shaded canteen garden for factory staff with low-upkeep planting
-- [ ] NEW PAGE /industrial-estate-boundary-trees: tree belt along an industrial estate boundary for dust and sightlines
-- [ ] NEW PAGE /office-lobby-indoor-plants: indoor plants for a corporate lobby, with light levels and a watering plan
-- [ ] NEW PAGE /museum-forecourt-planting: forecourt planting for a public museum or library, clear of the entrance
+- [x] NEW PAGE /dental-clinic-frontage: SKIPPED 2026-12-21, near-duplicate of /clinic-small-frontage-garden
+- [x] NEW PAGE /restaurant-rooftop-garden: rooftop planting and seating for a restaurant, with a load check first
+- [x] NEW PAGE /university-campus-courtyard: SKIPPED 2026-12-21, near-duplicate of /university-campus-landscaping-pakistan
+- [x] NEW PAGE /factory-staff-canteen-garden: shaded canteen garden for factory staff with low-upkeep planting
+- [x] NEW PAGE /industrial-estate-boundary-trees: tree belt along an industrial estate boundary for dust and sightlines
+- [x] NEW PAGE /office-lobby-indoor-plants: SKIPPED 2026-12-21, near-duplicate of /indoor-office-plant-care
+- [x] NEW PAGE /museum-forecourt-planting: SKIPPED 2026-12-21, near-duplicate of /museum-library-grounds
+- [x] NEW PAGE /mosque-courtyard-garden: SKIPPED 2026-12-21, near-duplicate of /mosque-landscaping-pakistan
+- [x] NEW PAGE /hotel-pool-deck-planting: poolside planting and shade for a hotel or banquet pool
+- [x] NEW PAGE /gym-fitness-centre-garden: SKIPPED 2026-12-21, near-duplicate of /gym-outdoor-training-zone
+- [x] NEW PAGE /library-reading-garden: SKIPPED 2026-12-21, near-duplicate of /museum-library-grounds
+- [x] NEW PAGE /warehouse-boundary-planting: SKIPPED 2026-12-21, near-duplicate of /industrial-estate-boundary-trees
+- [x] NEW PAGE /home-small-front-lawn: SKIPPED 2026-12-21, near-duplicate of /house-front-garden-small-plot
+- [x] NEW PAGE /cinema-entrance-planters: entrance planters and lighting for a cinema or multiplex
+- [x] NEW PAGE /showroom-frontage-planting: SKIPPED 2026-12-21, near-duplicate of /car-showroom-frontage-greenery
+- [x] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
+- [x] NEW PAGE /bungalow-driveway-planting: SKIPPED 2026-12-21, near-duplicate of /bungalow-driveway-greenery
+- [x] NEW PAGE /school-main-gate-frontage: SKIPPED 2026-12-21, near-duplicate of /school-landscaping-pakistan
+- [x] NEW PAGE /beauty-salon-entrance-planters: SKIPPED 2026-12-21, near-duplicate of /small-office-frontage-planters
+- [x] NEW PAGE /vet-clinic-garden-entrance: SKIPPED 2026-12-21, near-duplicate of /clinic-small-frontage-garden
+- [x] NEW PAGE /yoga-studio-rooftop-garden: SKIPPED 2026-12-21, near-duplicate of /coworking-space-terrace-garden
+- [x] NEW PAGE /court-building-forecourt-planting: SKIPPED 2026-12-21, near-duplicate of /government-office-grounds
+- [x] NEW PAGE /railway-station-platform-planters: platform-edge planters and shade that keep the walkway and signage clear
+- [x] NEW PAGE /guest-house-front-garden: SKIPPED 2026-12-21, near-duplicate of /guest-house-garden
+- [x] NEW PAGE /home-lawn-drainage-fix: fixing a home lawn that waterlogs after rain, with regrading and drain lines
+- [x] NEW PAGE /hospital-staff-parking-screen: SKIPPED 2026-12-21, near-duplicate of /hospital-landscaping-pakistan
+- [x] NEW PAGE /home-utility-area-screening: screening planting for water tanks, meters and service yards at a home
+- [x] NEW PAGE /diplomatic-residence-garden: secure garden design for a residence with a boundary wall and guard post
 - [ ] NEW PAGE /rooftop-solar-panel-garden: planting, shade and walkways around rooftop solar panels, with cleaning access
 - [ ] NEW PAGE /multi-storey-car-park-roof-garden: roof garden on a parking deck, with load, waterproofing and drainage
 - [ ] NEW PAGE /rainwater-harvesting-garden: watering the garden from roof rainwater, with gutters, first-flush filter and storage
 - [ ] NEW PAGE /office-park-walkway-planting: walkway planting in an office park, with seating, lighting and edge care
 - [ ] NEW PAGE /car-wash-forecourt-planting: planters and beds that survive hosing, soap run-off and heavy use
 - [ ] NEW PAGE /hillside-embankment-planting: slope and embankment planting for steep plots, with erosion control and drainage
-- [ ] NEW PAGE /mosque-courtyard-garden: shaded courtyard and ablution-area drainage for a mosque
-- [ ] NEW PAGE /hotel-pool-deck-planting: poolside planting and shade for a hotel or banquet pool
-- [ ] NEW PAGE /gym-fitness-centre-garden: outdoor garden and entrance planting for a gym or sports club
-- [ ] NEW PAGE /library-reading-garden: quiet reading garden with shade and seating for a library
-- [ ] NEW PAGE /warehouse-boundary-planting: boundary tree belt and office frontage for a warehouse
-- [ ] NEW PAGE /home-small-front-lawn: small front lawn and edging for a house with a narrow plot
-- [ ] NEW PAGE /cinema-entrance-planters: entrance planters and lighting for a cinema or multiplex
-- [ ] NEW PAGE /showroom-frontage-planting: showroom frontage planting that keeps vehicle displays visible
-- [ ] NEW PAGE /home-privacy-terrace-screen: privacy screen planting for a home terrace or balcony edge
-- [ ] NEW PAGE /bungalow-driveway-planting: driveway edge planting for a bungalow that keeps the gate view clear
-- [ ] NEW PAGE /school-main-gate-frontage: school main gate planting and drop-off zone that keeps gate sightlines clear
-- [ ] NEW PAGE /beauty-salon-entrance-planters: entrance planters and small waiting-area greenery for a salon or spa
-- [ ] NEW PAGE /vet-clinic-garden-entrance: entrance planting and a safe, shaded waiting garden for a veterinary clinic
-- [ ] NEW PAGE /yoga-studio-rooftop-garden: rooftop planting, wind screening and a quiet seating area for a studio
-- [ ] NEW PAGE /court-building-forecourt-planting: forecourt planting for a court building that keeps security lines and access clear
-- [ ] NEW PAGE /railway-station-platform-planters: platform-edge planters and shade that keep the walkway and signage clear
-- [ ] NEW PAGE /guest-house-front-garden: small front garden and entrance planting for a guest house with parking
-- [ ] NEW PAGE /home-lawn-drainage-fix: fixing a home lawn that waterlogs after rain, with regrading and drain lines
-- [ ] NEW PAGE /hospital-staff-parking-screen: tree and shrub screen for a hospital staff parking area and its boundary
-- [ ] NEW PAGE /home-utility-area-screening: screening planting for water tanks, meters and service yards at a home
-- [ ] NEW PAGE /diplomatic-residence-garden: secure garden design for a residence with a boundary wall and guard post
+- [ ] NEW PAGE /car-wash-forecourt-drainage: forecourt planting and drainage that keeps water off the wash bays
+- [ ] NEW PAGE /data-centre-perimeter-screening: perimeter screen planting for a data centre, with access and fire lanes kept clear
+- [ ] NEW PAGE /airport-forecourt-planting: forecourt and approach planting for an airport terminal, clear of kerbs and taxi bays
+- [ ] NEW PAGE /apartment-tower-podium-garden: podium garden above a parking level, with load, drainage and shade checked first
+- [ ] NEW PAGE /boundary-wall-climbers-home: climbers on a home boundary wall, with supports that protect the plaster
+- [ ] NEW PAGE /fire-station-forecourt-planting: forecourt planting that keeps the appliance bay and hose route clear
+- [ ] NEW PAGE /it-park-campus-lawn: lawn and breakout planting for an IT park, with shaded seating between office blocks
+- [ ] NEW PAGE /pet-boarding-kennel-lawn: hardy lawn and drainage for a pet boarding kennel run that is easy to clean
+- [ ] NEW PAGE /equestrian-stable-garden: stable-yard planting and arena-edge trees for an equestrian stable
+- [ ] NEW PAGE /church-compound-garden: shaded compound garden for a church or chapel with a quiet walk and seating
+- [ ] NEW PAGE /elderly-care-home-garden: level paths, handrails and fragrant planting for an elderly-care home
+- [ ] NEW PAGE /accessible-garden-wheelchair-paths: wheelchair-friendly paths and raised beds for a home or clinic garden
+- [ ] NEW PAGE /narrow-side-passage-garden-home: planting for a narrow side passage at a house, with the service route kept clear
+- [ ] NEW PAGE /stadium-perimeter-planting: perimeter trees and planting for a stadium, with crowd and emergency routes clear
+- [ ] NEW PAGE /solar-farm-ground-cover: low ground cover and access lanes around a solar farm, with dust control
+- [ ] NEW PAGE /hotel-spa-courtyard-garden: quiet courtyard planting and a water sound for a hotel spa
+- [ ] NEW PAGE /lakeside-house-garden-planting: planting for a house on a lake edge, with wind and damp soil considered
+- [ ] NEW PAGE /motel-roadside-garden: roadside frontage planting and parking edge for a motel
+- [ ] NEW PAGE /conference-centre-forecourt-planting: forecourt planting for an exhibition or conference centre, clear of coach bays
+- [ ] NEW PAGE /highway-rest-area-shade-trees: shade trees and seating planting for a highway rest area
+- [ ] NEW PAGE /toll-plaza-greening: low planting and shade for a toll plaza, with lanes and sightlines clear
+- [ ] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
+- [ ] NEW PAGE /riverbank-erosion-planting-home: deep-rooted planting to slow erosion on a riverside property
+- [ ] NEW PAGE /basement-light-well-garden: small garden in a house basement light well, with drainage and light checked
+- [ ] NEW PAGE /sewage-treatment-plant-screen: screening planting for a treatment plant, with access and odour in mind
+- [ ] NEW PAGE /dhaba-roadside-shade-trees: shade trees and parking-edge planting for a roadside dhaba
+- [ ] NEW PAGE /terrace-solar-panel-planting: low planting beside and under solar panel rows on a roof
+- [ ] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
+- [ ] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
+- [ ] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text

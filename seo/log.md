@@ -150,3 +150,17 @@
 2026-12-20 FAQ /services/commercial-society-landscaping: "What should a society committee approve before work starts?" (plan, phasing, approval points)
 2026-12-20 FAQ /garden-maintenance-lahore: "Can you maintain a garden you did not design?" (site review and routine before handover)
 2026-12-20 QUEUE added 11 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-21 NEW /restaurant-rooftop-garden
+2026-12-21 NEW /factory-staff-canteen-garden
+2026-12-21 NEW /industrial-estate-boundary-trees
+2026-12-21 NEW /hotel-pool-deck-planting
+2026-12-21 NEW /cinema-entrance-planters
+2026-12-21 NEW /home-privacy-terrace-screen
+2026-12-21 NEW /home-lawn-drainage-fix
+2026-12-21 NEW /home-utility-area-screening
+2026-12-21 NEW /railway-station-platform-planters
+2026-12-21 NEW /diplomatic-residence-garden
+2026-12-21 SKIP 20 NEW PAGE items (near-duplicate of existing pages: hospital, school, clinic, university, indoor office, museum, mosque, gym, warehouse, home front lawn, showroom, driveway, salon, vet, yoga, court, guest house, hospital parking)
+2026-12-21 IMPROVE /islamabad: title now "Landscaping Company in Islamabad | Villas, Lawns | Free Site Visit"
+2026-12-21 IMPROVE /landscaping-price-pakistan: meta description adds soil work and rooftop waterproofing as cost factors, ends with Free Site Visit (no figures)
+2026-12-21 QUEUE added 30 distinct NEW PAGE topics (open NEW count back to 30)
