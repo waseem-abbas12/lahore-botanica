@@ -164,3 +164,16 @@
 2026-12-20 IMPROVE /garden-maintenance-islamabad | Islamabad | https://www.thelivinggarden.online/garden-maintenance-islamabad (answer-first lead)
 2026-12-20 IMPROVE /vertical-gardens-lahore | Lahore | https://www.thelivinggarden.online/vertical-gardens-lahore (answer-first lead with wall orientation)
 2026-12-20 WITHDRAWN /hospital-entrance-planters, /court-building-forecourt-planting: near-duplicates of existing hospital and court pages, not published. Restaurant, factory, home privacy and utility pages were already published on main.
+2026-12-22 IMPROVE /blog/landscaping-cost-pakistan: title, summary and meta rewritten to cost-factor intent, third FAQ added (no figures)
+2026-12-22 IMPROVE /blog/plants-for-heat-and-smog-pakistan: title, summary and meta CTR rewrite, third FAQ added
+2026-12-22 NEW /car-wash-forecourt-drainage
+2026-12-22 NEW /data-centre-perimeter-screening
+2026-12-22 NEW /airport-forecourt-planting
+2026-12-22 NEW /apartment-tower-podium-garden
+2026-12-22 NEW /boundary-wall-climbers-home
+2026-12-22 NEW /fire-station-forecourt-planting
+2026-12-22 NEW /it-park-campus-lawn
+2026-12-22 NEW /pet-boarding-kennel-lawn
+2026-12-22 NEW /equestrian-stable-garden
+2026-12-22 NEW /church-compound-garden
+2026-12-22 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
