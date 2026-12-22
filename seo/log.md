@@ -170,3 +170,16 @@
 2026-12-22 NEW /equestrian-stable-garden
 2026-12-22 NEW /church-compound-garden
 2026-12-22 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-22 NEW /narrow-side-passage-garden-home (all Pakistan, sector: home)
+2026-12-22 NEW /basement-light-well-garden (all Pakistan, sector: home)
+2026-12-22 NEW /terrace-solar-panel-planting (all Pakistan, sector: home rooftop)
+2026-12-22 NEW /hotel-spa-courtyard-garden (all Pakistan, sector: commercial)
+2026-12-22 NEW /motel-roadside-garden (all Pakistan, sector: commercial)
+2026-12-22 NEW /ev-charging-station-forecourt (all Pakistan, sector: commercial)
+2026-12-22 IMPROVE /islamabad: visible answer on commercial work now links to /services/commercial-society-landscaping (title and meta unchanged)
+2026-12-22 IMPROVE /landscaping-price-pakistan: FAQ "Which cost factor should I ask about first?" added (no figures; title and meta unchanged)
+2026-12-22 IMPROVE /services/commercial-society-landscaping (all Pakistan, sector: commercial): FAQ on what the Free Site Visit covers for a society
+2026-12-22 IMPROVE /garden-maintenance-lahore (Lahore): FAQ on monsoon fungus and smog dust care
+2026-12-22 IMPROVE /sprinkler-system-price-pakistan (all Pakistan): FAQ on whether a Free Site Visit is needed before a sprinkler quote
+2026-12-22 RUN 2 counts: NEW 6 published (home 3, commercial 3; Lahore 0, Islamabad 0, other city 0); IMPROVE 5; open NEW PAGE queue 31 after refill (7 added: home and commercial topics)
+2026-12-22 QUEUE 6 NEW PAGE items ticked, 7 distinct NEW PAGE topics added

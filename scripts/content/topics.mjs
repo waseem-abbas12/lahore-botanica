@@ -33,6 +33,7 @@ export const TOPICS = [
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'Why do two quotes for the same garden differ?', a: 'Quotes differ when they cover different work: soil depth and correction, grass or plant grade, irrigation zones, drainage, hardscape finish and site preparation. Ask each provider to list the same scope line by line, and check how site conditions such as levels, access and existing trees were assessed. A Free Site Visit records the scope for your garden so the comparison is fair.' },
+      { q: 'Which cost factor should I ask about first?', a: 'Ask about the site condition and soil work first, because they are easy to miss in a short quote and they decide how much else is needed. Then compare grass type, hardscape, irrigation and lighting line by line. The Free Site Visit lists each factor for your plot.' },
       { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
     ],
     services: ['lawn-grass-installation', 'villa-farmhouse-landscaping', 'landscape-design']
@@ -369,7 +370,7 @@ export const TOPICS = [
     lead: "Standard home lawn ke liye automatic sprinkler system ka cost lawn ke size, heads ki tadaad, pump aur pipe run par depend karta hai. Final cost project ke scope ke hisab se tay hota hai.",
     image: "images/projects/turf-maintenance.jpg",
     sections: [{"h": "What decides the cost", "list": ["Lawn size and shape", "Number of pop-up heads and zones", "Existing pump pressure and tank", "Pipe length and digging", "Timer or manual control"]}, {"h": "Pop-up sprinklers or drip?", "p": ["Pop-up sprinklers lawn ke liye hain. Drip lines beds, hedges, pots aur rooftop planters ke liye behtar hain kyun ke paani seedha jarr tak jata hai. Aksar ghar me dono ek saath lagte hain."]}, {"h": "Install before the grass", "p": ["Pipes ghaas lagane se pehle bichhaye jayen to lawn dobara khodna nahi parta."]}],
-    faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
+    faqs: [{"q": "Is a Free Site Visit needed before a sprinkler quote?", "a": "Yes. The pump, the water tank, the pipe route and the lawn shape are checked on site before the zones are planned. Cost depends on the items listed above, and we explain each one at the Free Site Visit."}, {"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
     services: ["irrigation-sprinkler-systems", "lawn-grass-installation", "garden-maintenance"]
   },
   {
@@ -1856,5 +1857,149 @@ export const TOPICS = [
       { q: "Can the garden be made low maintenance?", a: "Yes. Hardy planting, clear paths and a simple irrigation layout keep upkeep low. A maintenance plan can be agreed with the trustees." }
     ],
     services: ["landscape-design", "pergolas-gazebos", "hardscape-paving"]
+  },
+  {
+    slug: "narrow-side-passage-garden-home", kw: "narrow side passage garden house Pakistan meter box drainage",
+    title: "Narrow Side Passage Garden for a House | Free Site Visit",
+    desc: "Planting for a narrow side passage beside a house in Pakistan: keep the meter, gas and bin routes clear, pick slim plants and fix drainage. Book a Free Site Visit.",
+    badge: "🏡 Side Passage", h1a: "Narrow Side Passage", h1b: "Garden for Homes",
+    answer: "A narrow side passage at a house works best with slim, upright plants on the boundary side, a firm path kept clear for the meter box, gas line and bins, and a drain that carries water away from the wall. Beds are kept narrow and shallow, so the passage stays usable for people, trolleys and service visits, and the exact planting is agreed at a Free Site Visit after the passage is measured.",
+    lead: "Ghar ke side wale raaste mein jagah kam hoti hai, lekin theek planting se wo saaf, hari bhari aur kaam ki jagah ban sakti hai. Yahan dekhein ke kaise plan karein.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Measure the passage first", p: ["Before choosing plants, we measure the passage width at its narrowest point, the wall height on each side and how much daylight reaches the ground. A passage one metre wide needs a different plan from one two metres wide. We also note where the water tap, meter box, gas connection and dustbin sit, because those spots must stay reachable at all times."] },
+      { h: "Keep the service route clear", list: ["A firm, level path wide enough for a person and a trolley, with no planter stepping into it", "Meter boxes, valves and inspection covers left open and visible", "Gate and door swings checked so that beds do not block them", "Bin and water-tap access kept clear for daily use"] },
+      { h: "Choose slim and shade-tolerant plants", p: ["Most side passages get shade for part of the day, and a plastered wall reflects heat in summer. Upright and slim plants suit the narrow beds: a few shade-tolerant shrubs against the wall, low ground cover at the front edge, and climbers trained on wires rather than spreading over the path. Plants are chosen for their mature width, not the width when bought, so the passage does not close up after one season."] },
+      { h: "Drainage along the wall", p: ["A side passage often collects rainwater from the roof and the wall. A shallow channel or a gentle fall toward a drain keeps water away from the foundation and stops a soggy strip beside the wall. Beds are set slightly above the path, so soil does not wash onto the paving after rain, and the drain grate is kept free of leaves and mulch."] },
+      { h: "Lighting for safety", p: ["A low, weatherproof light along the passage helps at night without shining into bedrooms. Fixtures are placed out of the path of trolleys and bins, and cable runs are laid in conduit before the beds are filled, so no later digging is needed near the plants."] },
+      { h: "Watering without a hose across the path", p: ["Drip lines run along the bed edges, on a timer or a manual tap, so watering does not need a hose stretched across the passage. Drip also cuts waste on a narrow strip, where spray tends to run onto the path and the wall."] },
+      { h: "Booking a Free Site Visit", p: ["Send us photos of the passage, its width, the wall height and the position of the meter box and drain on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the passage and mark the service routes on site. Cost depends on the paving, drainage, planting, lighting and watering set-up, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "What plants suit a narrow side passage?", a: "Slim, upright shrubs against the wall, shade-tolerant ground cover at the front edge and climbers on wires work well. The final list is agreed after the passage is measured at the Free Site Visit, because light and width change the choice." },
+      { q: "Gali ya side passage mein kya lagaya ja sakta hai?", a: "Side passage mein patli aur seedhi bhalki wali paudhe, deewar ke saath chhayadar shrub aur kinaron par ground cover lagaya ja sakta hai. Raasta khula rakha jata hai taake meter, gas aur bin tak pahunch aasan rahe." },
+      { q: "Will the garden block access to the meter box or gas line?", a: "No. Those spots are marked on site during the Free Site Visit and kept clear in the plan. Beds are set back from them so that maintenance staff can reach them without moving plants." }
+    ],
+    services: ["landscape-design", "garden-maintenance", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "basement-light-well-garden", kw: "basement light well garden house Pakistan drainage shade plants",
+    title: "Basement Light Well Garden for a House | Free Site Visit",
+    desc: "A small garden for a house basement light well in Pakistan: check drainage and light, choose shade plants and keep the drain clear. Book a Free Site Visit.",
+    badge: "🌿 Light Well", h1a: "Basement Light Well", h1b: "Garden Design",
+    answer: "A basement light well garden is a small sunken planting space that brings light and air to a lower floor, so drainage must keep water out of the basement and the plants must cope with low, indirect light. The well is planned around the grille or cover, the basement wall waterproofing and the outlet, and only shade-tolerant plants that stay low enough to keep the sky opening clear are used, with the drainage and planting confirmed at a Free Site Visit.",
+    lead: "Basement ki light well chhoti hoti hai, lekin theek drainage aur sahi paudhon se wo roshni aur hawa ka zariya ban sakti hai. Yahan dekhein ke kya dekhna zaroori hai.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "Check water before planting", p: ["A light well is a hole beside the house, so rain runs into it. Before planting, we check where water collects after a storm, whether the well drains to an outlet, and whether the basement wall shows damp. Planting does not solve a drainage problem, so the drainage is fixed first and the soil is laid over it."] },
+      { h: "Drainage and waterproofing", list: ["A gravel layer and perforated drain at the base, with a clear outlet", "Waterproofing on the basement wall kept clear of soil and roots", "A cover or grille that keeps leaves and debris out of the drain", "A slight fall so water does not stand in the well after a storm"] },
+      { h: "Light for plants in a sunken space", p: ["A light well gets light from above for a few hours, and its walls shade the base for much of the day. Plants are chosen for low, indirect light, and pale wall finishes reflect more light down into the well. Tall items that block the sky opening are kept out of the design."] },
+      { h: "Plants that fit the depth", p: ["Plant height is kept low so the well stays open to the sky. Ferns, low ground covers such as mondo grass, and small shade shrubs in planters are common choices. Roots must not reach the basement wall or the drain, so deep-rooted trees are not planted in a light well."] },
+      { h: "Planters, soil and watering", p: ["Many light wells work better with large planters than with planting in the ground, because the planters can be lifted for cleaning and the drain stays open. The soil is light and free-draining. Watering is by drip on a timer or by hand, and the well is checked after rain so that water does not stand."] },
+      { h: "Safety and access", p: ["The grille or cover must be strong enough for foot traffic where it is meant to be walked on, and the well edge is protected so that no one steps into it. Access for cleaning the drain and inspecting the basement wall is kept in the plan."] },
+      { h: "Booking a Free Site Visit", p: ["Send us photos of the light well, its size, the grille or cover and any damp you see on the basement wall on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the drainage and the light. Cost depends on the drainage work, the waterproofing, the planters and the watering set-up, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can a basement light well be planted without fixing drainage?", a: "We do not recommend it. A light well that holds water can damage the basement wall and the plants. Drainage is checked on site at the Free Site Visit, and the planting is set out after it is fixed." },
+      { q: "Basement ki light well mein kaunse paudhe lagaye ja sakte hain?", a: "Kam unchai wali, saaya pasand paudhe jaise ferns aur ground cover, aur gamle mein chhote shrub. Jad diwar ya drain tak na pahunche, is liye bade darakht light well mein nahi lagaye jate." },
+      { q: "Does a light well need direct sunlight every day?", a: "Most light wells get only a few hours of direct light, so the plants are chosen for shade and indirect light. The light is checked on site before the plant list is agreed." }
+    ],
+    services: ["garden-maintenance", "irrigation-sprinkler-systems", "landscape-design"]
+  },
+  {
+    slug: "terrace-solar-panel-planting", kw: "rooftop solar panel planting roof load Pakistan terrace",
+    title: "Planting Around Rooftop Solar Panels | Free Site Visit",
+    desc: "Low planting beside and under rooftop solar panel rows in Pakistan, with shade kept off the panels, roof load checked and cleaning lanes clear. Free Site Visit.",
+    badge: "☀️ Rooftop Solar", h1a: "Rooftop Solar Panel", h1b: "Planting Plan",
+    answer: "Planting around rooftop solar panels should stay low, stay outside the shadow line of the panel rows, and leave walking lanes for cleaning and inspection. The roof load, waterproofing and drainage are checked before any soil or planter goes on the roof, and the plant list avoids tall or fast-growing species that could shade the array, with the layout confirmed at a Free Site Visit once the panel rows and roof access are measured.",
+    lead: "Chhat par solar panels ke aas-paas planting karte waqt dhyan rakhna hota hai ke panels par saaya na pade, cleaning ka raasta khula rahe, aur chhat par bojh zyada na ho.",
+    image: "images/projects/rooftop-terrace.jpg",
+    sections: [
+      { h: "Keep shade off the panels", p: ["A solar panel loses output when a shadow falls across its cells, and a tree or tall shrub near the array can cast one for hours. Planting is kept low and sits outside the shadow line across the year, so the panels receive as much light as possible. Plant heights are agreed against the panel tilt and the roof layout."] },
+      { h: "Roof load and waterproofing", list: ["Soil and planters checked against the roof's load capacity before any soil goes on", "Lightweight growing media used on rooftop beds where the structure needs it", "Waterproofing and its protection kept intact around every planter and drain", "Fixings for the solar frame never disturbed by planters or edging"] },
+      { h: "Lanes for cleaning and inspection", p: ["Panels need cleaning and occasional inspection, so a firm walking lane runs between or beside the rows. The lane stays clear of planters, and the water tap is placed where the cleaner can reach it. Planters are set back from the array edges, so a worker can stand without stepping on plants."] },
+      { h: "Drainage and dust on the roof", p: ["Roof drains and outlets stay open, with no soil or mulch washing into them. Dust settles on panels, so the planting near them is chosen to hold less loose soil and leaf litter, and mulch is kept back from the panel edges."] },
+      { h: "Plants that suit a roof", p: ["Low, drought-tolerant plants work well beside solar rows: low ground covers, compact ornamental grasses and small shrubs in planters. Plants are chosen for wind, heat reflected from the panels and low watering. Tall palms and fast-growing trees are kept off the array."] },
+      { h: "Watering that keeps the panels clean", p: ["Drip lines along the planter edges avoid spraying the panels, which cuts dust build-up and water marks on the glass. Timers are set for early morning or evening use, when evaporation is lower."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the roof plan, the solar panel layout, the roof access and photos of the roof on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the roof load, the drainage and the shadow line. Cost depends on the planters, the growing media, the waterproofing checks, the cleaning lane and the watering set-up, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can plants be placed under solar panels?", a: "Low ground cover can grow between and beside the rows, but tall plants are kept out of the shadow line. The planting is checked against the panel tilt and the roof layout at the Free Site Visit." },
+      { q: "Chhat par solar panels ke neeche kya lagaya ja sakta hai?", a: "Neeche sirf chhote aur kam unchai wale paudhe, jo panels par saaya na daalein. Bade paudhe aur darakht nahi lagaye jate, aur chhat ka bojh pehle check kiya jata hai." },
+      { q: "Does planting on a roof affect the solar panel warranty?", a: "We do not give warranty advice for panels. The planting is set back from the array and its fixings, and the panel supplier's guidance should be checked as well. We can lay out the roof so that the access the panels need stays clear." }
+    ],
+    services: ["rooftop-terrace-gardens", "vertical-gardens", "landscape-design"]
+  },
+  {
+    slug: "hotel-spa-courtyard-garden", kw: "hotel spa courtyard garden water feature Pakistan guest privacy",
+    title: "Hotel Spa Courtyard Garden with Water Sound | Free Site Visit",
+    desc: "A quiet hotel spa courtyard in Pakistan with calm planting, a soft water sound, guest privacy and clean sightlines from treatment rooms. Book a Free Site Visit.",
+    badge: "🧖 Hotel Spa", h1a: "Hotel Spa Courtyard", h1b: "Garden Design",
+    answer: "A hotel spa courtyard garden is planted for calm, privacy and easy upkeep, with soft green edges, shaded seating, a small water feature with a gentle sound and planting that stays clear of treatment-room windows. Materials are non-slip and easy to clean, and the plant list is limited to species that guests can brush against safely, with the design agreed at a Free Site Visit after the courtyard and room windows are walked with the hotel team.",
+    lead: "Hotel ke spa ki courtyard mein sukoon ka ehsas ho, paani ki halki awaaz ho, aur mehmanon ko hari bhari jagah mile. Yahan dekhein ke aisi jagah kaise plan hoti hai.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Start with the sightlines", p: ["A spa courtyard is seen from treatment-room windows, corridors and the lounge. We map the view from each window first, then place tall planting and screens so that guests have privacy without a closed-in feel. Service routes for towels, linen and staff are kept separate from the guest seating."] },
+      { h: "Water sound without the noise", p: ["A small water feature gives a soft, steady sound that softens traffic and kitchen noise. The pump is sized for a gentle flow, the basin sits on a level base, and the sump is hidden in the planting. The water is kept clean with a filter, and the basin edge is shallow and rounded for safety."] },
+      { h: "Planting for calm and touch", list: ["Soft-leaved shrubs and ground covers that are safe to brush against", "Scented plants placed near seats, not near air intakes or doors", "Ferns and shade plants in the cooler corners", "No plants with thorns or toxic sap within reach of guest seating", "Plants chosen for guest safety first, then for looks"] },
+      { h: "Shade and seating", p: ["Seats are set in dappled shade under a small tree or a pergola, with a view of the water. Shade is checked at several times of day, because a courtyard that is sunny at noon can be in shadow by late afternoon."] },
+      { h: "Paving and slip safety", p: ["Floors near water and treatment areas need non-slip finishes, laid to a drainage fall. Edges are kept level, and planters do not step out into walkways. Lighting is low and warm, placed so that it does not shine into rooms."] },
+      { h: "Upkeep without disturbing guests", p: ["Pruning, leaf clearing and pump checks are scheduled outside peak spa hours, on a set routine the hotel can plan around. We agree that routine in writing, so the team knows when the courtyard is worked on."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the courtyard plan, the room window positions, the spa layout and any photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the hotel team to walk the courtyard. Cost depends on the paving, the water feature, the planting, the lighting and the upkeep routine, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can a water feature be added to a spa courtyard?", a: "Yes. A small water feature with a gentle pump can be planned with a filter and a safe, shallow edge. The pump size, the noise level and the power route are checked at the Free Site Visit." },
+      { q: "Hotel spa ke liye kaunse paudhe safe hain?", a: "Narm patton wale aur khushbu wale paudhe seating se door lagaye jate hain, jo zehreele na hon aur kanton se mukt hon. Har paudhe ki final list mehmanon ki safety ke hisaab se tay hoti hai." },
+      { q: "Will the courtyard planting block the spa windows?", a: "No. Tall planting is placed after checking the sightline from each treatment window, so the rooms keep their privacy while the light and the view stay open." }
+    ],
+    services: ["landscape-design", "water-features-fountains", "landscape-lighting"]
+  },
+  {
+    slug: "motel-roadside-garden", kw: "motel roadside garden parking edge planting Pakistan frontage",
+    title: "Motel Roadside Garden and Parking Edge | Free Site Visit",
+    desc: "Roadside frontage planting and parking-edge greenery for a motel in Pakistan, with a visible sign, safe driveway sightlines and low upkeep. Book a Free Site Visit.",
+    badge: "🛏️ Motel Frontage", h1a: "Motel Roadside", h1b: "Garden & Parking Edge",
+    answer: "A motel roadside garden is planned to make the entrance easy to find, keep the sign and the parking bays visible, and shade the parking edge with hardy planting that handles road dust and heat. Tall planting is kept back from the driveway and the road sightline, and the plant list is limited to species that survive summer heat and exhaust fumes, with the layout agreed at a Free Site Visit after the frontage, sign and parking are measured.",
+    lead: "Motel ke samne ki jagah saaf, hari aur aasan pehchan wali honi chahiye. Gaari parking aur sign dono nazar aayein, aur sadak se nazar na rukay.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Make the entrance easy to find", p: ["Guests often arrive from a main road at speed. The sign, the entrance and the turn into the driveway must be visible from both directions. Planting near the sign is kept low and cut to a set height, so the lettering is not hidden by growth after one season."] },
+      { h: "Sightlines at the driveway", list: ["Clear view for cars leaving the driveway in both directions", "Planting kept low within the driveway splay", "Tree canopies set high enough for vehicles and signs", "No shrub that grows onto the road edge or footpath"] },
+      { h: "Parking edge greenery", p: ["A row of shade trees or shrubs along the parking edge cuts the heat on parked cars and gives guests shade. Trees are chosen for a clean canopy and for roots that do not lift the car park surface. Kerb edges and wheel stops are checked, so that planting does not push against them."] },
+      { h: "Plants for dust and heat", p: ["Roadside motel planting needs hardy plants that handle dust, heat and exhaust fumes. We choose species that do well in Pakistani summers and need little water. Dust-catching foliage is avoided near the entrance, and leaves are brushed or washed at regular intervals."] },
+      { h: "Watering the roadside strip", p: ["Drip lines run along the bed edges and around the parking islands, on a timer. Water is kept off the road and the footpath, so that the surface does not stay wet or slippery."] },
+      { h: "Lighting and night safety", p: ["Low lights along the entrance path and the parking edge make the site safe at night. Fixtures are placed so that they do not dazzle drivers on the road or shine into guest windows."] },
+      { h: "Booking a Free Site Visit", p: ["Send us photos of the frontage, the sign, the driveway and the parking layout on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the sightlines and the parking edge. Cost depends on the planting, the paving edges, the irrigation, the lighting and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the planting block the motel sign or driveway?", a: "No. The sign, the driveway and the sightline splay are marked on site at the Free Site Visit, and planting in those zones is set back and kept low." },
+      { q: "Motel ke parking mein kaunse darakht lagaye ja sakte hain?", a: "Saaf chhatri wale aur jo parking patti ko na todein, aise darakht chune jate hain. Gaari par patte aur dhool kam girne wali kism ko tarjeeh di jati hai, aur final list site par tay hoti hai." },
+      { q: "How do you keep the roadside strip low maintenance?", a: "Hardy planting, drip watering on a timer and a set pruning and leaf routine keep the strip manageable. A maintenance plan can be agreed with the owner after the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-design", "landscape-lighting"]
+  },
+  {
+    slug: "ev-charging-station-forecourt", kw: "EV charging station forecourt planting Pakistan bays cable routes",
+    title: "EV Charging Station Forecourt Planting | Free Site Visit",
+    desc: "Forecourt planting for an EV charging station in Pakistan, with bay access, cable runs and sightlines kept clear, plus shade and low upkeep. Free Site Visit.",
+    badge: "⚡ EV Charging", h1a: "EV Charging Station", h1b: "Forecourt Planting",
+    answer: "An EV charging forecourt needs planting that keeps every charging bay, cable run and charger cabinet reachable, gives shade to parked cars and people, and stays low enough not to block signs and lights. Bay lines, cable trenches and the power connection are fixed first, and planters are placed so that they never stop a cable reaching a car, with the layout confirmed at a Free Site Visit once the bays and cable routes are marked on site.",
+    lead: "EV charging station ke aas-paas planting aisi honi chahiye ke gaadi tak cable aasani se pahunche, chargers saaf nazar aayein, aur dhoop mein bhi log aur gaadiyan thandi rahein.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Start with the bays and cable routes", p: ["Each charging bay has a cable route from the charger cabinet to the parking space. Before any planter goes in, we map the bay positions, cable trenches, conduit runs and the turning circle for cars. Planting is kept out of these lines, and trench covers stay accessible for future work."] },
+      { h: "Keep chargers visible and reachable", list: ["Charger screens and signs in clear view from the entrance", "Planting kept low around each charger cabinet", "A firm, clear space in front of each charger for opening the door and plugging in", "Emergency access and any shut-off switch kept open at all times"] },
+      { h: "Shade for cars and people", p: ["Canopy shade over the bays keeps parked cars cooler, and a low shaded bench gives drivers somewhere to wait while charging. Shade trees sit at the edges of the bays, so their roots stay away from the trenches and the charger bases."] },
+      { h: "Heat and surface safety", p: ["Dark paving and kerbs heat up in summer. Light-coloured edging, a shaded planting edge and a wide landscape island give the bays a cooler edge. Surfaces are kept non-slip and level, and drains are checked so that water does not sit near the chargers."] },
+      { h: "Plant choices for a forecourt", p: ["Hardy, low-maintenance plants are chosen for heat, dust and fumes: ground cover and low shrubs around chargers, with shade trees at the edges. No plant with thorns or heavy sap is placed where people stand to charge."] },
+      { h: "Irrigation and power safety", p: ["Irrigation pipes and drip lines are laid clear of the power conduit and the cable trenches. Valves and timers are placed away from the charger cabinets, and water is kept away from electrical equipment."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the site plan, the charger positions, the number of bays and the cable routes on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to mark the bays and cable routes on site. Cost depends on the bay count, the shade, the paving edges, the irrigation and the lighting, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can planting be placed near EV chargers?", a: "Yes, low planting around the cabinets is fine as long as the cable routes and the door and plug access stay clear. The clearances are marked on site at the Free Site Visit." },
+      { q: "EV charging station par kaunsi planting ki ja sakti hai?", a: "Chhote aur kam unchai wale paudhe chargers ke aas-paas, aur kinaron par chhayadar darakht. Cable ke raaste aur gaadi ki aamad o raft khuli rehti hai." },
+      { q: "Will the trees damage the cable trenches?", a: "The trees are placed away from the trenches and the charger bases, and the root zones are checked on site. Trench routes are set out before any tree is planted." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-lighting", "landscape-design"]
   },
 ];

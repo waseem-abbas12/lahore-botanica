@@ -119,25 +119,25 @@
 - [x] NEW PAGE /church-compound-garden: shaded compound garden for a church or chapel with a quiet walk and seating
 - [ ] NEW PAGE /elderly-care-home-garden: level paths, handrails and fragrant planting for an elderly-care home
 - [ ] NEW PAGE /accessible-garden-wheelchair-paths: wheelchair-friendly paths and raised beds for a home or clinic garden
-- [ ] NEW PAGE /narrow-side-passage-garden-home: planting for a narrow side passage at a house, with the service route kept clear
+- [x] NEW PAGE /narrow-side-passage-garden-home: planting for a narrow side passage at a house, with the service route kept clear
 - [ ] NEW PAGE /stadium-perimeter-planting: perimeter trees and planting for a stadium, with crowd and emergency routes clear
 - [ ] NEW PAGE /solar-farm-ground-cover: low ground cover and access lanes around a solar farm, with dust control
-- [ ] NEW PAGE /hotel-spa-courtyard-garden: quiet courtyard planting and a water sound for a hotel spa
+- [x] NEW PAGE /hotel-spa-courtyard-garden: quiet courtyard planting and a water sound for a hotel spa
 - [ ] NEW PAGE /lakeside-house-garden-planting: planting for a house on a lake edge, with wind and damp soil considered
-- [ ] NEW PAGE /motel-roadside-garden: roadside frontage planting and parking edge for a motel
+- [x] NEW PAGE /motel-roadside-garden: roadside frontage planting and parking edge for a motel
 - [ ] NEW PAGE /conference-centre-forecourt-planting: forecourt planting for an exhibition or conference centre, clear of coach bays
 - [ ] NEW PAGE /highway-rest-area-shade-trees: shade trees and seating planting for a highway rest area
 - [ ] NEW PAGE /toll-plaza-greening: low planting and shade for a toll plaza, with lanes and sightlines clear
 - [ ] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
 - [ ] NEW PAGE /riverbank-erosion-planting-home: deep-rooted planting to slow erosion on a riverside property
-- [ ] NEW PAGE /basement-light-well-garden: small garden in a house basement light well, with drainage and light checked
+- [x] NEW PAGE /basement-light-well-garden: small garden in a house basement light well, with drainage and light checked
 - [ ] NEW PAGE /sewage-treatment-plant-screen: screening planting for a treatment plant, with access and odour in mind
 - [ ] NEW PAGE /dhaba-roadside-shade-trees: shade trees and parking-edge planting for a roadside dhaba
-- [ ] NEW PAGE /terrace-solar-panel-planting: low planting beside and under solar panel rows on a roof
+- [x] NEW PAGE /terrace-solar-panel-planting: low planting beside and under solar panel rows on a roof
 - [ ] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
 - [ ] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
 - [ ] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
-- [ ] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
+- [x] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
 - [ ] NEW PAGE /cricket-academy-nets-surround: practice net surround planting and shade for a cricket academy, with ball lines kept clear
 - [ ] NEW PAGE /textile-mill-gate-planting: gate and gatehouse planting for a textile mill, with truck turning and loading routes kept clear
 - [ ] NEW PAGE /courthouse-forecourt-planting: forecourt planting for a courthouse, with entrance sightlines and queue space kept clear
@@ -147,6 +147,12 @@
 - [ ] NEW PAGE /canal-bank-tree-line: tree line planting along a canal bank, with access for maintenance kept open
 - [ ] NEW PAGE /cemetery-boundary-planting: boundary planting for a cemetery, with dignified low planting and access paths kept clear
 - [ ] NEW PAGE /gated-community-entry-planting: entry planting for a gated community, with gatehouse sightlines and guard lanes kept clear
+- [ ] NEW PAGE /protecting-trees-during-construction: keeping existing trees alive during building works, with root zones fenced and no soil dumped on roots
+- [ ] NEW PAGE /parking-ramp-greenery-apartment: greenery along a basement or parking ramp edge at an apartment block, with vehicle clearance kept
+- [ ] NEW PAGE /home-compost-corner: a tidy compost corner in a house garden, placed away from doors, drains and neighbours
+- [ ] NEW PAGE /bus-stop-shelter-planting: planting beside a bus stop shelter, with pedestrian routes and bus sightlines kept clear
+- [ ] NEW PAGE /commercial-setback-strip-planting: setback strip along a commercial plot frontage, with boundary and access checks
+- [ ] NEW PAGE /home-herb-corner-kitchen-door: small herb planters beside a house kitchen door, with easy picking and no drip onto steps
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text

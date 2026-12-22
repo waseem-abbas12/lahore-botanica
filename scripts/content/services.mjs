@@ -353,6 +353,7 @@ export const SERVICES = [
       { q: 'Do you offer annual maintenance contracts?', a: 'Yes. Commercial sites can take an annual contract with a fixed visit schedule, reporting and replacement of failed plants.' },
       { q: 'Can an office or plaza stay in use during landscaping?', a: 'Yes. Work is split into zones so that one entrance, parking lane or walkway stays open at a time. Digging and tree planting are scheduled outside peak office or shop hours, and each phase has barricades and clear signage.' },
       { q: 'What should a society committee approve before work starts?', a: 'A society committee should approve the site plan, the scope list, the phasing plan with the dates when parking or walkways are restricted, the planting and material list, and the maintenance routine after handover. At the Free Site Visit we set these out as written points the committee can review before any work starts.' }
+      ,{ q: 'What does the Free Site Visit cover for a society?', a: 'The visit walks the site with the committee: boundaries, existing trees, drainage, access routes and the phases that keep parking and walkways open. We then write a scope list the committee can review before any quote is discussed. Book it on WhatsApp or call +92 309 4720705.' }
     ],
     related: ['garden-maintenance', 'irrigation-sprinkler-systems', 'landscape-design']
   }

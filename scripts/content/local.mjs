@@ -176,7 +176,8 @@ export const LOCAL_PAGES = {
       { q: 'June me paude murjha jayein to kya zyada paani dein?', a: 'Pehle mitti check karein. Dopahar me patte dhalak sakte hain jabke mitti geeli ho. Sookhi ho to subah gehra paani dein aur mulch bichayein.' },
       { q: 'When should bougainvillea and hedges be pruned?', a: 'Trim hedges lightly and often in the growing season. Give bougainvillea a firmer cut after a flowering flush, and avoid heavy cutting in peak heat.' },
       { q: 'How often should a gardener visit a home lawn?', a: 'Weekly visits suit most lawns from spring to the end of the monsoon; fortnightly can be enough in winter.' },
-      { q: 'Can you maintain a garden you did not design?', a: 'Yes. We start with a site review that records the lawn, beds, hedges, irrigation and trees as they are, then agree a routine for mowing, watering, feeding and pruning before handover. The routine says who does each task and how often, so the garden is cared for from the first visit.' }
+      { q: 'Can you maintain a garden you did not design?', a: 'Yes. We start with a site review that records the lawn, beds, hedges, irrigation and trees as they are, then agree a routine for mowing, watering, feeding and pruning before handover. The routine says who does each task and how often, so the garden is cared for from the first visit.' },
+      { q: 'Does maintenance cover monsoon fungus and smog dust?', a: 'Yes. The Lahore calendar includes monsoon fungus checks from July to September and washing dust and smog off leaves in winter, and each visit records what the garden needs. A monthly plan can be set after a site visit.' }
     ]
   },
   'garden-maintenance-islamabad': {
