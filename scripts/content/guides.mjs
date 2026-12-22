@@ -24,12 +24,12 @@ export const GUIDES = [
   },
   {
     slug: 'landscaping-cost-pakistan',
-    title: 'Landscaping Cost in Pakistan: Garden Cost Guide',
+    title: 'Landscaping Cost Factors in Pakistan | Free Site Visit',
     h1a: 'Landscaping Cost in Pakistan:', h1b: 'What Your Garden Will Really Cost',
-    desc: 'How much does landscaping cost in Pakistan depends on the work. See the cost factors for lawns, rooftops, grass types, sprinklers, lighting and rockeries.',
+    desc: 'Landscaping cost in Pakistan depends on soil work, grass type, hardscape, sprinklers and lighting. See each cost factor and book a Free Site Visit.',
     image: 'images/projects/villa-landscaping.jpg',
     readMins: 7,
-    summary: 'Cost is set by the scope, not a fixed package: plot size, soil condition, grass type, hardscape, irrigation and lighting. Farmhouse and commercial cost depends on scope and area.',
+    summary: 'Landscaping cost in Pakistan is set by the agreed scope: lawn area, soil work, grass type, hardscape, irrigation and lighting. Two quotes for the same garden differ mainly because the scope differs, so compare the scope line by line and book a Free Site Visit before deciding.',
     sections: [
       { h: 'Why costs vary so much', p: ['Do bilkul ek jaise size ke lawns ki qeemat bhi alag ho sakti hai. The biggest cost drivers are soil work, grass type, hardscape, irrigation and how much of the garden is planted with mature plants versus young ones.'], list: ['Soil condition: debris removal and new sweet soil add cost', 'Grass choice: Bermuda costs less than Zoysia', 'Hardscape: stone paths and patios are a big share of budget', 'Irrigation and lighting: optional but valuable', 'Mature palms and trees: instant look, higher price', 'Site access: upper floors and narrow lanes need more labour'] },
       { h: 'What affects the cost', p: ['Scope is agreed for your plot after we discuss your location and requirements. The main scope groups are:'], list: ['5 to 10 marla front lawn: soil preparation, grass and basic beds', '1 kanal luxury garden: lawn, palms, beds and pathways', 'Modern rooftop garden: roof check, waterproofing and planters', 'Farmhouse (2 to 8 kanal and above): custom scope'] },
@@ -39,7 +39,8 @@ export const GUIDES = [
     ],
     faqs: [
       { q: 'Pehla step kya hai?', a: 'The Living Garden se project discussion ke liye WhatsApp ya call karein. Uske baad scope tay kiya jata hai.' },
-      { q: 'Is the cost the same across Pakistan?', a: 'Material and labour costs vary by city and site access. Distant sites may include transport. The agreed scope is the final reference.' }
+      { q: 'Is the cost the same across Pakistan?', a: 'Material and labour costs vary by city and site access. Distant sites may include transport. The agreed scope is the final reference.' },
+      { q: 'Why is a Free Site Visit needed before a quote?', a: 'Soil condition, drainage, access and the planting plan change the scope, and these can only be checked on the plot. A Free Site Visit lets us walk the site and explain each cost factor before anything is agreed.' }
     ],
     services: ['landscape-design', 'villa-farmhouse-landscaping', 'lawn-grass-installation']
   },
@@ -66,12 +67,12 @@ export const GUIDES = [
   },
   {
     slug: 'plants-for-heat-and-smog-pakistan',
-    title: 'Plants That Survive Heat and Smog in Pakistan',
+    title: 'Heat and Smog Tolerant Plants for Pakistan | Free Site Visit',
     h1a: 'Plants That Survive', h1b: 'Heat & Smog in Pakistan',
-    desc: 'Hardy trees, shrubs, climbers and indoor plants that handle Pakistani summers and winter smog, with tips to keep them healthy.',
+    desc: 'Hardy trees, shrubs and indoor plants for Pakistan summers and winter smog, with care tips. Plan the right planting at a Free Site Visit.',
     image: 'images/projects/ficus-hedge-retaining.jpg',
     readMins: 5,
-    summary: 'Hardy choices include neem, sukh chain, amaltas and date palms for trees; bougainvillea, oleander (kaner), hibiscus and jasmine for shrubs and climbers; and snake plant, pothos and areca palm indoors. Wash leaves during smog season and water early in the day.',
+    summary: 'The most dependable plants for Pakistan heat and smog are neem, sukh chain and amaltas for trees, and bougainvillea, hibiscus and jasmine for shrubs and climbers. Wash leaves during smog season, water early in the morning, and choose each plant for its spot, which a Free Site Visit confirms.',
     sections: [
       { h: 'What makes a plant tough here', p: ['Pakistan ke plains me garmi 45°C se upar ja sakti hai aur sardi me smog patton par dhool ki teh bana deta hai. Plants that do well usually have thick or waxy leaves, deep roots and tolerance for dry spells.'] },
       { h: 'Trees', list: ['Neem: fast shade, very hardy', 'Sukh chain (Pongamia): dense shade, tolerates heat', 'Amaltas (Cassia fistula): yellow summer flowers', 'Date palm and Washingtonia palm: strong heat tolerance', 'Arjun and jaman: good for larger plots'] },
@@ -81,7 +82,8 @@ export const GUIDES = [
     ],
     faqs: [
       { q: 'Kya indoor plants smog se hawa saaf karte hain?', a: 'Plants ghar ka mahol behtar karte hain, lekin shadeed smog me sirf plants kaafi nahi. Air purifier aur band khirkiyan zyada asar rakhti hain. Plants ko bhi dhool se saaf rakhna zaroori hai.' },
-      { q: 'Should I avoid Conocarpus?', a: 'Many experts discourage Conocarpus near houses because of aggressive roots and pollen concerns. Ficus nitida, sukh chain and native trees are safer choices for most homes.' }
+      { q: 'Should I avoid Conocarpus?', a: 'Many experts discourage Conocarpus near houses because of aggressive roots and pollen concerns. Ficus nitida, sukh chain and native trees are safer choices for most homes.' },
+      { q: 'Can you suggest a plant list for my site?', a: 'Yes. The right list depends on sun hours, wall aspect, soil and water supply. We check these at a Free Site Visit and then suggest plants for each spot.' }
     ],
     services: ['garden-maintenance', 'vertical-gardens', 'landscape-design']
   },

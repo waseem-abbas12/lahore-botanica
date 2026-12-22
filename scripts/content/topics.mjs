@@ -1621,28 +1621,244 @@ export const TOPICS = [
     services: ["landscape-design", "landscape-lighting", "villa-farmhouse-landscaping"]
   },
   {
-    slug: "data-centre-perimeter-screening", kw: "data centre perimeter screening planting Pakistan / data centre boundary screen / security perimeter planting",
-    title: "Data Centre Perimeter Screening | Free Site Visit",
-    desc: "Perimeter screen planting for a data centre in Pakistan, with access routes, fire lanes and camera sightlines kept clear. Book a Free Site Visit.",
-    badge: "🛡️ Data Centre", h1a: "Data Centre", h1b: "Perimeter Screening",
-    answer: "Data centre perimeter screening is a planted buffer along the site boundary that softens the building and blocks views into the compound, while keeping fire lanes, vehicle access, security cameras and lighting clear. Planting is chosen for dense evergreen cover at a set height and kept back from the fence line so roots and foliage do not interfere with sensors or maintenance. The layout is agreed with the site security team at a Free Site Visit.",
-    lead: "Data centre ki boundary par planting ka kaam sirf nazar rokna nahi. Security, fire lane aur camera ki line bhi saaf rehni chahiye. Yahan dekhein ke screen kaise banta hai.",
+    slug: "car-wash-forecourt-drainage", kw: "car wash forecourt drainage planting bays Pakistan",
+    title: "Car Wash Forecourt Drainage and Planting | Free Site Visit",
+    desc: "Forecourt planting and drainage for a car wash in Pakistan, keeping water off the bays and planters clear of hoses and lanes. Book a Free Site Visit.",
+    badge: "🚗 Car Wash", h1a: "Car Wash Forecourt", h1b: "Drainage & Planting",
+    answer: "A car wash forecourt is planted and drained so that wash water runs to the outlet and not across the bays, and planters sit clear of hoses, lanes and vehicle turning space. Levels, falls and drain positions are checked before any planting goes in. The plan is agreed at a Free Site Visit, after the wash flow and vehicle movement are walked on site.",
+    lead: "Car wash ke saamne ka hissa paani, kichad aur gaadiyon ki awaa-jaahi se bharta hai. Yahan dekhein ke planting aur drainage kaise tay ki jaye ke bays sukhe rahein aur raasta khula rahe.",
     image: "images/projects/commercial-park.jpg",
     sections: [
-      { h: "Start with the security and fire brief", list: ["Fence line, gate and guard post positions from the security team", "Fire lane width and the emergency vehicle route", "Camera and sensor positions along the perimeter", "Underground utility and service routes"] },
-      { h: "Screen height and density", p: ["A perimeter screen works when it blocks the view from the road without creating a hiding place. Evergreen shrubs and hedges are chosen for dense foliage from low to mid height, and taller trees are set further back. The screen stays at a height that lets cameras and guards keep a clear line along the fence."] },
-      { h: "Keep the fence line and sensors clear", p: ["Planting is set back from the fence so branches do not touch the wire, sensor posts or camera mounts. Leaves that grow into a sensor's field can cause false alarms, so plant choice and spacing are planned around that. Climbers stay off the fence unless the security team has approved them in writing."] },
-      { h: "Fire lanes and access", list: ["Fire lane kept free of planters, mulch and kerbs that block vehicle wheels", "Hydrant and valve covers left clear and easy to find", "Gate and vehicle turning space kept open", "Surfaces firm enough for service vehicles after rain"] },
-      { h: "Dust, heat and low water", p: ["Plants around a data centre are chosen for dust tolerance and low water use, and they are cleaned on a routine that suits the site. Mulch and drip irrigation keep the screen healthy without spraying water onto the fence, the paths or the equipment."] },
-      { h: "Planting that is easy to maintain", list: ["Evergreen hedges trimmed on a set schedule", "Ground cover in the strip between fence and paving", "No plants that drop heavy litter onto solar panels or roof plant", "Maintenance access left at regular points along the screen"] },
-      { h: "Booking a Free Site Visit", p: ["Send the site plan, the fence and gate layout, the security brief and photos of the boundary on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the perimeter with your security and facilities team. Cost depends on the screen length, the plant sizes and the irrigation, and we explain each factor at the visit."] }
+      { h: "Start with how water moves", p: ["Before choosing a single plant, we walk the forecourt during or after a wash and see where the water goes. Most problems start where the forecourt falls toward a bay, a planter or a lane. The fall, drain outlets and any low corners are mapped first, so planting never blocks the route the water should take."] },
+      { h: "Keep planters clear of the wash flow", p: ["Planters and beds are placed outside the wash bays and away from hose reach, so spray, soap and grit do not build up in the soil. Raised planters with a solid edge stop loose soil washing into the drain. Tall planting is kept off the vehicle entry line so drivers can see the bay sign and the exit."] },
+      { h: "Plants that cope with wet and soap", list: ["Hardy shrubs that tolerate spray, such as hibiscus and oleander planted away from the drain", "Low ground cover on the drain side to hold soil in place", "Ornamental grass at the back edge, kept clear of the channel", "Trees set back from the wash line, with canopy above head height", "No soft-leaved plants where wash water is likely to pool"] },
+      { h: "Drainage and levels", p: ["Drain channels, gratings and any soakaway are checked for blockage and positioned so they do not sit under planter soil. Where a new drain is needed, the trench is planned before planting so roots and pipe runs do not clash. The fall toward the drain is set into the hard paving, not into the planting bed."] },
+      { h: "Lighting and signs", p: ["Lighting is placed so the bay numbers, the entry sign and the exit lanes are clear at night. Fixtures sit away from planting where spray would reach them, and cables are routed before the beds are dug."] },
+      { h: "Maintenance for a busy forecourt", p: ["A forecourt needs regular clearing of leaves and grit from drains, checks on the soil in planters, and pruning so planting does not spread into lanes. A maintenance plan is agreed with the design, so the drains and the planting are looked after together."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the site plan, the bay layout and the drain positions on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the forecourt during a wash cycle. Cost depends on the paving, the drain work, the planters, the lighting and the watering, and we explain each factor at the visit."] }
     ],
     faqs: [
-      { q: "Will a perimeter screen block camera views?", a: "It will not if the planting is set back from the fence and its height is agreed against the camera lines. The sightlines are marked on the plan at the Free Site Visit, and the screen is planned around them." },
-      { q: "Data centre ke aas-paas paudhe fire lane ko to nahi rokenge?", a: "Agar planting fire lane se bahar rakhi jaye aur access points khule rahen, to rasta mehfooz rehta hai. Hum fire lane ki width aur gaari ka route pehle naap kar plan karte hain." },
-      { q: "Who approves the screen layout?", a: "The facility, security and fire teams should sign off the layout before work starts. We share the plan in writing after the Free Site Visit, so each team can check its own requirements." }
+      { q: "Will planting block the drain?", a: "Not if the drain and its grating are kept clear and planting stays off the drain line. We mark the drain positions at the Free Site Visit and plan the beds around them." },
+      { q: "Car wash ke paani se paudhe kharab ho jate hain?", a: "Agar paani ka rasta sahi ho aur planters bays se door hon, to paudhe bachte hain. Soap aur grit ko mitti tak pahunchne se rokne ke liye bed ka edge pakka rakha jata hai." },
+      { q: "Can the drainage work be planned with the planting?", a: "Yes. Planters, paving and planting can be planned on one scope. Any civil drainage work is agreed separately at the Free Site Visit, so you know exactly what is included." }
     ],
-    services: ["landscape-design", "commercial-society-landscaping", "irrigation-sprinkler-systems"]
+    services: ["commercial-society-landscaping", "hardscape-paving", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "data-centre-perimeter-screening", kw: "data centre perimeter screening planting access fire lane Pakistan",
+    title: "Data Centre Perimeter Screening | Free Site Visit",
+    desc: "Perimeter screen planting for a data centre in Pakistan, with access roads, fire lanes and CCTV sightlines kept clear. Book a Free Site Visit.",
+    badge: "🖥️ Data Centre", h1a: "Data Centre", h1b: "Perimeter Screening",
+    answer: "A data centre perimeter is screened with planting that softens the building from the road without blocking access roads, fire lanes, CCTV sightlines or the fence line. Screen trees are set back from the fence and kept below cable and camera heights, and ground cover is used where the line must stay open. The planting plan is agreed at a Free Site Visit with the site and security team.",
+    lead: "Data centre ki bahar ki deewar aur planting aisi rakhi jati hai ke building nazar se kam dikhe, lekin raasta, fire lane aur camera ka view khula rahe.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "Start with the site and security brief", p: ["Perimeter planting follows the site brief: fence line, gate positions, vehicle route, fire lane width, camera points and any restricted zones. We do not guess at these. Planting is drawn on the site plan only after the security team confirms what must stay visible and what must stay clear."] },
+      { h: "Screen without hiding the fence", p: ["A screen works best when it sits inside the fence and back from the line the guards and cameras need to see. Dense evergreen hedges are used where the wall is blank. Climbers are kept off the fence and off any structure a person could climb to reach the top."] },
+      { h: "Plant choices for a screen", list: ["Dense evergreen hedge such as Ficus nitida, clipped to a set height", "Tall trees placed well back, with the canopy kept high above the fence line", "Low ground cover on exposed soil to reduce dust from the road and the site", "Hardy shrubs at the gate and access point, kept low", "No thorny planting along walkways used by staff"] },
+      { h: "Dust, heat and water", p: ["Data centres are sensitive to dust and heat around intakes and vents. Planting is kept clear of air intake louvres and outdoor units, and ground cover is chosen to hold dust down. Drip irrigation is planned so watering does not spray the fence, the cabinets or the cable trays."] },
+      { h: "Cables, drains and access", p: ["Irrigation pipes, lighting cables and drains are routed before planting, so trenches are not dug through roots later. Fire lanes and vehicle turning space are marked on the plan and kept firm and clear after planting."] },
+      { h: "Lighting for the perimeter", p: ["Lighting shows the fence, the gate and the planting edge at night, without glare into the guard post or the camera view. Fixtures are weatherproof and placed away from planting where leaves or spray could damage them."] },
+      { h: "Booking a Free Site Visit", p: ["Share the site plan, fence line, gate positions and fire lane layout with us on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the perimeter with your team. Cost depends on the length of the screen, the planting, the irrigation, the lighting and the access works, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the screen block the CCTV view?", a: "It will not if planting is set back from the fence and tree canopies are kept high. The camera view is checked on site at the Free Site Visit, and planting is adjusted to match." },
+      { q: "Fire lane ke saath planting kaise hogi?", a: "Fire lane aur vehicle turning space ko planting plan mein khula rakha jata hai. Har bed ka edge lane se pehle tay hota hai, taaki raasta kabhi band na ho." },
+      { q: "Can the planting be done in phases?", a: "Yes. The screen can be planted in phases along the fence, with the access and camera lines finished first. The phasing is agreed at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-lighting", "garden-maintenance"]
+  },
+  {
+    slug: "airport-forecourt-planting", kw: "airport terminal forecourt planting kerb taxi bay Pakistan",
+    title: "Airport Forecourt Planting Design | Free Site Visit",
+    desc: "Forecourt and approach planting for an airport terminal in Pakistan, with kerbs, taxi bays and pick-up lanes kept clear. Book a Free Site Visit.",
+    badge: "✈️ Airport Forecourt", h1a: "Airport Forecourt", h1b: "Planting Design",
+    answer: "An airport forecourt is planted with low, tidy beds and shade trees set back from the kerb, so taxi bays, pick-up lanes and the terminal approach stay clear for passengers and vehicles. Sightlines to signs and entrances come first, and planting is kept off the kerb edge and the drop-off zones. Each bed is checked against the traffic plan at a Free Site Visit before it is agreed.",
+    lead: "Airport ke bahar ka planting aisa ho ke musafir aur gaadiyan aasani se guzar sakein. Yahan dekhein ke kerb, taxi bay aur entrance ka view kaise saaf rakha jaye.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Start with the traffic plan", p: ["Forecourt planting follows the traffic plan. We walk the drop-off lanes, taxi bays, the kerb line, the crossing points and the bus or shuttle stops before drawing any bed. Planting must never narrow a lane or block a sightline to a sign or a door."] },
+      { h: "Low planting near the kerb", list: ["Low clipped shrubs and ground cover along the kerb edge, kept below the height that blocks a driver's view", "Beds with a firm, raised edge so wheels and feet stay on the paving", "No tall planting inside the sightline from a vehicle at a bay", "Ground cover on any slope to stop soil falling onto the paving"] },
+      { h: "Shade for people waiting", p: ["Shade trees are set back from the kerb and placed where people wait for a taxi or a shuttle, not over the lanes. The canopy is kept high enough for vehicles and clear of the signs. Seating and shade are planned together, so the shade falls where the seats are."] },
+      { h: "Heat, dust and watering", p: ["Terminal forecourts take heat from paving and dust from vehicles. Hardy plants that tolerate both are chosen, and irrigation is laid so spray does not reach the road, the paving or passing passengers. Drip lines are used in beds, with timers set for early morning."] },
+      { h: "Lighting and wayfinding", p: ["Planting is kept clear of the signs, lamp posts and entry lighting, so arrivals can find the door at night. Lights on the planting are set low and shielded from the lanes."] },
+      { h: "Maintenance on a live site", p: ["A forecourt is maintained outside busy hours. The plan covers pruning to keep the kerb clear, litter and leaf removal, tree checks and bed weeding, on a schedule agreed with the site operator."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the forecourt plan, the traffic layout and the signage positions on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the forecourt with your operations team. Cost depends on the planting area, the shade trees, the irrigation, the paving repairs and the maintenance, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting affect the taxi and pick-up lanes?", a: "Planting is kept off the lane edges and out of the sightlines, and the lane widths are marked on the plan. We confirm each bed at the Free Site Visit." },
+      { q: "Terminal ke saamne shade ke liye kaunsi trees behtar hain?", a: "Hardy trees with a high canopy, set back from the kerb, work best. The final choice depends on space, soil and the lanes, and we confirm it on site." },
+      { q: "Can the work be scheduled around the site's busy hours?", a: "Yes. The schedule of works is agreed with the site operator, and planting and paving can be planned for quieter hours within the site's own rules." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-design", "hardscape-paving"]
+  },
+  {
+    slug: "apartment-tower-podium-garden", kw: "podium garden above parking apartment tower load drainage Pakistan",
+    title: "Podium Garden for Apartment Towers | Free Site Visit",
+    desc: "Podium garden design above a parking level in an apartment tower, with load, waterproofing, drainage and shade checked first. Book a Free Site Visit.",
+    badge: "🏢 Podium Garden", h1a: "Apartment Podium", h1b: "Garden Design",
+    answer: "A podium garden is built on the roof of a parking level, so the load limit, waterproofing, drainage and root protection are confirmed by the structural and waterproofing team before any soil or planting goes in. Planters and lawn zones are placed over the structure, and shade and wind are planned for the residents who use the deck. The design is agreed at a Free Site Visit after the slab details are reviewed.",
+    lead: "Parking ki chhat par bana garden tabhi mehfooz hota hai jab load, paani ki nikasi aur jaden pehle check ho jayen. Yahan dekhein ke podium garden kaise plan hota hai.",
+    image: "images/projects/rooftop-terrace.jpg",
+    sections: [
+      { h: "Check the slab first", p: ["Before any design work, the slab details are reviewed: the load the podium can carry, the existing waterproofing, the expansion joints and the drain outlets. Soil and water are heavy, so the structural engineer confirms what the slab can take. The garden is planned inside those limits, not the other way round."] },
+      { h: "Waterproofing and root protection", p: ["A membrane suited to planted decks is laid and checked with a flood test before planting. A root barrier and a protection layer keep roots away from the membrane. Planters are set on feet so water can reach the outlets and inspection stays easy."] },
+      { h: "Drainage for a deck over parking", list: ["Drainage layer or cells that carry water to the outlets", "Filter fabric to keep soil out of the drains", "Clear access to every outlet for cleaning", "Falls set into the deck so water does not pond at the edges", "Overflow route planned for heavy rain"] },
+      { h: "Shade, wind and the residents", p: ["A podium is exposed to sun and wind, so trees and shrubs are chosen for shade and wind tolerance, and kept in planters with enough soil depth. Seating is placed in shade, and paths are firm and level so residents, including children and older people, can walk safely."] },
+      { h: "Planting for a podium", p: ["Lightweight soil mixes, compact shrubs, hardy grasses and climbers on a trellis are used where the load allows. Large trees need deep soil and are usually not suitable on a parking podium unless the structure is designed for them, a decision the engineer makes."] },
+      { h: "Irrigation and maintenance", p: ["Drip irrigation on timers keeps soil moisture even without over-watering the deck. A maintenance plan covers pruning, feeding, drain cleaning and a check on the membrane and planters each season."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the tower plan, the parking level drawings, the slab details and the waterproofing record on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the building team. Cost depends on the load-limited planting, the waterproofing, the drainage, the irrigation and the access, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can you plant trees directly on a parking podium?", a: "Only where the engineer confirms that the structure and soil depth can take them. Most podium gardens use planters and shrubs instead. We confirm this from the drawings at the Free Site Visit." },
+      { q: "Parking ki chhat par garden se leakage ka khatra hai?", a: "Agar waterproofing, flood test aur drain ki safai sahi ho, to khatra kam hota hai. Har kaam se pehle membrane aur outlets check kiye jate hain." },
+      { q: "Do you coordinate with the building contractor?", a: "Yes. The planting and drainage work is planned around the building team's schedule and the structure's limits. Responsibility for the building structure stays with the building team and its engineer." }
+    ],
+    services: ["rooftop-terrace-gardens", "irrigation-sprinkler-systems", "vertical-gardens"]
+  },
+  {
+    slug: "boundary-wall-climbers-home", kw: "climbers home boundary wall plaster support roots Pakistan",
+    title: "Climbers on a Home Boundary Wall | Free Site Visit",
+    desc: "Climbers for a home boundary wall in Pakistan, with supports that keep the plaster safe and roots away from the foundation. Book a Free Site Visit.",
+    badge: "🌿 Boundary Wall", h1a: "Boundary Wall", h1b: "Climbers for Homes",
+    answer: "Climbers on a home boundary wall look best when they are chosen for the wall's aspect, grown on supports fixed off the plaster, and planted far enough from the foundation that roots do not lift the paving or crack the wall. Support frames keep stems away from the surface, and irrigation is kept off the wall face. The climbers, supports and planting spots are agreed at a Free Site Visit after the wall is checked.",
+    lead: "Ghar ki deewar par bel (climbers) sundar lagti hai, lekin galat support aur paas ki planting plaster aur buniyad ko nuqsan de sakti hai. Yahan dekhein ke sahi tareeqa kya hai.",
+    image: "images/projects/vertical-green-wall.jpg",
+    sections: [
+      { h: "Check the wall before choosing a climber", p: ["We look at the wall's sun and shade, its height, the plaster condition, any cracks, and the distance to the foundation and the drain. A wall with damp patches or cracks is repaired first, because a climber on a weak surface can make the damage worse."] },
+      { h: "Supports that protect the plaster", p: ["A frame or trellis is fixed to the wall on spacers, so air moves behind the stems and the plaster stays dry. Wires or mesh are used in place of nails driven into soft plaster. Supports are set at a height and spacing the climber can grow into, so stems are not forced into a tight shape."] },
+      { h: "Climbers for Pakistan home walls", list: ["Bougainvillea for hot, sunny walls, trained on a frame", "Jasmine (chambeli) for a fragrant wall in part sun", "Money plant on shaded walls, kept off the plaster", "Vigorous creepers kept well away from wall joints and gutters", "Check each plant's growth habit before planting near a wall"] },
+      { h: "Keep roots away from the foundation", p: ["Roots that grow too close to the foundation can lift paving and cause cracks over time. Planting is set at a safe distance from the wall, and large roots are kept clear of drains and the wall footing. Where space is narrow, a container planter is used instead of a bed in the ground."] },
+      { h: "Water and drainage at the wall", p: ["Water is kept off the wall face. Drip lines sit at the root zone, not sprayed onto the plaster. The base of the wall is checked for pooling water, because standing water at the foot of a wall causes damp and staining."] },
+      { h: "Pruning and care", p: ["A climber needs regular pruning to keep stems off gutters, windows and the top of the wall. Dead growth is removed, and the supports are checked each season for loose fixings."] },
+      { h: "Booking a Free Site Visit", p: ["Send us photos of the wall, its height, its aspect and the drain position on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to look at the wall in person. Cost depends on the wall length, the support frame, the planting, the watering and any wall repair, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will a climber damage the plaster?", a: "A climber on a frame fixed away from the wall does far less harm than one growing straight onto the plaster. The supports and planting spots are chosen at the Free Site Visit to protect the wall." },
+      { q: "Deewar par bel lagane se seelan to nahi aayegi?", a: "Agar support deewar se thodi door ho aur paani deewar par na gire, to seelan ka khatra kam hota hai. Agar pehle se seelan hai, to pehle use theek karna zaroori hai." },
+      { q: "Which climber is best for a small home wall?", a: "It depends on the aspect and the space. Jasmine and bougainvillea are common choices, and the final pick is made after we see the wall at the Free Site Visit." }
+    ],
+    services: ["vertical-gardens", "landscape-design", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "fire-station-forecourt-planting", kw: "fire station forecourt planting appliance bay hose route Pakistan",
+    title: "Fire Station Forecourt Planting | Free Site Visit",
+    desc: "Forecourt planting for a fire station in Pakistan that keeps the appliance bay, hose route and emergency exits clear. Book a Free Site Visit.",
+    badge: "🚒 Fire Station", h1a: "Fire Station", h1b: "Forecourt Planting",
+    answer: "A fire station forecourt is planted so the appliance bay, hose route, turning space and emergency exits are never blocked or narrowed. Planting sits outside the vehicle sweep, with low beds at the apron edge and trees set well back. Each bed is checked against the appliance turning circle and the hose route before planting, at a Free Site Visit agreed with the station team.",
+    lead: "Fire station ke saamne ka hissa hamesha khula aur tayyar rehna chahiye. Yahan dekhein ke planting aur paving kaise plan hon ke gaadi aur hose ka raasta na ruke.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Start with the appliance route", p: ["The forecourt plan begins with the appliance route: the bay doors, the turning circle, the exit point and the hose run from the hydrant. We do not draw a bed until the station team confirms these routes. Any planting that could catch a wheel, a hose or a door is removed from the plan."] },
+      { h: "Keep the apron and bays clear", list: ["No planting inside the apron or the turning circle", "Low, firm edges so wheels do not sink or catch", "Trees set back from the bay doors, with canopy high enough for vehicles", "Clear access to hydrants, valves and the hose cabinet", "Ground cover kept off any paved route used in an emergency"] },
+      { h: "Plant choices near emergency routes", p: ["Plants are chosen for low height and low spread near the bays. Thorny or brittle plants are kept well away from the route, and any shrub that could block a sightline to a door or sign is kept low. Hardy plants that need little water are preferred, so the watering system does not spray onto the apron."] },
+      { h: "Water and irrigation", p: ["Irrigation pipes and valves are laid outside the apron and turning area, and the controller is placed where it is easy to reach. Drip lines are used in beds, so water does not run across the paving or onto the hose route."] },
+      { h: "Lighting, signs and the night route", p: ["Lighting shows the bay doors, the signs and the exit at night. Fixtures are set so they do not shine into the drivers' eyes, and they are protected from water and falling leaves."] },
+      { h: "Maintenance that keeps routes clear", p: ["Maintenance focuses on pruning so growth stays off the route, clearing leaves from drains, and checking paving joints where roots or soil may lift the surface. The plan is set around the station's routine, so the work does not disturb the crews."] },
+      { h: "Booking a Free Site Visit", p: ["Share the site plan, the appliance layout and the hydrant and hose cabinet positions with us on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the forecourt with the station team. Cost depends on the paving, the beds, the irrigation, the lighting and the maintenance, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting block the appliance bay?", a: "Planting is set outside the apron and the turning circle. The bay and route lines are marked at the Free Site Visit and checked before any bed is laid." },
+      { q: "Hydrant ke aas-paas planting se kya masla hoga?", a: "Hydrant, valve aur hose cabinet ke aas-paas aisi koi bed ya planting nahi hoti jo access rokay. Har cheez station ke tay kiye hue plan ke mutabiq rakhi jati hai." },
+      { q: "Can the work be done in stages?", a: "Yes. The forecourt can be planted in stages, with the emergency routes finished and checked first. The stages are agreed with the station at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "it-park-campus-lawn", kw: "IT park campus lawn breakout garden shaded seating Pakistan",
+    title: "IT Park Campus Lawn and Breakout Garden | Free Site Visit",
+    desc: "Lawn, breakout garden and shaded seating for an IT park campus in Pakistan, planted between office blocks. Book a Free Site Visit with our team.",
+    badge: "💻 IT Park Campus", h1a: "IT Park Campus", h1b: "Lawn & Breakout Garden",
+    answer: "An IT park campus lawn is laid between office blocks with a firm, level surface for daytime use, shaded seating under trees set away from paths, and planting that keeps sightlines and walking routes clear. Lawn type, shade and seating are chosen for heavy foot traffic and regular cutting. The layout is agreed at a Free Site Visit after the block layout and daily routes are walked on site.",
+    lead: "Office blocks ke beech ka lawn aur shaded seating staff ke liye aaram ka hissa ban sakta hai. Yahan dekhein ke campus garden ko kaise plan kiya jata hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Plan around the walking routes", p: ["A campus garden is shaped by how people move between blocks, car parks and the canteen. We walk the routes at the busiest times and draw the lawn and paths around them, so the grass is not worn into bare tracks by shortcuts."] },
+      { h: "A lawn that stands up to daily use", list: ["Hard-wearing turf chosen for heavy foot traffic and the local climate", "Firm, level surface with drainage that clears water after rain", "Mowing height and schedule set for a neat campus look", "Overseeding and feeding planned for worn areas", "Edges kept crisp against paths and beds"] },
+      { h: "Shaded breakout seating", p: ["Trees and pergolas give shade over the seating. Trees are set back from the path and from the building face, so the canopy shades the seats without blocking windows or lights. Seats are placed where the breeze and the shade meet."] },
+      { h: "Planting between the blocks", p: ["Shrubs and flower beds sit at the edges of the lawn and along the building fronts. Planting is kept low where it could hide a door, a bench or a security camera, and taller planting is placed where it screens car parks and service yards."] },
+      { h: "Water, lighting and paths", p: ["Irrigation is laid under the lawn on timers set for early morning. Lighting follows the main paths and the seating areas, so staff can use the garden safely after dark. Paths are firm and wide enough for two people and for maintenance vehicles."] },
+      { h: "Maintenance for a working campus", p: ["The maintenance plan covers mowing, edging, leaf clearing, pruning, bed care and seasonal planting. Work is scheduled outside peak office hours, and a weekly check keeps the campus tidy."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the campus layout, the block positions and the walking routes on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the campus with your facilities team. Cost depends on the lawn area, the paths, the shade, the irrigation, the lighting and the maintenance, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will shade trees block the office windows?", a: "They will not if trees are set back from the building and the canopy is kept high and open. We check the light and the sightlines at the Free Site Visit." },
+      { q: "Campus ke lawn ka scope kya hoga?", a: "Scope lawn ke area, paths, shade aur irrigation par depend karta hai. Free Site Visit mein hum har cheez dekh kar scope tay karte hain." },
+      { q: "Can the lawn be laid in phases?", a: "Yes. The lawn can be laid in phases between the blocks, with the busiest routes finished first. The phasing is agreed at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "lawn-grass-installation", "pergolas-gazebos"]
+  },
+  {
+    slug: "pet-boarding-kennel-lawn", kw: "pet boarding kennel run lawn drainage easy to clean Pakistan",
+    title: "Pet Boarding Kennel Run Lawn and Drainage | Free Site Visit",
+    desc: "Hardy lawn, drainage and shade for a pet boarding kennel run in Pakistan, planned so the run stays easy to clean. Book a Free Site Visit.",
+    badge: "🐕 Pet Boarding", h1a: "Pet Boarding Kennel", h1b: "Run Lawn & Drainage",
+    answer: "A pet boarding kennel run needs a hard-wearing lawn or ground cover that drains quickly, shade for hot afternoons, and planting kept away from fences and gates so animals cannot damage it or get stuck. The run is laid to fall toward drains, with grass and soil chosen for easy cleaning and recovery. The plan is agreed at a Free Site Visit after the run layout and the cleaning routine are checked on site.",
+    lead: "Pet boarding ke run ka lawn aur drainage aisa ho ke janwar aaram se rahein aur safai asaan rahe. Yahan dekhein ke kennel area kaise plan kiya jata hai.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Start with the run and the cleaning routine", p: ["We begin with the kennel layout, the run sizes, the drains and the way the team cleans each day. The garden is planned so washing down and drying are easy, and no planting blocks the route of the hose or the cleaning equipment."] },
+      { h: "Lawn and ground cover for a kennel run", list: ["Hard-wearing grass that recovers after heavy use", "Ground cover in corners where grass would wear out", "Firm, level base with a fall toward the drain", "Edging strips that keep soil from washing into the run", "No loose stones or bark that could be eaten or cause injury"] },
+      { h: "Drainage that handles washing", p: ["Run drains and channels are planned before any turf is laid. Falls are set so water runs to the outlet, not into planting beds or across the access. Gratings and channels are kept clear, and soakaways are placed away from the kennel building."] },
+      { h: "Shade and plants that are safe", p: ["Shade trees and shrubs are set outside the runs, so animals cannot reach them through the fences. Plants that are toxic to pets are not used inside or near the runs. We confirm each plant's safety with the owner before it goes in, and suggest safer hardy choices where needed."] },
+      { h: "Fencing, gates and sightlines", p: ["Planting is kept off the fence line and the gate, so staff can see every run and get in and out easily. Hedges are set back and clipped so they do not trap animals or hide a run from the office."] },
+      { h: "Water, lighting and maintenance", p: ["Irrigation is kept off the runs while animals are in them, with timers set for early morning. Lighting supports safety and the night check. Maintenance covers mowing, lawn repair and drain clearing on a set schedule."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the kennel layout, the run sizes, the drain positions and the cleaning routine on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the runs with your team. Cost depends on the turf area, the drainage, the shade, the irrigation and the maintenance, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Which plants are safe near animals?", a: "We avoid plants known to be toxic to pets and suggest hardy alternatives. Each plant is checked against the animals kept on site before planting, and the owner makes the final choice." },
+      { q: "Kennel ke run mein ghaas kitni jaldi kharab hoti hai?", a: "Ghaas ka wear is baat par depend karta hai ke kitne janwar hain, run kitna bada hai aur kitni baar use hota hai. Kharab hone wale kone ground cover se plan kiye jate hain." },
+      { q: "Can drainage be fixed in an existing run?", a: "Often yes, but it depends on the falls and the existing drains. We check the run on site and explain the options at the Free Site Visit." }
+    ],
+    services: ["lawn-grass-installation", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "equestrian-stable-garden", kw: "equestrian stable yard planting arena edge trees Pakistan",
+    title: "Equestrian Stable Garden and Yard Planting | Free Site Visit",
+    desc: "Stable yard planting and arena-edge trees for an equestrian stable in Pakistan, with safe plants, clear lanes and firm drainage. Book a Free Site Visit.",
+    badge: "🐎 Equestrian Stable", h1a: "Equestrian Stable", h1b: "Yard & Arena Planting",
+    answer: "An equestrian stable garden uses plants that are safe for horses, shade trees set back from the arena, and firm, well-drained yard edges that keep mud and dust under control. Planting is kept away from stable doors, walkers and horse lanes, and the arena edge is planted with trees that do not drop harmful fruit or leaves. The planting plan is agreed at a Free Site Visit after the yard, arena and stable layout are walked.",
+    lead: "Stable aur arena ke aas-paas ki planting ghode ke liye mehfooz honi chahiye, aur yard ka raasta paani ke baad bhi chalne layak rahe. Yahan dekhein ke kaise plan kiya jata hai.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Start with the horses and the yard", p: ["The garden is planned around how horses are moved, fed, groomed and exercised: the stable doors, the walker, the feed route and the arena gate. Before planting, we list the plants on site and remove any that horses could eat."] },
+      { h: "Plants that are safe for horses", list: ["Hardy trees set back from the arena fence, with no harmful fruit or leaves that drop into paddocks", "Hedges kept outside the paddock fence, not inside it", "Shrubs chosen for the yard edge that do not spread into lanes", "Grass and clover in paddocks checked before sowing", "Any plant that is toxic to horses kept well out of reach"] },
+      { h: "Arena edge and shade", p: ["Trees along the arena edge give shade for riders and visitors. They are set far enough from the arena surface that roots do not lift the footing. The canopy is kept above the rider's line of sight, and the trees are placed to avoid dropping leaves onto the surface."] },
+      { h: "Yard drainage and firm lanes", p: ["Mud is the main problem in a stable yard after rain. Lanes are laid firm and drained, with falls to outlets set in the hard surface, not in planting beds. Edges are kept clear so soil and water do not run onto the lanes used by horses."] },
+      { h: "Dust, muck and clean-up", p: ["Dust and muck are kept down with ground cover on bare edges, and the muck area is placed away from the house and the garden beds. Clear routes for barrows and the water tap are planned before planting."] },
+      { h: "Water and lighting", p: ["Irrigation is laid outside the paddocks and the arena surface, with timers set early. Lighting is placed for safe night checks in the stable, with fixtures protected from horses and water."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the stable layout, the arena size, the paddock fences and the yard routes on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the yard and arena with you. Cost depends on the yard area, the trees, the drainage, the lanes, the irrigation and the lighting, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Which trees are safe near horse paddocks?", a: "We choose trees with no harmful fruit or leaves for paddocks, and check each one against the horses kept on site. The final list is agreed at the Free Site Visit." },
+      { q: "Stable ke aas-paas kaunse paudhe nahi lagane chahiye?", a: "Ghode ke liye zehreele paudhe, jo paddock tak pahunch sakte hon, bahar rakhe jate hain. Har paudhe ki list maalik ke saath check ki jati hai." },
+      { q: "Can the yard be drained after rain?", a: "Yes, a firm and drained lane can be planned, with falls set into the surface. We check the existing drainage on site and explain the works at the Free Site Visit." }
+    ],
+    services: ["villa-farmhouse-landscaping", "lawn-grass-installation", "landscape-design"]
+  },
+  {
+    slug: "church-compound-garden", kw: "church compound garden shaded walk seating chapel Pakistan",
+    title: "Church Compound Garden and Shaded Walk | Free Site Visit",
+    desc: "A shaded compound garden for a church or chapel in Pakistan, with a quiet walk, seating and easy access for all. Book a Free Site Visit.",
+    badge: "⛪ Church Compound", h1a: "Church Compound", h1b: "Garden Design",
+    answer: "A church compound garden is designed as a calm, shaded space with a quiet walking route, seating under trees, and planting that keeps the entrances and the building front clear. Paths are level and firm so everyone can reach the seats, and the planting is chosen for low maintenance. The layout is agreed at a Free Site Visit with the parish or trustees after the compound is walked on site.",
+    lead: "Church compound mein ek shaant aur saaya-daar jagah log baith kar sukoon le sakte hain. Yahan dekhein ke garden kaise tay kiya jata hai, jahan har kisi ke liye raasta aasan ho.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Start with how the compound is used", p: ["A church compound is used in different ways: Sunday services, weddings, funerals, classes and quiet visits. We ask the trustees how the space is used on each day and at each time, then plan the paths, seating and shade to suit those uses without crowding the entrances."] },
+      { h: "A quiet walk and seating", p: ["A simple loop path through shade gives people a place to walk and pause. Seats are set in shade, away from the main entrance and the parking, and they face the planting rather than the road. Paths are wide enough for two people and for a wheelchair."] },
+      { h: "Accessible paths for everyone", list: ["Level, firm paths with a non-slip finish", "Gentle slopes where the ground rises, with handrails if needed", "Seats at a height that is easy to stand up from", "A clear route from the entrance and the car drop-off", "Lighting along the main paths for evening use"] },
+      { h: "Planting for a calm space", p: ["Planting is chosen for shade, colour and low upkeep. Shade trees give cover in summer, and shrubs and seasonal flowers add colour near the seats. Nothing is planted that would hide the building entrance or block the door."] },
+      { h: "Water and tidy upkeep", p: ["Irrigation is laid under beds and lawn on timers set for early morning, so the path stays dry and clean. The garden is kept tidy with regular leaf clearing, mowing and pruning, and planting is set so it does not grow onto paths."] },
+      { h: "Respect the building", p: ["The planting and paving are planned around the building's foundations, drains and any older features, so the compound's character is kept. Changes to historic walls or features are discussed with the trustees first."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the compound plan, the building positions, the entrances and your seating wishes on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the compound with the trustees. Cost depends on the paths, the seating, the planting, the lighting, the irrigation and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the garden block the church entrance?", a: "The entrance, the door and the drop-off are kept clear in the plan. We mark these on site at the Free Site Visit before any planting is set out." },
+      { q: "Chapel ke aas-paas ghaas ya paudhe se kaam mein rukawat to nahi hogi?", a: "Garden ka plan services aur events ke hisaab se banaya jata hai. Raasta aur entrance hamesha khula rehta hai." },
+      { q: "Can the garden be made low maintenance?", a: "Yes. Hardy planting, clear paths and a simple irrigation layout keep upkeep low. A maintenance plan can be agreed with the trustees." }
+    ],
+    services: ["landscape-design", "pergolas-gazebos", "hardscape-paving"]
   },
   {
     slug: "elderly-care-home-garden", kw: "elderly care home garden design Pakistan / old age home garden / care home garden paths",
