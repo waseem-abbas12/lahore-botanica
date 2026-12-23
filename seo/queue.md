@@ -127,14 +127,14 @@
 - [x] NEW PAGE /motel-roadside-garden: roadside frontage planting and parking edge for a motel
 - [x] NEW PAGE /conference-centre-forecourt-planting: forecourt planting for an exhibition or conference centre, clear of coach bays
 - [x] NEW PAGE /highway-rest-area-shade-trees: shade trees and seating planting for a highway rest area
-- [ ] NEW PAGE /toll-plaza-greening: low planting and shade for a toll plaza, with lanes and sightlines clear
-- [ ] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
-- [ ] NEW PAGE /riverbank-erosion-planting-home: deep-rooted planting to slow erosion on a riverside property
-- [ ] NEW PAGE /basement-light-well-garden: small garden in a house basement light well, with drainage and light checked
+- [x] NEW PAGE /toll-plaza-greening: low planting and shade for a toll plaza, with lanes and sightlines clear
+- [x] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
+- [x] NEW PAGE /riverbank-erosion-planting-home: deep-rooted planting to slow erosion on a riverside property
+- [x] NEW PAGE /basement-light-well-garden: small garden in a house basement light well, with drainage and light checked
 - [ ] NEW PAGE /sewage-treatment-plant-screen: screening planting for a treatment plant, with access and odour in mind
 - [ ] NEW PAGE /dhaba-roadside-shade-trees: shade trees and parking-edge planting for a roadside dhaba
-- [ ] NEW PAGE /terrace-solar-panel-planting: low planting beside and under solar panel rows on a roof
-- [ ] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
+- [x] NEW PAGE /terrace-solar-panel-planting: low planting beside and under solar panel rows on a roof
+- [x] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
 - [ ] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
 - [ ] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
 - [ ] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
@@ -157,6 +157,12 @@
 - [ ] NEW PAGE /sports-club-pool-surround: pool surround planting and shade for a sports club, with deck and changing routes clear
 - [ ] NEW PAGE /police-station-frontage-planting: frontage planting for a police station, with gate and vehicle sightlines clear
 - [ ] NEW PAGE /fire-station-apparatus-bay-planting: planting for a fire station forecourt, with apparatus bay turning space kept clear
+- [ ] NEW PAGE /home-staircase-vertical-greenery: stairwell greenery in a house, with light, drainage and safe planters
+- [ ] NEW PAGE /home-compost-corner: compost corner in a house garden, placed away from doors, drains and bedrooms
+- [ ] NEW PAGE /fish-farm-pond-edge-planting: pond-edge planting for a fish farm, with bank stability and netting access kept clear
+- [ ] NEW PAGE /dairy-farm-fodder-belt: shade and fodder belt for a dairy farm, with feed lanes and milking access kept open
+- [ ] NEW PAGE /warehouse-roof-greening: roof greening for an industrial warehouse, with load, heat and waterproofing checks
+- [ ] NEW PAGE /hostel-courtyard-garden: student hostel courtyard, with shaded seating, drainage and wear-resistant planting
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
