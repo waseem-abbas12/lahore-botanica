@@ -177,3 +177,15 @@
 2026-12-22 NEW /equestrian-stable-garden
 2026-12-22 NEW /church-compound-garden
 2026-12-22 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-23 NEW /elderly-care-home-garden
+2026-12-23 NEW /accessible-garden-wheelchair-paths
+2026-12-23 NEW /narrow-side-passage-garden-home
+2026-12-23 NEW /stadium-perimeter-planting
+2026-12-23 NEW /solar-farm-ground-cover
+2026-12-23 NEW /hotel-spa-courtyard-garden
+2026-12-23 NEW /lakeside-house-garden-planting
+2026-12-23 NEW /motel-roadside-garden
+2026-12-23 NEW /conference-centre-forecourt-planting
+2026-12-23 NEW /highway-rest-area-shade-trees
+2026-12-23 IMPROVE / homepage title and description for "the living garden" brand query
+2026-12-23 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)

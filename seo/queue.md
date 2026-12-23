@@ -2,7 +2,7 @@
 - [x] IMPROVE /landscaping-price-pakistan: meta description leads with cost factors and "Free Site Visit" (697 impr, pos 5.5, 1 click, CTR 0.14%); no figures
 - [x] IMPROVE /blog/landscaping-cost-pakistan: title and meta to match cost-factor intent (189 impr, pos 8.7, 0 clicks); no figures
 - [x] IMPROVE /blog/plants-for-heat-and-smog-pakistan: title and meta CTR rewrite, answer-first intro (26 impr, pos 6.3, 0 clicks)
-- [ ] IMPROVE homepage /: brand-query snippet for "the living garden" and "live garden" (17 impr, pos 13.5, 2 clicks); keep design, no new claims
+- [x] IMPROVE homepage /: brand-query snippet for "the living garden" and "live garden" (17 impr, pos 13.5, 2 clicks); keep design, no new claims
 - [x] NEW PAGE /bank-branch-landscaping: entrance planters that keep signage and security sightlines clear
 - [x] NEW PAGE /marriage-hall-marquee-lawn: event lawn wear, recovery and lighting
 - [x] NEW PAGE /petrol-station-landscaping: safe low planting and clear vehicle sightlines
@@ -117,22 +117,22 @@
 - [x] NEW PAGE /pet-boarding-kennel-lawn: hardy lawn and drainage for a pet boarding kennel run that is easy to clean
 - [x] NEW PAGE /equestrian-stable-garden: stable-yard planting and arena-edge trees for an equestrian stable
 - [x] NEW PAGE /church-compound-garden: shaded compound garden for a church or chapel with a quiet walk and seating
+- [x] NEW PAGE /elderly-care-home-garden: level paths, handrails and fragrant planting for an elderly-care home
+- [x] NEW PAGE /accessible-garden-wheelchair-paths: wheelchair-friendly paths and raised beds for a home or clinic garden
+- [x] NEW PAGE /narrow-side-passage-garden-home: planting for a narrow side passage at a house, with the service route kept clear
+- [x] NEW PAGE /stadium-perimeter-planting: perimeter trees and planting for a stadium, with crowd and emergency routes clear
+- [x] NEW PAGE /solar-farm-ground-cover: low ground cover and access lanes around a solar farm, with dust control
+- [x] NEW PAGE /hotel-spa-courtyard-garden: quiet courtyard planting and a water sound for a hotel spa
+- [x] NEW PAGE /lakeside-house-garden-planting: planting for a house on a lake edge, with wind and damp soil considered
+- [x] NEW PAGE /motel-roadside-garden: roadside frontage planting and parking edge for a motel
+- [x] NEW PAGE /conference-centre-forecourt-planting: forecourt planting for an exhibition or conference centre, clear of coach bays
+- [x] NEW PAGE /highway-rest-area-shade-trees: shade trees and seating planting for a highway rest area
 - [ ] NEW PAGE /rooftop-solar-panel-garden: planting, shade and walkways around rooftop solar panels, with cleaning access
 - [ ] NEW PAGE /multi-storey-car-park-roof-garden: roof garden on a parking deck, with load, waterproofing and drainage
 - [ ] NEW PAGE /rainwater-harvesting-garden: watering the garden from roof rainwater, with gutters, first-flush filter and storage
 - [ ] NEW PAGE /office-park-walkway-planting: walkway planting in an office park, with seating, lighting and edge care
 - [ ] NEW PAGE /car-wash-forecourt-planting: planters and beds that survive hosing, soap run-off and heavy use
 - [ ] NEW PAGE /hillside-embankment-planting: slope and embankment planting for steep plots, with erosion control and drainage
-- [ ] NEW PAGE /elderly-care-home-garden: level paths, handrails and fragrant planting for an elderly-care home
-- [ ] NEW PAGE /accessible-garden-wheelchair-paths: wheelchair-friendly paths and raised beds for a home or clinic garden
-- [ ] NEW PAGE /narrow-side-passage-garden-home: planting for a narrow side passage at a house, with the service route kept clear
-- [ ] NEW PAGE /stadium-perimeter-planting: perimeter trees and planting for a stadium, with crowd and emergency routes clear
-- [ ] NEW PAGE /solar-farm-ground-cover: low ground cover and access lanes around a solar farm, with dust control
-- [ ] NEW PAGE /hotel-spa-courtyard-garden: quiet courtyard planting and a water sound for a hotel spa
-- [ ] NEW PAGE /lakeside-house-garden-planting: planting for a house on a lake edge, with wind and damp soil considered
-- [ ] NEW PAGE /motel-roadside-garden: roadside frontage planting and parking edge for a motel
-- [ ] NEW PAGE /conference-centre-forecourt-planting: forecourt planting for an exhibition or conference centre, clear of coach bays
-- [ ] NEW PAGE /highway-rest-area-shade-trees: shade trees and seating planting for a highway rest area
 - [ ] NEW PAGE /toll-plaza-greening: low planting and shade for a toll plaza, with lanes and sightlines clear
 - [ ] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
 - [ ] NEW PAGE /riverbank-erosion-planting-home: deep-rooted planting to slow erosion on a riverside property
@@ -153,6 +153,16 @@
 - [ ] NEW PAGE /canal-bank-tree-line: tree line planting along a canal bank, with access for maintenance kept open
 - [ ] NEW PAGE /cemetery-boundary-planting: boundary planting for a cemetery, with dignified low planting and access paths kept clear
 - [ ] NEW PAGE /gated-community-entry-planting: entry planting for a gated community, with gatehouse sightlines and guard lanes kept clear
+- [ ] NEW PAGE /mosque-courtyard-garden: ablution area drainage and shaded courtyard planting
+- [ ] NEW PAGE /school-playground-shade: shade trees and safe surfacing for a school playground
+- [ ] NEW PAGE /gym-outdoor-training-lawn: outdoor training lawn with drainage and shaded rest area
+- [ ] NEW PAGE /mall-car-park-island-trees: trees in car park islands with root space and lane sightlines
+- [ ] NEW PAGE /bus-terminal-forecourt-planting: forecourt planting for a bus terminal, with boarding bays kept clear
+- [ ] NEW PAGE /railway-station-platform-shade: platform-edge shade planting with track and crossing sightlines kept clear
+- [ ] NEW PAGE /cold-storage-yard-screen: screen planting for a cold storage yard, with loading and reefer access kept clear
+- [ ] NEW PAGE /sports-club-pool-surround: pool surround planting and shade for a sports club, with deck and changing routes clear
+- [ ] NEW PAGE /police-station-frontage-planting: frontage planting for a police station, with gate and vehicle sightlines clear
+- [ ] NEW PAGE /fire-station-apparatus-bay-planting: planting for a fire station forecourt, with apparatus bay turning space kept clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
