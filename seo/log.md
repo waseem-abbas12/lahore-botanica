@@ -170,19 +170,20 @@
 2026-12-22 NEW /equestrian-stable-garden
 2026-12-22 NEW /church-compound-garden
 2026-12-22 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
-2026-12-21 NEW /restaurant-rooftop-garden
-2026-12-21 NEW /factory-staff-canteen-garden
-2026-12-21 NEW /industrial-estate-boundary-trees
-2026-12-21 NEW /hotel-pool-deck-planting
-2026-12-21 NEW /cinema-entrance-planters
-2026-12-21 NEW /home-privacy-terrace-screen
-2026-12-21 NEW /home-lawn-drainage-fix
-2026-12-21 NEW /home-utility-area-screening
-2026-12-21 NEW /railway-station-platform-planters
-2026-12-21 NEW /diplomatic-residence-garden
-2026-12-21 SKIP 20 NEW PAGE items (near-duplicate of existing pages: hospital, school, clinic, university, indoor office, museum, mosque, gym, warehouse, home front lawn, showroom, driveway, salon, vet, yoga, court, guest house, hospital parking)
-2026-12-21 IMPROVE /islamabad: title now "Landscaping Company in Islamabad | Villas, Lawns | Free Site Visit"
-2026-12-21 IMPROVE /landscaping-price-pakistan: meta description adds soil work and rooftop waterproofing as cost factors, ends with Free Site Visit (no figures)
+2026-12-23 NEW /elderly-care-home-garden
+2026-12-23 NEW /accessible-garden-wheelchair-paths
+2026-12-23 NEW /narrow-side-passage-garden-home
+2026-12-23 NEW /stadium-perimeter-planting
+2026-12-23 NEW /solar-farm-ground-cover
+2026-12-23 NEW /hotel-spa-courtyard-garden
+2026-12-23 NEW /lakeside-house-garden-planting
+2026-12-23 NEW /motel-roadside-garden
+2026-12-23 NEW /conference-centre-forecourt-planting
+2026-12-23 NEW /highway-rest-area-shade-trees
+2026-12-23 IMPROVE / homepage title and description for "the living garden" brand query
+2026-12-23 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-23 SKIP /elderly-care-home-garden and /solar-farm-ground-cover from the 2026-12-21 second run: main published the same slugs on 2026-12-23, main kept
+2026-12-21 NEW /data-centre-perimeter-screening [all Pakistan, sector: industrial]
 2026-12-21 NEW /elderly-care-home-garden [all Pakistan, sector: care home]
 2026-12-21 NEW /solar-farm-ground-cover [all Pakistan, sector: industrial]
 2026-12-21 NEW /poultry-farm-shelterbelt [all Pakistan, sector: farm]
