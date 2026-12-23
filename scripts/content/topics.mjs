@@ -1859,28 +1859,244 @@ export const TOPICS = [
     services: ["landscape-design", "pergolas-gazebos", "hardscape-paving"]
   },
   {
-    slug: "narrow-side-passage-garden-home", kw: "narrow side passage garden house Pakistan meter box drainage",
-    title: "Narrow Side Passage Garden for a House | Free Site Visit",
-    desc: "Planting for a narrow side passage beside a house in Pakistan: keep the meter, gas and bin routes clear, pick slim plants and fix drainage. Book a Free Site Visit.",
-    badge: "🏡 Side Passage", h1a: "Narrow Side Passage", h1b: "Garden for Homes",
-    answer: "A narrow side passage at a house works best with slim, upright plants on the boundary side, a firm path kept clear for the meter box, gas line and bins, and a drain that carries water away from the wall. Beds are kept narrow and shallow, so the passage stays usable for people, trolleys and service visits, and the exact planting is agreed at a Free Site Visit after the passage is measured.",
-    lead: "Ghar ke side wale raaste mein jagah kam hoti hai, lekin theek planting se wo saaf, hari bhari aur kaam ki jagah ban sakti hai. Yahan dekhein ke kaise plan karein.",
-    image: "images/projects/cobblestone-walkway.jpg",
+    slug: "elderly-care-home-garden", kw: "elderly care home garden level paths handrails fragrant planting Pakistan",
+    title: "Elderly Care Home Garden: Level Paths & Handrails | Free Site Visit",
+    desc: "Garden for an elderly care home in Pakistan: level paths, handrails, fragrant planting and shaded seating. Plan it with a Free Site Visit.",
+    badge: "🏡 Elderly Care", h1a: "Elderly Care Home", h1b: "Garden Planning",
+    answer: "An elderly care home garden should have level, slip-resistant paths with handrails where there is any slope, shaded seating every short distance, and fragrant planting that residents can see and smell from the rooms. Paths and beds are designed so a walker or wheelchair can turn easily, and no planting stands where it could trip someone. The plan is set at a Free Site Visit after the care team walks the site with us.",
+    lead: "Buzurgon ke liye garden aisa ho jahan woh aaram se chal sakein, baith sakein aur phoolon ki khushboo mehsoos karein. Yahan dekhein ke care home ka garden kaise plan hota hai.",
+    image: "images/projects/villa-landscaping.jpg",
     sections: [
-      { h: "Measure the passage first", p: ["Before choosing plants, we measure the passage width at its narrowest point, the wall height on each side and how much daylight reaches the ground. A passage one metre wide needs a different plan from one two metres wide. We also note where the water tap, meter box, gas connection and dustbin sit, because those spots must stay reachable at all times."] },
-      { h: "Keep the service route clear", list: ["A firm, level path wide enough for a person and a trolley, with no planter stepping into it", "Meter boxes, valves and inspection covers left open and visible", "Gate and door swings checked so that beds do not block them", "Bin and water-tap access kept clear for daily use"] },
-      { h: "Choose slim and shade-tolerant plants", p: ["Most side passages get shade for part of the day, and a plastered wall reflects heat in summer. Upright and slim plants suit the narrow beds: a few shade-tolerant shrubs against the wall, low ground cover at the front edge, and climbers trained on wires rather than spreading over the path. Plants are chosen for their mature width, not the width when bought, so the passage does not close up after one season."] },
-      { h: "Drainage along the wall", p: ["A side passage often collects rainwater from the roof and the wall. A shallow channel or a gentle fall toward a drain keeps water away from the foundation and stops a soggy strip beside the wall. Beds are set slightly above the path, so soil does not wash onto the paving after rain, and the drain grate is kept free of leaves and mulch."] },
-      { h: "Lighting for safety", p: ["A low, weatherproof light along the passage helps at night without shining into bedrooms. Fixtures are placed out of the path of trolleys and bins, and cable runs are laid in conduit before the beds are filled, so no later digging is needed near the plants."] },
-      { h: "Watering without a hose across the path", p: ["Drip lines run along the bed edges, on a timer or a manual tap, so watering does not need a hose stretched across the passage. Drip also cuts waste on a narrow strip, where spray tends to run onto the path and the wall."] },
-      { h: "Booking a Free Site Visit", p: ["Send us photos of the passage, its width, the wall height and the position of the meter box and drain on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the passage and mark the service routes on site. Cost depends on the paving, drainage, planting, lighting and watering set-up, and we explain each factor at the visit."] }
+      { h: "Start with how residents move", p: ["We begin by walking the routes residents use every day: from the entrance to the dining room, from the rooms to the garden doors, and to the benches where families sit. The garden is shaped around these routes so that the easiest path is also the safest one."] },
+      { h: "Paths that are safe to walk and wheel", list: ["Level, firm surfaces with a non-slip finish that stays safe when wet", "Ramps with gentle gradients wherever the ground rises", "Handrails on both sides of any slope or step, at a comfortable height", "Path widths that allow a wheelchair and a carer to pass side by side", "Edges that are clearly marked so the lawn and the path are easy to tell apart"] },
+      { h: "Seating in the right places", p: ["Benches and shaded seats are placed about every short walk, so no one has to go far before they can rest. Seats have firm backs and arm support, and they sit in the shade of a tree or a pergola, away from the hottest hours of the day."] },
+      { h: "Fragrant planting at eye and nose level", p: ["Scented shrubs such as jasmine, rose and lavender-type plants are placed near seats and along paths so residents can enjoy them without bending or reaching. Planting is kept low and clear of the path edge, so branches do not catch walking sticks or clothing, and thorny plants are kept away from walking routes."] },
+      { h: "Light, water and night safety", p: ["Lighting follows the main paths and the entrance, with low, even light so that shadows do not confuse anyone walking after dark. Irrigation runs on timers set for early morning, so paths and lawns are dry and safe when residents go out."] },
+      { h: "Upkeep that keeps the garden safe", p: ["A maintenance plan covers mowing, edge trimming, leaf clearing and a daily check of the paths for loose slabs or wet patches. Pruning is done outside the times when residents are in the garden."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the site plan, the entrance, the room positions and any existing paths on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the garden with your care team. Cost depends on the path length, the ramps, the handrails, the seating, the planting, the lighting and the upkeep, and we explain each factor at the visit."] }
     ],
     faqs: [
-      { q: "What plants suit a narrow side passage?", a: "Slim, upright shrubs against the wall, shade-tolerant ground cover at the front edge and climbers on wires work well. The final list is agreed after the passage is measured at the Free Site Visit, because light and width change the choice." },
-      { q: "Gali ya side passage mein kya lagaya ja sakta hai?", a: "Side passage mein patli aur seedhi bhalki wali paudhe, deewar ke saath chhayadar shrub aur kinaron par ground cover lagaya ja sakta hai. Raasta khula rakha jata hai taake meter, gas aur bin tak pahunch aasan rahe." },
-      { q: "Will the garden block access to the meter box or gas line?", a: "No. Those spots are marked on site during the Free Site Visit and kept clear in the plan. Beds are set back from them so that maintenance staff can reach them without moving plants." }
+      { q: "Can an existing garden be made safer for residents?", a: "Often yes. Uneven slabs can be relaid, slopes can be fitted with handrails and ramps, and trip points can be cleared. We check the existing garden at the Free Site Visit and explain the options." },
+      { q: "Buzurgon ke garden mein kaun se paudhe rakhne chahiye?", a: "Khushboo wale aur kam kaatne wale paudhe behtar hain, jo raste se door aur bethne ki jagah ke paas hon. Har paudhe ko care team ke saath dekh kar chuna jata hai." },
+      { q: "Will the garden be easy to look after?", a: "Yes. Hardy planting, simple lawn areas and clear paths keep the routine light. A maintenance plan can be agreed with the care home team." }
     ],
-    services: ["landscape-design", "garden-maintenance", "irrigation-sprinkler-systems"]
+    services: ["landscape-design", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "accessible-garden-wheelchair-paths", kw: "accessible garden wheelchair paths raised beds home clinic Pakistan",
+    title: "Accessible Garden: Wheelchair Paths & Raised Beds | Free Site Visit",
+    desc: "Wheelchair-friendly garden paths and raised beds for a home or clinic in Pakistan, with level routes and safe turning space. Free Site Visit.",
+    badge: "♿ Accessible Garden", h1a: "Accessible Garden", h1b: "Wheelchair Paths & Raised Beds",
+    answer: "A wheelchair-friendly garden needs continuous level or gently sloping paths at least about 1.2 metres wide, turning spaces at the ends of routes, raised beds at a reachable height, and a firm, non-slip surface. The garden should be planned so a person in a wheelchair can reach the seats, the planters and the doorway without help. Exact dimensions are checked against the site at a Free Site Visit.",
+    lead: "Ghar ya clinic ka garden sab ke liye khula ho, chahe koi wheelchair par ho ya chhari ke sahare chalta ho. Yahan dekhein ke raste aur planters kaise plan kiye jate hain.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Plan the route before the planting", p: ["The first step is to map the route from the gate to the door, the seating and the garden features. Each route should be continuous, with no step, no loose gravel and no sudden drop. We measure the existing levels and mark where a ramp or a gentler slope is needed."] },
+      { h: "Path surfaces that roll and grip", list: ["Firm, smooth finishes that do not catch wheels or heels", "Non-slip surfaces that stay safe in wet weather", "Joints kept tight so small wheels do not drop into gaps", "Gentle gradients rather than steep ramps wherever possible", "Clear edges so a person knows where the path ends"] },
+      { h: "Raised beds at a reachable height", p: ["Raised beds bring the soil and the plants up to a height where a seated person can reach them. The height and the depth are agreed with the user, and the beds have a clear space underneath or beside them so a wheelchair can come close without strain."] },
+      { h: "Turning space and clear width", p: ["Paths are wide enough to pass another person, and there is space to turn at the ends of longer routes. Planting and furniture are kept back from the path edge so that the usable width is never reduced by branches or pots."] },
+      { h: "Doors, thresholds and access points", p: ["The garden door should have a level threshold or a small, safe ramp. The route from the car or the drop-off to the entrance is planned so it is the shortest and flattest one. Lighting is set along the route for evening use."] },
+      { h: "Planting and upkeep that stay clear", p: ["Plants are chosen for low maintenance and are kept clear of the path, so they do not grow over the route. Mowing and pruning follow a set schedule, and a regular check keeps the surfaces smooth and free of fallen leaves."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the site plan, the entrance, the door positions and any existing steps on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the route and the levels with you. Cost depends on the path length, the ramps, the surface, the raised beds, the lighting and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How wide should a wheelchair path be?", a: "A width of about 1.2 metres lets a wheelchair pass comfortably, and wider sections help where two people walk side by side. The exact layout depends on the site and is confirmed at the Free Site Visit." },
+      { q: "Ghar ke garden mein raised bed kitne unchi honi chahiye?", a: "Unchai us shakhs ke hisab se tay hoti hai jo garden use karega. Bed ki height aur gehrai Free Site Visit par naap kar tay ki jati hai." },
+      { q: "Can an existing garden be made accessible?", a: "Often yes, by adding ramps, relaying uneven paths and fitting raised beds. We check the levels on site and explain what is possible." }
+    ],
+    services: ["hardscape-paving", "landscape-design", "garden-maintenance"]
+  },
+  {
+    slug: "narrow-side-passage-garden-home", kw: "narrow side passage garden house service route Pakistan",
+    title: "Narrow Side Passage Garden for Homes | Free Site Visit",
+    desc: "Planting for a narrow side passage beside a house in Pakistan, with the service route, meter box and drain access kept clear. Free Site Visit.",
+    badge: "🏠 Home Garden", h1a: "Narrow Side Passage", h1b: "Garden for Homes",
+    answer: "A narrow side passage at a house can be planted with slim trees, compact shrubs and climbers on a trellis, as long as the service route, the meter box, the drain cover and the gate stay fully accessible. Planting is kept off the wall line where it could damage plaster, and the path is kept firm and level for carrying bags and bins. The layout is agreed at a Free Site Visit once the passage width and the service needs are measured.",
+    lead: "Ghar ki side passage aksar tang hoti hai, lekin wahan bhi hariyali aur khushbu ki jagah ban sakti hai. Yahan dekhein ke meter, drain aur gate ka rasta khula rakh kar garden kaise lagaya jata hai.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Measure the passage and its jobs", p: ["Before any planting, we measure the width and note what the passage has to do: carry the gas or water connection, reach the meter, take bins out, and drain rainwater. These jobs come first, and the garden is fitted around them."] },
+      { h: "Keep the service route open", list: ["A clear line for the meter, the gas and water points and the electric box", "Drain covers and inspection points kept free and easy to lift", "A gate that opens fully without catching on planting", "A firm, level path wide enough to carry bins and bags", "No planting over the drain line or the soakaway"] },
+      { h: "Planting that fits a narrow space", p: ["Slim trees, compact shrubs and climbers are chosen for narrow beds. Climbers grow on a trellis fixed a little away from the wall, so air can move and the plaster stays dry. Taller plants are kept to the far side, so the light still reaches the windows."] },
+      { h: "Wall, damp and drainage", p: ["Planting is set back from the wall so roots do not press on the foundation or lift the floor tiles. Beds are raised slightly where needed, and the soil falls away from the house so rainwater does not sit against the wall."] },
+      { h: "Light and security", p: ["A small light at the passage entrance and along the path makes the space safe at night without glare into the rooms. Planting is kept low near the gate so that the entrance stays visible from the street."] },
+      { h: "Simple upkeep", p: ["A narrow passage needs trimming a few times a year and clearing of leaves from the drain. We set the planting so that routine work can be done from the path, without moving heavy equipment through the house."] },
+      { h: "Booking a Free Site Visit", p: ["Send us a photo and the width of the passage, with the position of the meter, the drain and the gate, on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the passage with you. Cost depends on the path, the planting, the trellis, the drainage, the lighting and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can climbers damage the house wall?", a: "They can if they grow directly on the wall. A trellis fixed a little away from the wall keeps the climbers and the plaster apart, and the choice of climber matters too. We agree this at the Free Site Visit." },
+      { q: "Side passage mein meter aur gas ka rasta kaise khula rakhein?", a: "Meter, gas aur water ke points ke saamne ka rasta plan ke pehle tay hota hai. Koi bhi paudha un points ke samne nahi lagta." },
+      { q: "Will the passage stay usable for bins and deliveries?", a: "Yes. The path is kept firm and at least as wide as the passage allows, and the planting is set to the far side, so the route stays usable." }
+    ],
+    services: ["landscape-design", "landscape-lighting", "garden-maintenance"]
+  },
+  {
+    slug: "stadium-perimeter-planting", kw: "stadium perimeter planting trees crowd emergency routes Pakistan",
+    title: "Stadium Perimeter Planting: Trees & Crowd Routes | Free Site Visit",
+    desc: "Perimeter trees and planting for a stadium in Pakistan, with crowd, emergency and vehicle routes kept clear and low upkeep. Free Site Visit.",
+    badge: "🏟️ Stadium & Venues", h1a: "Stadium Perimeter", h1b: "Planting & Trees",
+    answer: "Stadium perimeter planting should use trees and shrubs set well back from the crowd routes, with emergency and vehicle lanes, gates and exits kept fully clear, and planting that is hardy enough to take heavy footfall and dust. Trees are chosen for shade and a tall, clean trunk, and low planting is kept at the edges so sightlines to the entrances stay open. The perimeter is planned at a Free Site Visit after the event, crowd and emergency routes are marked on the plan.",
+    lead: "Stadium ke aas-paas ke ped aur paudhe shade bhi dein aur rastay bhi khule rakhein. Yahan dekhein ke crowd, emergency aur gaadiyon ke raaste kaise plan hote hain.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Map the routes before any tree goes in", p: ["The plan starts with the routes that must stay open: crowd exits, emergency access, ambulance and fire lanes, vehicle drop-offs and the main gates. We mark these on the site plan and keep every tree and shrub outside them, with enough room for the canopy to grow without blocking the lane."] },
+      { h: "Trees that give shade and height", list: ["Tall trees with a clean trunk, lifted above head height", "Tree spacing that leaves room for growth and for emergency vehicles", "Roots kept away from paving, drains and foundations", "Deciduous and evergreen mix chosen for the local climate", "Trees set back from the perimeter wall and the gates"] },
+      { h: "Low planting at the edges", p: ["Shrubs and ground cover sit along the edges of the perimeter, where they hold the soil and cut dust. Heights are kept low near gates and corners so that stewards and security can see along the boundary. Thorny plants are kept away from the crowd routes."] },
+      { h: "Ground that takes heavy use", p: ["Soil along the perimeter is prepared for compaction and dust. Hardy grass or ground cover is used where people cross or wait, and bare edges are protected with edging so that the soil does not wash onto the path after rain."] },
+      { h: "Water and maintenance on event days", p: ["Irrigation is set on timers that avoid event hours, and the maintenance plan avoids match or event days. Leaf and litter clearing, pruning and tree checks are scheduled in the quiet period between events."] },
+      { h: "Lighting for the perimeter", p: ["Low lighting marks the routes and the gates after dark. Light is directed onto the paths and away from the stands and the homes around the venue, so it does not glare into surrounding buildings."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the stadium plan, the gate positions, the emergency routes and the event calendar on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the perimeter with your venue team. Cost depends on the length of the perimeter, the number of trees, the planting, the irrigation, the lighting and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the trees block emergency access?", a: "They should not. Trees and shrubs are placed outside the emergency lanes and gates, with room for the canopy to grow. The routes are marked on the plan and checked on site at the Free Site Visit." },
+      { q: "Stadium ke perimeter par kaun se ped lagane chahiye?", a: "Chhayadar aur saaf tane wale ped behtar hain, jo rastay se door lagaye jaate hain. Har ped ki jagah routes aur bijli ki lines dekh kar tay hoti hai." },
+      { q: "Can the planting be done without closing the venue?", a: "Yes. Planting is scheduled in phases between events, and the work area is fenced so that public routes stay open at all times." }
+    ],
+    services: ["commercial-society-landscaping", "lawn-grass-installation", "landscape-lighting"]
+  },
+  {
+    slug: "solar-farm-ground-cover", kw: "solar farm ground cover access lanes dust control Pakistan",
+    title: "Solar Farm Ground Cover and Access Lanes | Free Site Visit",
+    desc: "Low ground cover, access lanes and dust control around a solar farm in Pakistan, with panel rows and maintenance routes kept clear. Free Site Visit.",
+    badge: "☀️ Solar Sites", h1a: "Solar Farm", h1b: "Ground Cover & Access Lanes",
+    answer: "Around a solar farm, low ground cover and gravel or firm-soil access lanes keep dust down, stop soil washing into the panel rows, and leave clear routes for cleaning vehicles and maintenance crews. Planting stays low so it never shades the panels, and tall plants are kept away from the fence line and the inverter stations. The layout is agreed at a Free Site Visit after the panel rows, the cable runs and the vehicle routes are marked on the site plan.",
+    lead: "Solar farm ke beech ki zameen dhool aur kharaab mitti se bachi rahe, aur panel tak gaadi ka rasta bhi khula ho. Yahan dekhein ke ground cover aur access lanes kaise plan kiye jate hain.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Keep the panels free of shade", p: ["The first rule is that nothing planted grows tall enough to shade the panels. Ground cover is kept low and checked against the panel tilt and the sun path. Tall trees, if any, are placed well outside the array and the fence, where their shade cannot fall across the rows."] },
+      { h: "Ground cover for dust and erosion", list: ["Low, spreading ground cover between the panel rows", "Hardy grasses on slopes and drainage edges", "Mulch or gravel where planting would not take", "Soil stabilised on bare banks so it does not wash into the rows", "No plant that spreads onto cables, frames or inverter pads"] },
+      { h: "Access lanes for vehicles and crews", p: ["Firm access lanes run between the blocks of panels and around the perimeter, wide enough for cleaning vehicles and maintenance trucks. The lanes are graded so that water runs off them, and their surface is firm enough to carry the weight of the equipment in all weather."] },
+      { h: "Drainage and water runoff", p: ["Rainwater from the panels and the lanes is directed to shallow swales or outlets, so it does not cut channels through the ground cover. Drains are kept clear of planting, and the outlets are checked before the rainy season."] },
+      { h: "Cables, inverters and fences", p: ["Planting and lanes are set out around the cable trenches and inverter stations, with clear space for access and for the electrical team. The fence line is kept clear of climbing plants, so the fence stays visible and secure."] },
+      { h: "Simple upkeep", p: ["Maintenance focuses on mowing or trimming the ground cover to a set height, clearing debris from the lanes and checking for bare patches. The routine is planned around the cleaning schedule of the panels."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the site layout, the panel rows, the access points and the drainage on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the site with your operations team. Cost depends on the area to be covered, the lanes, the drainage, the ground cover, the fencing and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the ground cover shade the panels?", a: "It should not. Ground cover is kept low and chosen for its height, and it is checked against the panel tilt and the sun path before planting. We confirm the heights at the Free Site Visit." },
+      { q: "Solar farm ki dhool kaise kam ki jaati hai?", a: "Neeche ki zameen par low ground cover aur mulch lagaya jata hai, aur gaadi ke raaste pakke rakhe jate hain. Plan site ki zarurat ke hisab se tay hota hai." },
+      { q: "Can the lanes be built in stages?", a: "Yes. Lanes and ground cover can be laid in blocks, so each section is finished and checked before the next one starts. The phasing is agreed at the Free Site Visit." }
+    ],
+    services: ["hardscape-paving", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "hotel-spa-courtyard-garden", kw: "hotel spa courtyard garden quiet planting water sound Pakistan",
+    title: "Hotel Spa Courtyard Garden with Water Sound | Free Site Visit",
+    desc: "Quiet courtyard planting and a soft water sound for a hotel spa in Pakistan, with privacy, shade and low upkeep. Plan it at a Free Site Visit.",
+    badge: "🧖 Hotel Spa", h1a: "Hotel Spa Courtyard", h1b: "Garden & Water Sound",
+    answer: "A hotel spa courtyard garden works best with calm, layered planting that gives privacy from neighbouring rooms, a small water feature with a soft sound, and shaded seating away from the pool and service doors. The planting is kept to a few well-chosen species in clean lines, and the water is recirculated to save water and keep the sound gentle. The courtyard is planned at a Free Site Visit once the spa layout, the guest views and the service routes are checked on site.",
+    lead: "Spa ka courtyard aisa ho jahan mehmaan aaraam kar sakein, shor kam ho aur paani ki halki awaaz sukoon de. Yahan dekhein ke spa ka garden kaise plan hota hai.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Design for quiet and privacy", p: ["The courtyard is planned so guests in the spa cannot see straight into neighbouring rooms, and the planting screens the view while keeping the space light. Tall, dense planting is placed on the boundary, and lower, softer planting sits in front of the treatment rooms."] },
+      { h: "A water feature with a gentle sound", list: ["A small, low wall or bowl that makes a soft, steady sound", "A recirculating pump so water is reused and not wasted", "Sound kept low so it covers street noise without becoming loud", "Edges finished so guests and staff can walk around safely", "Water kept away from electrical points and from the service route"] },
+      { h: "Planting that suits a spa", p: ["Plants are chosen for calm colour and gentle scent, with a few well-placed species rather than many. Shade trees and climbers soften the walls, and the planting is kept clear of the path so guests are never brushed by leaves or thorns."] },
+      { h: "Seating, shade and light", p: ["Shaded seats sit near the water, and lighting is low and warm so the courtyard feels calm in the evening. Light is kept off the rooms and directed onto the paths and the seating."] },
+      { h: "Service routes kept apart", p: ["Linen, kitchen and maintenance routes are kept away from the courtyard's main view. The garden door and the service door are placed so that staff can work without crossing the guest area during treatment hours."] },
+      { h: "Upkeep that does not disturb guests", p: ["Pruning, leaf clearing and pump checks are scheduled in quiet hours, and the water is kept clean with a regular routine. The team works quietly and keeps tools out of sight during guest hours."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the spa plan, the room positions, the service routes and any existing courtyard on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the courtyard with your hotel team. Cost depends on the courtyard size, the water feature, the planting, the lighting, the pump and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the water feature need a lot of water?", a: "A recirculating system uses far less water than a fresh-fill one, because the water is reused. The pump and the feature are sized for the courtyard and confirmed at the Free Site Visit." },
+      { q: "Spa courtyard mein paani ki awaaz kitni rakhni chahiye?", a: "Awaaz halki aur sthir rakhi jati hai, taake sadak ka shor dhak jaye aur mehmaan ko takleef na ho. Feature ka size courtyard ke hisab se tay hota hai." },
+      { q: "Can the courtyard be lit for evening use?", a: "Yes. Low, warm lighting along the paths and the seating makes the courtyard calm after dark, without glare into the rooms. The lighting plan is agreed at the Free Site Visit." }
+    ],
+    services: ["water-features-fountains", "landscape-design", "landscape-lighting"]
+  },
+  {
+    slug: "lakeside-house-garden-planting", kw: "lakeside house garden planting wind damp soil Pakistan",
+    title: "Lakeside House Garden Planting: Wind & Damp Soil | Free Site Visit",
+    desc: "Garden planting for a house on a lake edge in Pakistan, planned for wind, damp soil and high water. Book a Free Site Visit.",
+    badge: "🌊 Lakeside Homes", h1a: "Lakeside House", h1b: "Garden Planting",
+    answer: "A lakeside house garden needs wind-tolerant trees and shrubs set back from the water, damp-tolerant planting on the lower ground, and drier raised beds on the house side. The soil is tested for moisture and drainage, and the levels are set so that rainwater and lake water do not flood the house or the beds. The planting plan is agreed at a Free Site Visit after the water line, the wind direction and the soil are checked on site.",
+    lead: "Jheel ya paani ke kinaare ka ghar hawa aur geeli zameen ke saath aata hai. Yahan dekhein ke aisi jagah par garden kaise plan hota hai, taake paudhe bhi bachein aur ghar bhi.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Read the water line and the wind", p: ["Before any planting, we note how high the water rises in wet seasons, which way the wind blows, and where the sun falls. These three things decide where tall trees can stand, where shrubs need shelter, and where the lawn can go."] },
+      { h: "Planting zones from water to house", list: ["Water edge: damp-tolerant, deep-rooted planting that holds the bank", "Middle ground: wind-tolerant shrubs and trees set back from the edge", "House side: raised beds, paths and seating on firmer, drier soil", "Boundary: dense planting that breaks the wind and the view", "No planting that would block the view of the water from the main rooms"] },
+      { h: "Soil, drainage and levels", p: ["Lakeside soil can be heavy and wet, so we test drainage and set the levels so that water moves away from the house. Raised beds and a gravel base can carry planting through wet months, and a simple drain or swale takes surplus water to a safe outlet."] },
+      { h: "Wind protection without a wall", p: ["Shelter belts of trees and shrubs slow the wind without a solid wall, which can create strong gusts on the far side. Planting is set in staggered rows, so the wind is softened and the plants stay strong."] },
+      { h: "Paths, lawns and edges", p: ["Paths are kept firm and raised slightly above the wettest ground. Lawns are chosen for wet-season tolerance, and edges are set so that soil does not wash into the water after heavy rain."] },
+      { h: "Maintenance through wet and dry seasons", p: ["The maintenance plan changes with the seasons. In wet months the focus is drainage clearing and checking for waterlogged patches. In dry months, irrigation is set on timers, and mulch keeps the beds moist."] },
+      { h: "Booking a Free Site Visit", p: ["Send us a photo of the water edge, the house position, the wind direction and the existing trees on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the site with you in person. Cost depends on the drainage, the raised beds, the planting, the shelter belt, the paths and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting near the lake be damaged in the wet season?", a: "Plants are chosen for damp soil and set in the right zones, and raised beds keep the roots out of the wettest ground. The choice is confirmed on site at the Free Site Visit." },
+      { q: "Jheel ke kinaare ghar ki zameen ka paani kaise nikala jaye?", a: "Zameen ki level aur drainage ke hisab se paani ko ghar se door le jane ka rasta banaya jata hai. Plan Free Site Visit par zameen dekh kar tay hota hai." },
+      { q: "Can the garden be planned to suit a windy site?", a: "Yes. Staggered shelter planting and low hedges slow the wind without creating gusts, and the plan is set for the wind direction seen on site." }
+    ],
+    services: ["landscape-design", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "motel-roadside-garden", kw: "motel roadside garden frontage parking edge planting Pakistan",
+    title: "Motel Roadside Garden: Frontage & Parking Edge | Free Site Visit",
+    desc: "Roadside frontage planting and a clean parking edge for a motel in Pakistan, with signage and car access kept clear. Free Site Visit.",
+    badge: "🛏️ Motels & Stays", h1a: "Motel Roadside", h1b: "Garden & Parking Edge",
+    answer: "A motel roadside garden should have a clean frontage that welcomes guests, low planting that keeps the signage and the car entrance clearly visible, and a neat parking edge with planters or kerbs that protect the beds from vehicles. Shade trees are set back from the road and the parking bays, and the whole frontage is planned so that cars can turn and exit safely. The plan is set at a Free Site Visit once the entrance, the signage and the parking layout are marked on site.",
+    lead: "Motel ka saamne ka hissa gaadi chalane walon ko nazar aaye, aur mehmaan ko aaram se gaadi khadi karne ki jagah mile. Yahan dekhein ke roadside garden kaise plan hota hai.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "A frontage that reads from the road", p: ["Guests and drivers see the frontage first, so the planting is kept low near the signage and the entrance. A clear line of sight from the road to the sign is kept at all times, and taller planting is set back where it frames the building without covering the name."] },
+      { h: "Parking edges that protect the beds", list: ["Kerbs or planters that stop cars from driving onto the beds", "Edge planting kept low so doors can open freely", "Clear sightlines for reversing and for pedestrians", "Bays marked so the planting does not hide the bay lines", "Drainage kept clear so water does not sit in the car park"] },
+      { h: "Shade trees and seating", p: ["Trees are placed in the islands between bays or at the frontage, set back from the road so their roots stay clear of the kerbs and the drains. Shaded seats near the reception let guests wait comfortably."] },
+      { h: "Dust, noise and the road", p: ["Hardy shrubs along the road edge cut dust and soften traffic noise. They are kept low enough that drivers can see pedestrians and exits, and they are trimmed on a routine that keeps the edge tidy."] },
+      { h: "Lighting for the entrance and the car park", p: ["Low, even lighting marks the entrance, the sign and the parking bays after dark. Light is directed onto the car park and the path, not into the road or the rooms."] },
+      { h: "Upkeep for a busy frontage", p: ["A weekly routine covers litter clearing, edge trimming, watering and checks of the kerbs and planters. Work is scheduled outside the busiest check-in hours."] },
+      { h: "Booking a Free Site Visit", p: ["Send us a photo of the frontage, the sign position, the parking layout and the road edge on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the frontage with your team. Cost depends on the frontage length, the kerbs, the planting, the shade trees, the lighting and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the planting hide the motel sign?", a: "It should not. Planting near the sign is kept low, and taller trees are set back so the sign stays visible from the road. We check the sightlines on site at the Free Site Visit." },
+      { q: "Motel ke saamne gaadi khadi karne ki jagah kaise banayein?", a: "Parking bays ko clear rakha jata hai aur beds ko kerb ya planter se bachaya jata hai. Layout site par gaadiyon ke raaste dekh kar tay hota hai." },
+      { q: "Can the garden be done in stages?", a: "Yes. The frontage can be planted first and the parking edge later, so the work can follow the guest flow. The phasing is agreed at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-lighting", "garden-maintenance"]
+  },
+  {
+    slug: "conference-centre-forecourt-planting", kw: "conference centre forecourt planting exhibition coach bays Pakistan",
+    title: "Conference Centre Forecourt Planting: Coach Bays Clear | Free Site Visit",
+    desc: "Forecourt planting for a conference or exhibition centre in Pakistan, with coach bays, drop-off and entrances kept clear. Free Site Visit.",
+    badge: "🎪 Conference Centres", h1a: "Conference Centre", h1b: "Forecourt Planting",
+    answer: "A conference centre forecourt needs planting that frames the entrance without blocking coach bays, drop-off lanes or the queue space at the doors. Planters and beds sit at the edges of the forecourt, tall trees are set back from the building and the lanes, and the paving stays firm and level for crowds and trolleys. The forecourt is planned at a Free Site Visit after the event flow, the coach routes and the queue space are marked on site.",
+    lead: "Conference centre ka saamne ka hissa mehmaanon ke liye pehli nazar ban'ta hai. Yahan dekhein ke coach bays aur queue ka raasta khula rakh kar forecourt ko kaise sajaya jata hai.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Plan the event flow first", p: ["The forecourt is shaped by how people arrive and leave: coaches and cars drop off, guests queue at the doors, and staff move between the forecourt and the car park. We walk these movements with your event team, and the planting is placed around them."] },
+      { h: "Keep the lanes and bays clear", list: ["Coach bays and turning circles kept free of planting", "Drop-off lane with a clear kerb line", "Queue space at the doors, with planting set back from the walk", "Entrance and emergency exits never blocked", "Bollards or planters used only where they will not trap a vehicle"] },
+      { h: "Planters that frame the entrance", p: ["Large planters and low beds sit either side of the entrance and along the building front. Their height is chosen so they do not hide the signage or the doors, and they are set on a firm base that can take the weight of the crowd and any event dressing."] },
+      { h: "Trees and shade for waiting areas", p: ["Trees are placed in the corners of the forecourt and set back from the lanes, so their canopy shades the waiting areas without dropping debris onto the coach route. Seating under the shade is arranged so that people do not block the doors."] },
+      { h: "Paving that carries crowds", p: ["The paving is firm, level and non-slip, with drainage that clears water after rain. Joints are tight, and planting edges are set so that the paving does not lift from roots."] },
+      { h: "Upkeep between events", p: ["Maintenance is planned between events, with leaf clearing, pruning and bed care scheduled in quiet periods. Irrigation is set on timers that avoid the times of arrival and departure."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the forecourt plan, the coach bay positions, the entrances and your typical event calendar on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the forecourt with your event team. Cost depends on the paving, the planters, the trees, the drainage, the lighting and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the planting block the coach bays?", a: "No. Coach bays, turning circles and drop-off lanes are marked on the plan first, and the planting is set outside them. We confirm the clearances on site at the Free Site Visit." },
+      { q: "Conference centre ke saamne planters kitne bade hone chahiye?", a: "Planters ka size entrance, signage aur crowd ke raste ke hisab se tay hota hai. Unchai utni rakhi jati hai ke darwaza aur sign dikhte rahein." },
+      { q: "Can the forecourt be refreshed between events?", a: "Yes. Planters and seasonal planting can be changed quickly between events, and the base is kept firm so that the forecourt stays ready for the next programme." }
+    ],
+    services: ["commercial-society-landscaping", "hardscape-paving", "landscape-lighting"]
+  },
+  {
+    slug: "highway-rest-area-shade-trees", kw: "highway rest area shade trees seating planting Pakistan",
+    title: "Highway Rest Area Shade Trees and Seating | Free Site Visit",
+    desc: "Shade trees and seating planting for a highway rest area in Pakistan, with parking, toilets and road sightlines kept clear. Free Site Visit.",
+    badge: "🛣️ Rest Areas", h1a: "Highway Rest Area", h1b: "Shade Trees & Seating",
+    answer: "A highway rest area needs shade trees and seating planting placed away from the road edge, the parking bays and the access to toilets and shops, so that drivers and families can rest without blocking the lanes or the sightlines. Trees are chosen for deep shade, strong roots and tolerance of dust and heat, and seats sit in the shade with a clear view of the parking. The layout is agreed at a Free Site Visit after the lanes, the parking and the sightlines are marked on site.",
+    lead: "Highway par safar ke beech rukne ki jagah par chhaon aur baithne ka aaram hona chahiye, lekin gaadi aur road ka raasta bhi khula rahe. Yahan dekhein ke rest area ka garden kaise plan hota hai.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Keep the road and the lanes clear", p: ["The first step is to mark the lanes, the parking bays, the access road and the sightlines from the highway. No tree or shrub is placed where it could hide a vehicle entering or leaving, and the planting is set back from the edge of the road so that it does not fall onto the carriageway."] },
+      { h: "Trees for shade and heat", list: ["Deep-shade trees with spreading crowns chosen for the local heat", "Strong, deep roots that stay clear of paving and drains", "Hardy species that tolerate dust and long dry spells", "Canopies raised high enough for lorries and buses to pass", "Trees set in islands that protect them from vehicles"] },
+      { h: "Seating in the shade", p: ["Benches and shaded seats are placed where families can rest in the shade and still see their vehicles. Seats are set on a firm, level base, and the planting behind them is kept low so that people are not hidden from the parking."] },
+      { h: "Dust, noise and roadside edges", p: ["Hardy shrubs along the road edge cut dust and make the rest area more comfortable. They are kept low enough to keep sightlines open, and their edges are trimmed on a set routine."] },
+      { h: "Water, paving and drainage", p: ["Irrigation is set on timers for the cool hours, and the tree pits are mulched to keep moisture in the ground. Paths to the toilets and shops are firm and well drained, and water is kept away from the parking surface."] },
+      { h: "Lighting and safety", p: ["Low lighting marks the paths, the seating and the parking at night, with light directed away from the road so that it does not dazzle drivers. The planting is kept clear of the lighting so it is not hidden."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the layout of the rest area, the lanes, the parking and the road edge on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the site with your team. Cost depends on the number of trees, the seating, the paving, the irrigation, the lighting and the upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the trees block drivers' view of the road?", a: "They should not. Trees are set back from the road edge and the lanes, and their position is checked from the highway at the Free Site Visit." },
+      { q: "Highway rest area mein chhaon wale ped kaise lagayein?", a: "Ped lanes aur parking se door, aisi jagah lagaye jaate hain jahan unki jad pakki zameen mein rahe aur gaadi ka raasta khula rahe. Har jagah site par tay hoti hai." },
+      { q: "Can the planting survive the heat?", a: "Yes, when hardy species are chosen, the tree pits are mulched and irrigation is set on timers. The species are confirmed with you at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "pergolas-gazebos"]
   },
   {
     slug: "basement-light-well-garden", kw: "basement light well garden house Pakistan drainage shade plants",
@@ -1929,54 +2145,6 @@ export const TOPICS = [
       { q: "Does planting on a roof affect the solar panel warranty?", a: "We do not give warranty advice for panels. The planting is set back from the array and its fixings, and the panel supplier's guidance should be checked as well. We can lay out the roof so that the access the panels need stays clear." }
     ],
     services: ["rooftop-terrace-gardens", "vertical-gardens", "landscape-design"]
-  },
-  {
-    slug: "hotel-spa-courtyard-garden", kw: "hotel spa courtyard garden water feature Pakistan guest privacy",
-    title: "Hotel Spa Courtyard Garden with Water Sound | Free Site Visit",
-    desc: "A quiet hotel spa courtyard in Pakistan with calm planting, a soft water sound, guest privacy and clean sightlines from treatment rooms. Book a Free Site Visit.",
-    badge: "🧖 Hotel Spa", h1a: "Hotel Spa Courtyard", h1b: "Garden Design",
-    answer: "A hotel spa courtyard garden is planted for calm, privacy and easy upkeep, with soft green edges, shaded seating, a small water feature with a gentle sound and planting that stays clear of treatment-room windows. Materials are non-slip and easy to clean, and the plant list is limited to species that guests can brush against safely, with the design agreed at a Free Site Visit after the courtyard and room windows are walked with the hotel team.",
-    lead: "Hotel ke spa ki courtyard mein sukoon ka ehsas ho, paani ki halki awaaz ho, aur mehmanon ko hari bhari jagah mile. Yahan dekhein ke aisi jagah kaise plan hoti hai.",
-    image: "images/projects/resort-patio.jpg",
-    sections: [
-      { h: "Start with the sightlines", p: ["A spa courtyard is seen from treatment-room windows, corridors and the lounge. We map the view from each window first, then place tall planting and screens so that guests have privacy without a closed-in feel. Service routes for towels, linen and staff are kept separate from the guest seating."] },
-      { h: "Water sound without the noise", p: ["A small water feature gives a soft, steady sound that softens traffic and kitchen noise. The pump is sized for a gentle flow, the basin sits on a level base, and the sump is hidden in the planting. The water is kept clean with a filter, and the basin edge is shallow and rounded for safety."] },
-      { h: "Planting for calm and touch", list: ["Soft-leaved shrubs and ground covers that are safe to brush against", "Scented plants placed near seats, not near air intakes or doors", "Ferns and shade plants in the cooler corners", "No plants with thorns or toxic sap within reach of guest seating", "Plants chosen for guest safety first, then for looks"] },
-      { h: "Shade and seating", p: ["Seats are set in dappled shade under a small tree or a pergola, with a view of the water. Shade is checked at several times of day, because a courtyard that is sunny at noon can be in shadow by late afternoon."] },
-      { h: "Paving and slip safety", p: ["Floors near water and treatment areas need non-slip finishes, laid to a drainage fall. Edges are kept level, and planters do not step out into walkways. Lighting is low and warm, placed so that it does not shine into rooms."] },
-      { h: "Upkeep without disturbing guests", p: ["Pruning, leaf clearing and pump checks are scheduled outside peak spa hours, on a set routine the hotel can plan around. We agree that routine in writing, so the team knows when the courtyard is worked on."] },
-      { h: "Booking a Free Site Visit", p: ["Send us the courtyard plan, the room window positions, the spa layout and any photos on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the hotel team to walk the courtyard. Cost depends on the paving, the water feature, the planting, the lighting and the upkeep routine, and we explain each factor at the visit."] }
-    ],
-    faqs: [
-      { q: "Can a water feature be added to a spa courtyard?", a: "Yes. A small water feature with a gentle pump can be planned with a filter and a safe, shallow edge. The pump size, the noise level and the power route are checked at the Free Site Visit." },
-      { q: "Hotel spa ke liye kaunse paudhe safe hain?", a: "Narm patton wale aur khushbu wale paudhe seating se door lagaye jate hain, jo zehreele na hon aur kanton se mukt hon. Har paudhe ki final list mehmanon ki safety ke hisaab se tay hoti hai." },
-      { q: "Will the courtyard planting block the spa windows?", a: "No. Tall planting is placed after checking the sightline from each treatment window, so the rooms keep their privacy while the light and the view stay open." }
-    ],
-    services: ["landscape-design", "water-features-fountains", "landscape-lighting"]
-  },
-  {
-    slug: "motel-roadside-garden", kw: "motel roadside garden parking edge planting Pakistan frontage",
-    title: "Motel Roadside Garden and Parking Edge | Free Site Visit",
-    desc: "Roadside frontage planting and parking-edge greenery for a motel in Pakistan, with a visible sign, safe driveway sightlines and low upkeep. Book a Free Site Visit.",
-    badge: "🛏️ Motel Frontage", h1a: "Motel Roadside", h1b: "Garden & Parking Edge",
-    answer: "A motel roadside garden is planned to make the entrance easy to find, keep the sign and the parking bays visible, and shade the parking edge with hardy planting that handles road dust and heat. Tall planting is kept back from the driveway and the road sightline, and the plant list is limited to species that survive summer heat and exhaust fumes, with the layout agreed at a Free Site Visit after the frontage, sign and parking are measured.",
-    lead: "Motel ke samne ki jagah saaf, hari aur aasan pehchan wali honi chahiye. Gaari parking aur sign dono nazar aayein, aur sadak se nazar na rukay.",
-    image: "images/projects/commercial-park.jpg",
-    sections: [
-      { h: "Make the entrance easy to find", p: ["Guests often arrive from a main road at speed. The sign, the entrance and the turn into the driveway must be visible from both directions. Planting near the sign is kept low and cut to a set height, so the lettering is not hidden by growth after one season."] },
-      { h: "Sightlines at the driveway", list: ["Clear view for cars leaving the driveway in both directions", "Planting kept low within the driveway splay", "Tree canopies set high enough for vehicles and signs", "No shrub that grows onto the road edge or footpath"] },
-      { h: "Parking edge greenery", p: ["A row of shade trees or shrubs along the parking edge cuts the heat on parked cars and gives guests shade. Trees are chosen for a clean canopy and for roots that do not lift the car park surface. Kerb edges and wheel stops are checked, so that planting does not push against them."] },
-      { h: "Plants for dust and heat", p: ["Roadside motel planting needs hardy plants that handle dust, heat and exhaust fumes. We choose species that do well in Pakistani summers and need little water. Dust-catching foliage is avoided near the entrance, and leaves are brushed or washed at regular intervals."] },
-      { h: "Watering the roadside strip", p: ["Drip lines run along the bed edges and around the parking islands, on a timer. Water is kept off the road and the footpath, so that the surface does not stay wet or slippery."] },
-      { h: "Lighting and night safety", p: ["Low lights along the entrance path and the parking edge make the site safe at night. Fixtures are placed so that they do not dazzle drivers on the road or shine into guest windows."] },
-      { h: "Booking a Free Site Visit", p: ["Send us photos of the frontage, the sign, the driveway and the parking layout on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to check the sightlines and the parking edge. Cost depends on the planting, the paving edges, the irrigation, the lighting and the upkeep, and we explain each factor at the visit."] }
-    ],
-    faqs: [
-      { q: "Will the planting block the motel sign or driveway?", a: "No. The sign, the driveway and the sightline splay are marked on site at the Free Site Visit, and planting in those zones is set back and kept low." },
-      { q: "Motel ke parking mein kaunse darakht lagaye ja sakte hain?", a: "Saaf chhatri wale aur jo parking patti ko na todein, aise darakht chune jate hain. Gaari par patte aur dhool kam girne wali kism ko tarjeeh di jati hai, aur final list site par tay hoti hai." },
-      { q: "How do you keep the roadside strip low maintenance?", a: "Hardy planting, drip watering on a timer and a set pruning and leaf routine keep the strip manageable. A maintenance plan can be agreed with the owner after the Free Site Visit." }
-    ],
-    services: ["commercial-society-landscaping", "landscape-design", "landscape-lighting"]
   },
   {
     slug: "ev-charging-station-forecourt", kw: "EV charging station forecourt planting Pakistan bays cable routes",
