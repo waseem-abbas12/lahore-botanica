@@ -1222,7 +1222,8 @@ export const TOPICS = [
     faqs: [
       { q: "How tall can roundabout planting be?", a: "The safe height depends on the sightline distance and the road layout on each approach. We set a height limit for each arm of the roundabout at the Free Site Visit and mark it on the plan." },
       { q: "Roundabout ke beech ka paudha sadak ko dhundla to nahi karega?", a: "Agar planting low rakhi jaye aur kinaron par sightline mehfooz ho, to nazar saaf rehti hai. Hum har approach ka sightline check karte hain aur sirf wohi paudhay lagate hain jo unki hadd mein rahen." },
-      { q: "Who maintains the roundabout after planting?", a: "The maintenance routine is agreed before handover. It covers cutting, weeding, watering and replacing plants, and sets out who does each task and how often." }
+      { q: "Who maintains the roundabout after planting?", a: "The maintenance routine is agreed before handover. It covers cutting, weeding, watering and replacing plants, and sets out who does each task and how often." },
+      { q: "Does a roundabout scheme need road authority approval?", a: "Planting on a public roundabout is normally agreed with the road or municipal authority before work starts. We prepare the layout and sightline plan so the request can be made with clear drawings." }
     ],
     services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "garden-maintenance"]
   },
@@ -1268,7 +1269,8 @@ export const TOPICS = [
     faqs: [
       { q: "How wide should a footpath be to take planters?", a: "There is no single width. Planters must leave a clear path that is comfortable for pedestrians, including wheelchairs and pushchairs. We measure the footpath at the Free Site Visit and mark where planters can go." },
       { q: "Dukan ke samne planter rakhne se customer ko rukawat to nahi hogi?", a: "Agar planter dukan ke darwaze aur bordh se hat kar aur footpath ki clear width ke bahar rakha jaye to rukawat nahi hoti. Hum har dukan ke samne ki jagah dekh kar layout tay karte hain." },
-      { q: "Who waters the shopfront planters?", a: "The watering routine is agreed before work starts. It can be a tap by each planter, a drip line on a timer, or a regular visit from the maintenance team, and we explain the options at the visit." }
+      { q: "Who waters the shopfront planters?", a: "The watering routine is agreed before work starts. It can be a tap by each planter, a drip line on a timer, or a regular visit from the maintenance team, and we explain the options at the visit." },
+      { q: "Does a planter on a public footpath need permission?", a: "Planters on a public footpath usually need the local authority's permission. Check with the municipal office before anything is placed on the footway, and we can set out the layout you take to them at the Free Site Visit." }
     ],
     services: ["commercial-society-landscaping", "garden-maintenance", "irrigation-sprinkler-systems"]
   },
@@ -1360,7 +1362,8 @@ export const TOPICS = [
     faqs: [
       { q: "Will planters block the entrance of a small office?", a: "They will not, if the clear route is measured first and the planters sit to the side of the door and off the steps. We mark the route at the Free Site Visit before any planter is placed." },
       { q: "Office ke samne planter rakhne se staff ko rukawat to nahi hogi?", a: "Agar planter seedhiyon se hat kar aur darwaze ke bahar ki taraf rakha jaye, to rasta khula rehta hai. Hum entrance ki width naap kar hi jagah tay karte hain." },
-      { q: "Do the plants need much care?", a: "Most frontage plants need regular watering and a light trim. A simple routine is agreed before handover, and a drip line cuts the work of watering." }
+      { q: "Do the plants need much care?", a: "Most frontage plants need regular watering and a light trim. A simple routine is agreed before handover, and a drip line cuts the work of watering." },
+      { q: "Can you plan a frontage for an office outside Lahore?", a: "Yes, we serve clients across Pakistan. Send the frontage photos and entrance measurements on WhatsApp, and we will confirm what can be planned remotely and what needs a Free Site Visit." }
     ],
     services: ["landscape-design", "garden-maintenance", "irrigation-sprinkler-systems"]
   },

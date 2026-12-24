@@ -335,7 +335,7 @@ export const SERVICES = [
     metaTitle: 'Commercial & Housing Society Landscaping in Pakistan',
     metaDesc: 'Landscaping for housing societies, parks, boulevards, offices, hotels, schools and plazas in Pakistan: design, plantation, irrigation and maintenance contracts.',
     intro: [
-      'Commercial and society projects need durable designs, clear drawings and a team that can deliver to a schedule. Hum parks, green belts, boulevards, office campuses, hotels, schools aur plazas par kaam karte hain.',
+      'We design, plant, irrigate and maintain landscapes for commercial and housing societies, including parks, green belts, boulevards, office campuses, hotels, schools and plazas. Commercial projects need durable designs, clear drawings and a team that can keep to a schedule.',
       'We focus on hardy plant choices, efficient irrigation, safe hardscape and a maintenance plan that keeps the site looking good long after handover.'
     ],
     includes: [

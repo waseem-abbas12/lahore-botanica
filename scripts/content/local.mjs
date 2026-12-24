@@ -167,6 +167,7 @@ export const LOCAL_PAGES = {
     lead: 'Lahore ke garden ko har mausam me alag kaam chahiye. Yeh hai saal bhar ka andaza.',
     facts: [['Busiest period', 'Spring growth and the monsoon'], ['Summer priority', 'Water and mulch, not hard pruning'], ['Plan cost', 'By garden size and visit frequency']],
     sections: [
+      { h: 'Short answer', p: ['Garden maintenance in Lahore is a seasonal routine: mowing, watering, feeding, pruning, drain clearing in the monsoon and dust washing in winter. It is agreed as a monthly plan after a Free Site Visit.'] },
       { h: 'Lahore maintenance calendar', list: ['February to April: scarify, top-dress, begin feeding, prune after frost risk passes', 'May and June: deep early watering, higher mowing, mulch beds, watch for mites and mealybug', 'July to September: frequent mowing, clear drains, check fungus, remove weeds before they seed', 'October and November: overdue pruning, sow winter annuals, reduce water as it cools', 'December and January: rinse smog dust off leaves, little water, service tools and irrigation'] },
       { h: 'What to check between visits', p: ['Patto ka peela hona, mitti me paani khara rehna aur keeron ke chipchipe nishan jaldi batayein. Photo WhatsApp karne se agli visit par sahi samaan saath aa sakta hai.'] }
     ],
