@@ -194,3 +194,19 @@
 2026-12-24 NEW /tennis-court-surround-planting
 2026-12-24 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
 2026-12-24 QUEUE added 6 buyer-question FAQ items (open FAQ count back to 6)
+2026-12-24 NEW /ev-charging-station-forecourt (all Pakistan; sector: EV charging forecourt)
+2026-12-24 NEW /cricket-academy-nets-surround (all Pakistan; sector: sports academy)
+2026-12-24 NEW /library-reading-garden (all Pakistan; sector: public library)
+2026-12-24 NEW /bridge-approach-slope-planting (all Pakistan; sector: infrastructure slope)
+2026-12-24 NEW /canal-bank-tree-line (all Pakistan; sector: canal and riverside)
+2026-12-24 NEW /gated-community-entry-planting (all Pakistan; sector: housing society)
+2026-12-24 NEW /mosque-courtyard-garden (all Pakistan; sector: religious building)
+2026-12-24 NEW /school-playground-shade (all Pakistan; sector: school)
+2026-12-24 NEW /gym-outdoor-training-lawn (all Pakistan; sector: fitness centre)
+2026-12-24 NEW /mall-car-park-island-trees (all Pakistan; sector: retail car park)
+2026-12-24 IMPROVE /landscaping-price-pakistan (all Pakistan): FAQ "How do I start a project?" replaced with "What should I prepare before the Free Site Visit?"; title and description unchanged (top 5 position)
+2026-12-24 IMPROVE /blog/landscaping-cost-pakistan (all Pakistan): maintenance-routine FAQ added; no figures
+2026-12-24 IMPROVE /blog/plants-for-heat-and-smog-pakistan (all Pakistan): indoor plant heading no longer implies air cleaning, matching the FAQ
+2026-12-24 SKIPPED IMPROVE /islamabad and / (homepage): reviewed, no change qualified this run
+2026-12-24 QUEUE ticked 10 NEW PAGE items; 10 distinct added back (open NEW count 30)
+2026-12-24 TALLY NEW pages logged to date: 131 (today 10, all Pakistan; no Lahore or Islamabad city-only pages today)
