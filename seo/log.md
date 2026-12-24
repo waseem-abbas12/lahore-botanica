@@ -116,6 +116,13 @@
 2026-12-18 FAQ /landscaping-price-pakistan (why quotes differ, answer-first lead)
 2026-12-18 FAQ /lawn-grass-price-pakistan (summer laying FAQ, answer-first lead)
 2026-12-18 QUEUE added 10 distinct NEW PAGE topics (open count back to 30)
+2026-12-18 [run 2] IMPROVE /garden-maintenance-islamabad (Islamabad): monthly plan FAQ
+2026-12-18 [run 2] IMPROVE /vertical-gardens-lahore (Lahore): cost FAQ pointing to Free Site Visit, no figures
+2026-12-18 [run 2] IMPROVE /villa-farmhouse-landscaping-islamabad (Islamabad): planting season FAQ
+2026-12-18 [run 2] IMPROVE /rooftop-terrace-gardens-lahore (Lahore): structural check FAQ
+2026-12-18 [run 2] IMPROVE /gujranwala (other city): removed unconfirmed nursery claim, added home cooling link
+2026-12-18 [run 2] QUEUE 2 NEW PAGE items ticked; 6 distinct topics added (open count 34)
+2026-12-18 [run 2] TALLY this run: NEW 0 (2 duplicates of main dropped, already published 2026-12-20) · Lahore 0 · Islamabad 0 · other city 0 | IMPROVE Lahore 2 · Islamabad 2 · other city 1
 2026-12-19 NEW /student-hostel-courtyard
 2026-12-19 NEW /bus-terminal-forecourt
 2026-12-19 NEW /commercial-parking-lot-greenery

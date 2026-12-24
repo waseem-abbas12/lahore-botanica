@@ -137,6 +137,12 @@
 - [x] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
 - [x] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
 - [x] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
+- [ ] NEW PAGE /rooftop-solar-panel-garden: planting, shade and walkways around rooftop solar panels, with cleaning access
+- [ ] NEW PAGE /multi-storey-car-park-roof-garden: roof garden on a parking deck, with load, waterproofing and drainage
+- [ ] NEW PAGE /rainwater-harvesting-garden: watering the garden from roof rainwater, with gutters, first-flush filter and storage
+- [ ] NEW PAGE /office-park-walkway-planting: walkway planting in an office park, with seating, lighting and edge care
+- [ ] NEW PAGE /car-wash-forecourt-planting: planters and beds that survive hosing, soap run-off and heavy use
+- [ ] NEW PAGE /hillside-embankment-planting: slope and embankment planting for steep plots, with erosion control and drainage
 - [ ] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
 - [ ] NEW PAGE /cricket-academy-nets-surround: practice net surround planting and shade for a cricket academy, with ball lines kept clear
 - [ ] NEW PAGE /textile-mill-gate-planting: gate and gatehouse planting for a textile mill, with truck turning and loading routes kept clear

@@ -62,6 +62,7 @@ export const LOCAL_PAGES = {
       { q: 'How do you check slope and drainage on a farmhouse plot?', a: 'We walk the plot with levels, note where water enters and where it collects, and draw the outlet route before any lawn, bed or tree is planned. Filled ground is checked for settling so walls and paths are not built on soft soil.' },
       { q: 'Can a farmhouse plot be planted before drainage is fixed?', a: 'It is better to fix the main drainage route first. Planting placed before that can be washed out or waterlogged in the monsoon, so drains and outlets come before beds and trees.' },
       { q: 'Kya Chak Shahzad jaise bare plot par saara kaam ek saath zaroori hai?', a: 'Nahi. Pehle drainage, raaste aur darakht, phir lawn aur beds, aur aakhir me lighting aur seating. Is tarah kharcha phases me hota hai aur kaam dobara nahi todna parta.' },
+      { q: 'When is the best season to plant a farmhouse garden in Islamabad?', a: 'Spring is the main planting season for most new planting in Islamabad, so plants have the warm months to root before the summer heat and monsoon rains. Lawn and beds are planted after the drainage work is finished, so new planting is not washed out.' },
       { q: 'Are palms a good idea in Islamabad?', a: 'Some, such as date palms, cope with cool winters better than tender tropical palms. Cold pockets matter, so choose the species after seeing the site rather than copying a Karachi or Lahore planting list.' },
       { q: 'What should be settled before the house boundary is finished?', a: 'Drain outlets, pipe and cable sleeves under paving, the water point, and access wide enough to bring soil and trees in.' }
     ]
@@ -77,6 +78,7 @@ export const LOCAL_PAGES = {
     ],
     checkTitle: 'Roof Inspection', check: ['Existing damp marks on the ceiling below', 'Slope towards drain outlets', 'Where water and power are available', 'Position of the overhead tank and solar panels'],
     faqs: [
+      { q: 'Does a rooftop garden need a structural check first?', a: 'Yes. The slab load and the waterproofing are checked before planters go on the roof. The waterproofing is flood-tested, a drainage layer and root barrier are added, and lightweight soil is used in raised planters. A Free Site Visit starts with the roof inspection.' },
       { q: 'How do you water rooftop plants in Lahore summer?', a: 'Water early in the morning and again after sunset, and check the top layer of soil before each watering. In peak heat, larger planters on a drip line are steadier than small pots watered by hand.' },
       { q: 'Chhat par garmi mein paudon ko kitni baar paani dein?', a: 'Chhoti gamlon ko garmi mein roz ya din mein do baar paani chahiye ho sakta hai. Bari planters aur timer wali drip line behtar hai, lekin mitti ko ungli se check karke hi paani dein, kyunki zyada paani bhi jadon ko nuqsan deta hai.' },
       { q: 'Do rooftop plants need shade in June?', a: 'Most rooftop plants, especially those in small pots, benefit from shade during the hottest afternoon hours. A pergola, shade cloth or planters placed by a wall give partial shade without blocking the roof drains.' },
@@ -111,6 +113,7 @@ export const LOCAL_PAGES = {
     ],
     checkTitle: 'Plan the Services', check: ['A tap or tank within reach', 'Power for the timer and pump', 'Where extra water will drain', 'Safe access to prune the top rows'],
     faqs: [
+      { q: 'Lahore me vertical garden ki cost kaise tay hoti hai?', a: 'Cost dewar ke area, drip aur paani ke system aur chune gaye paudon par depend karti hai, is liye koi standard figure nahi hota. Free Site Visit par deewar ki paimaish, paani aur bijli ke points dekh kar us deewar ka scope diya jata hai.' },
       { q: 'Load-shedding me drip timer ka kya hoga?', a: 'Battery timer ya overhead tank se gravity supply istemal ho sakti hai. Pump wala system ho to bijli wapas aane par timer ki setting check karein.' },
       { q: 'Green wall ka paani kaise nikalein?', a: 'Frame ke neeche tray ya gutter lagayein jo bahar nikalne wale paani ko pakde, aur uska outlet khula rakhein. Monsoon se pehle outlet aur tray saaf karein taake paani deewar par na phaile.' },
       { q: 'Can a green wall go on a shared boundary wall?', a: 'Get the neighbour\'s agreement first. Use a free-standing or well-spaced frame with a tray so no water or fixing affects their side.' },
@@ -192,6 +195,7 @@ export const LOCAL_PAGES = {
       { q: 'Pine ke neeche ghaas kyun nahi ugti?', a: 'Saya, gire hue needles aur darakht ki jarein paani aur roshni kam kar dete hain. Wahan mulch, gravel ya shade wale ground cover behtar hain.' },
       { q: 'Should the lawn be fed in winter?', a: 'No heavy feeding while warm-season grass is dormant; it cannot use it well. Resume when green growth returns in spring.' },
       { q: 'Islamabad me sardi me bagh ki kya dekhbhaal karein?', a: 'Sardi me tender paudon ko kore se bachayein, paani subah ke waqt kam dein aur jami hui ghaas par na chalein. Kora lage patte foran na kaatein; sardi guzarne ke baad sookhe hisse kaatein.' },
+      { q: 'Do you offer a monthly maintenance plan in Islamabad?', a: 'Yes. Maintenance is agreed as a monthly plan after a Free Site Visit, with the tasks and visit frequency set by the size of the garden and the season. The plan lists the work for each month, so the owner knows what to expect before the rains and the winter.' },
       { q: 'Can you maintain a garden that has been left for months?', a: 'Yes. It is usually cleared in stages: safety and drainage first, then weeds and overgrowth, then lawn repair in a suitable season.' }
     ]
   }
