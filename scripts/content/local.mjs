@@ -103,7 +103,7 @@ export const LOCAL_PAGES = {
   },
   'vertical-gardens-lahore': {
     desc: 'Vertical gardens in Lahore: green walls matched to sun direction, drip timers for summer and dust cleaning in smog season. Cost depends on scope and area.',
-    lead: 'Lahore me vertical garden tab kamyab hoti hai jab deewar ka rukh, drip system aur drainage ek saath plan kiye jayein. Frame se nikalne wala paani tray me jama ho to neeche ki deewar sookhi rehti hai.',
+    lead: 'Lahore me vertical garden tab kamyab hoti hai jab deewar ka rukh, drip system aur drainage ek saath plan kiye jayein. East rukh ya roshan chhaon sab se aasan hai, aur west deewar par sirf sakht-jaan paude chalte hain. Frame se nikalne wala paani tray me jama ho to neeche ki deewar sookhi rehti hai.',
     facts: [['Easiest wall', 'East-facing, or bright shade'], ['Hardest wall', 'West-facing masonry in May and June'], ['Cost drivers', 'Wall area, system and plants; cost depends on scope']],
     sections: [
       { h: 'Read the wall first', p: ['West deewar dopahar ke baad garmi jama karti hai. Wahan sirf sakht-jaan paude, hawa ke liye gap aur zyada baar chalne wala drip kaam karta hai.', 'Damp or peeling plaster should be repaired before a frame goes up. A green wall hides a seepage problem; it does not cure it.'] },
@@ -181,7 +181,7 @@ export const LOCAL_PAGES = {
   },
   'garden-maintenance-islamabad': {
     desc: 'Garden maintenance in Islamabad: frost protection, monsoon drainage and weed control, spring pruning and lawn recovery. Monthly plans after a site visit.',
-    lead: 'Islamabad me garden maintenance ka kaam mausam ke hisab se badalta hai: monsoon me drains aur weeds, aur sardi me kora aur patton ki safai. Har mausam ka kaam likha hua ho to bagh saal bhar behtar rehta hai.',
+    lead: 'Islamabad me garden maintenance mausam ke hisab se chalta hai: sardi me kora aur patton ki safai, monsoon me drains aur weeds, aur garmi me lawn ka paani. Har mausam ka kaam likha hua ho to bagh saal bhar behtar rehta hai.',
     facts: [['Winter job', 'Frost cover and leaf clearing'], ['Monsoon job', 'Drains, weeds and erosion'], ['Plan cost', 'By garden size and visit frequency']],
     sections: [
       { h: 'Islamabad maintenance calendar', list: ['March and April: remove winter damage, scarify as grass greens up, feed and plant', 'May and June: deep watering, mulch, check young trees during dry hot spells', 'July to September: mow often, clear drains, repair washed soil, weed regularly', 'October and November: rake fallen leaves, sow winter annuals, last light trim', 'December to February: protect tender plants, water sparingly in the morning, stay off frosted turf'] },

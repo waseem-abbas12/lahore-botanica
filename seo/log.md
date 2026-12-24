@@ -157,6 +157,13 @@
 2026-12-21 IMPROVE /islamabad: title now "Landscaping Company in Islamabad | Villas, Lawns | Free Site Visit"
 2026-12-21 IMPROVE /landscaping-price-pakistan: meta description adds soil work and rooftop waterproofing as cost factors, ends with Free Site Visit (no figures)
 2026-12-21 QUEUE added 30 distinct NEW PAGE topics (open NEW count back to 30)
+
+2026-12-20 IMPROVE /sprinkler-system-price-pakistan | all Pakistan | https://www.thelivinggarden.online/sprinkler-system-price-pakistan (answer-first lead, third FAQ pop-up vs drip)
+2026-12-20 IMPROVE /landscaping-price-pakistan | all Pakistan | https://www.thelivinggarden.online/landscaping-price-pakistan (wording fix, Free Site Visit CTA; meta description left as on main)
+2026-12-20 IMPROVE /lawn-grass-price-pakistan | all Pakistan | https://www.thelivinggarden.online/lawn-grass-price-pakistan (new section: what to confirm in a grass quote)
+2026-12-20 IMPROVE /garden-maintenance-islamabad | Islamabad | https://www.thelivinggarden.online/garden-maintenance-islamabad (answer-first lead)
+2026-12-20 IMPROVE /vertical-gardens-lahore | Lahore | https://www.thelivinggarden.online/vertical-gardens-lahore (answer-first lead with wall orientation)
+2026-12-20 WITHDRAWN /hospital-entrance-planters, /court-building-forecourt-planting: near-duplicates of existing hospital and court pages, not published. Restaurant, factory, home privacy and utility pages were already published on main.
 2026-12-22 IMPROVE /blog/landscaping-cost-pakistan: title, summary and meta rewritten to cost-factor intent, third FAQ added (no figures)
 2026-12-22 IMPROVE /blog/plants-for-heat-and-smog-pakistan: title, summary and meta CTR rewrite, third FAQ added
 2026-12-22 NEW /car-wash-forecourt-drainage

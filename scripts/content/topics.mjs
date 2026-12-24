@@ -24,12 +24,12 @@ export const TOPICS = [
       ['Farmhouse (2–8 kanal+)', 'Custom scope', 'After site visit']
     ]},
     sections: [
-      { h: 'Supply-only vs installed work', p: ['Market me grass ki supply aur installed kaam ka scope alag hota hai. Online listings aksar sirf grass ki supply dikhati hain. Our scope is for installed work: old soil and debris removal, sweet soil and compost layer, leveling, laying, rolling and first watering are included. Always compare like with like.'] },
+      { h: 'Supply-only vs installed work', p: ['Market me grass ki supply aur installed kaam ka scope alag hota hai. Online listings aksar sirf grass ki supply dikhati hain. Our scope covers installed work: old soil and debris removal, sweet soil and compost layer, leveling, laying, rolling and first watering are included. Always compare like with like.'] },
       { h: 'What changes the price', list: ['Condition of the plot: construction debris or rubble adds cost', 'How much new sweet soil (bhal mitti) is needed', 'Grass type and lawn area', 'Hardscape: stone paths, patios, pergolas', 'Irrigation, lighting and water features', 'Mature vs young plants', 'Access: rooftops and narrow lanes need more labour', 'Distance from Lahore for out-of-city projects'] },
       { h: 'How to keep cost under control', list: ['Get one master plan, then build in phases', 'Lay sprinkler pipes before the grass', 'Spend on soil and leveling, save on decorative extras first', 'Use hardy local plants and young hedges', 'Ask for a clear scope, not a lump sum'] }
     ],
     faqs: [
-      { q: 'What is covered after the free site visit?', a: 'Soil work, grass, plants, hardscape and irrigation are discussed as separate parts of the scope. Book a free site visit on WhatsApp or call +92 309 4720705.' },
+      { q: 'What is covered after the free site visit?', a: 'Soil work, grass, plants, hardscape and irrigation are discussed as separate parts of the scope. Book a Free Site Visit on WhatsApp or call +92 309 4720705.' },
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'Why do two quotes for the same garden differ?', a: 'Quotes differ when they cover different work: soil depth and correction, grass or plant grade, irrigation zones, drainage, hardscape finish and site preparation. Ask each provider to list the same scope line by line, and check how site conditions such as levels, access and existing trees were assessed. A Free Site Visit records the scope for your garden so the comparison is fair.' },
@@ -53,6 +53,7 @@ export const TOPICS = [
     sections: [
       { h: 'Why installed work costs more than grass supply', p: ['Property portals list supply-only grass prices, which cover the grass alone and are usually much lower. Installed work also covers removing old soil and debris, adding sweet soil and compost, leveling with a drainage slope, laying, rolling and first watering. Bad soil prep is the main reason new lawns fail.'] },
       { h: 'Which grass should you buy?', list: ['Full sun and kids or pets: American Bermuda', 'Neat front lawn with regular mowing: Fine Dhaka', 'Light shade or low mowing: Korean (Zoysia)', 'Salty water near the coast (Karachi): Paspalum or salt-tolerant Bermuda', 'Deep shade: ground covers or paving instead of grass'] },
+      { h: 'What to confirm in any grass quote', list: ['Supply-only or installed: confirm which one the price covers', 'Old soil, debris and rubble removal included, or priced separately', 'Sweet soil, compost, leveling, rolling and first watering listed line by line', 'Sprinkler or hose routes ready before the turf goes down', 'Who waters and mows during the first two weeks after laying'] },
       { h: 'Best time to lay grass', p: ['Late February to April and late summer to early autumn are the best windows. Grass laid in peak winter roots slowly because warm-season grasses go dormant.'] }
     ],
     faqs: [
@@ -366,10 +367,11 @@ export const TOPICS = [
     title: "Sprinkler System Cost in Pakistan | What Affects Cost",
     desc: "Sprinkler system cost in Pakistan: what changes the cost of home lawn systems, pop-up vs drip irrigation, and what to check before buying.",
     badge: "💧 Irrigation Cost", h1a: "Sprinkler System Cost", h1b: "in Pakistan",
+    answer: "Sprinkler system cost in Pakistan is set by the lawn size and shape, the number of pop-up heads and zones, the existing pump pressure, the pipe run and whether the system is timer-controlled. Pop-up heads suit lawns, while drip lines suit beds, hedges and planters, and a Free Site Visit checks pressure and flow before any scope is agreed.",
     lead: "Standard home lawn ke liye automatic sprinkler system ka cost lawn ke size, heads ki tadaad, pump aur pipe run par depend karta hai. Final cost project ke scope ke hisab se tay hota hai.",
     image: "images/projects/turf-maintenance.jpg",
     sections: [{"h": "What decides the cost", "list": ["Lawn size and shape", "Number of pop-up heads and zones", "Existing pump pressure and tank", "Pipe length and digging", "Timer or manual control"]}, {"h": "Pop-up sprinklers or drip?", "p": ["Pop-up sprinklers lawn ke liye hain. Drip lines beds, hedges, pots aur rooftop planters ke liye behtar hain kyun ke paani seedha jarr tak jata hai. Aksar ghar me dono ek saath lagte hain."]}, {"h": "Install before the grass", "p": ["Pipes ghaas lagane se pehle bichhaye jayen to lawn dobara khodna nahi parta."]}],
-    faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
+    faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}, {"q": "Pop-up ya drip, kaun sa behtar hai?", "a": "Lawn ke liye pop-up heads behtar hain, aur beds, hedges aur planters ke liye drip lines. Aksar ghar me dono ek saath lagaye jate hain, aur scope site visit par tay hota hai."}],
     services: ["irrigation-sprinkler-systems", "lawn-grass-installation", "garden-maintenance"]
   },
   {
