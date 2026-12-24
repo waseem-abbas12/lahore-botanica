@@ -131,12 +131,12 @@
 - [x] NEW PAGE /poultry-farm-shelterbelt: windbreak planting around a poultry farm, with ventilation kept open
 - [x] NEW PAGE /riverbank-erosion-planting-home: deep-rooted planting to slow erosion on a riverside property
 - [x] NEW PAGE /basement-light-well-garden: small garden in a house basement light well, with drainage and light checked
-- [ ] NEW PAGE /sewage-treatment-plant-screen: screening planting for a treatment plant, with access and odour in mind
-- [ ] NEW PAGE /dhaba-roadside-shade-trees: shade trees and parking-edge planting for a roadside dhaba
+- [x] NEW PAGE /sewage-treatment-plant-screen: screening planting for a treatment plant, with access and odour in mind
+- [x] NEW PAGE /dhaba-roadside-shade-trees: shade trees and parking-edge planting for a roadside dhaba
 - [x] NEW PAGE /terrace-solar-panel-planting: low planting beside and under solar panel rows on a roof
 - [x] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
-- [ ] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
-- [ ] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
+- [x] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
+- [x] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
 - [ ] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
 - [ ] NEW PAGE /cricket-academy-nets-surround: practice net surround planting and shade for a cricket academy, with ball lines kept clear
 - [ ] NEW PAGE /textile-mill-gate-planting: gate and gatehouse planting for a textile mill, with truck turning and loading routes kept clear
@@ -157,12 +157,16 @@
 - [ ] NEW PAGE /sports-club-pool-surround: pool surround planting and shade for a sports club, with deck and changing routes clear
 - [ ] NEW PAGE /police-station-frontage-planting: frontage planting for a police station, with gate and vehicle sightlines clear
 - [ ] NEW PAGE /fire-station-apparatus-bay-planting: planting for a fire station forecourt, with apparatus bay turning space kept clear
-- [ ] NEW PAGE /home-staircase-vertical-greenery: stairwell greenery in a house, with light, drainage and safe planters
-- [ ] NEW PAGE /home-compost-corner: compost corner in a house garden, placed away from doors, drains and bedrooms
-- [ ] NEW PAGE /fish-farm-pond-edge-planting: pond-edge planting for a fish farm, with bank stability and netting access kept clear
-- [ ] NEW PAGE /dairy-farm-fodder-belt: shade and fodder belt for a dairy farm, with feed lanes and milking access kept open
-- [ ] NEW PAGE /warehouse-roof-greening: roof greening for an industrial warehouse, with load, heat and waterproofing checks
-- [ ] NEW PAGE /hostel-courtyard-garden: student hostel courtyard, with shaded seating, drainage and wear-resistant planting
+- [ ] NEW PAGE /duplex-front-lawn-small-plot: small front lawn, gate and car parking planting for a duplex house, with the car path kept clear
+- [ ] NEW PAGE /penthouse-terrace-herb-garden: herb and vegetable planters for a penthouse terrace, with load and drain checks first
+- [ ] NEW PAGE /office-tower-entrance-planters: entrance planters for an office tower, with lobby doors and drop-off lanes kept clear
+- [ ] NEW PAGE /clinic-waiting-courtyard: courtyard planting for a private clinic, with ambulance and entrance routes kept clear
+- [ ] NEW PAGE /warehouse-office-frontage: frontage planting for an office attached to a warehouse, with truck turning and yard gate kept clear
+- [ ] NEW PAGE /apartment-lift-lobby-plants: lobby planting for an apartment building, with lift doors and fire exits kept clear
+- [ ] NEW PAGE /shop-front-planters-market: shopfront planters for a market street, with footpath and shutter access kept clear
+- [ ] NEW PAGE /kitchen-herb-wall-home: small herb wall beside a home kitchen door, with water and light checked first
+- [ ] NEW PAGE /corporate-campus-lunch-garden: shaded lunch-break garden for an office campus, with benches and firm paths
+- [ ] NEW PAGE /university-entrance-planters: entrance planters for a university, with gate sightlines and student crossing routes kept clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text
@@ -177,6 +181,12 @@
 - [x] irrigation page: "sprinkler system price in pakistan" (cost factors)
 - [x] homepage: "landscaping services" wording and links to /lahore and /islamabad
 - [x] internal links: 2 descriptive links from homepage body to strongest Lahore and Islamabad service pages
+- [ ] FAQ /services/commercial-society-landscaping: "Can a plaza or office be landscaped while it stays open?" answering with the phasing and access routes agreed at the site visit (no numbers)
+- [ ] FAQ /services/rooftop-terrace-gardens: "Will a rooftop garden affect my roof waterproofing?" answering with membrane protection, raised bases and drain checks (no numbers)
+- [ ] FAQ /villa-farmhouse-landscaping-lahore: "What can I prepare before the free site visit to save time?" answering with plan, photos, access and water-source checklist
+- [ ] FAQ /services/irrigation-sprinkler-systems: "Can an automatic sprinkler system help avoid overwatering?" answering with timers, zones and cool-hour watering (no numbers)
+- [ ] FAQ /services/landscape-lighting: "Will garden lighting disturb neighbours or rooms?" answering with low, warm, aimed fixtures and planning at the site visit
+- [ ] FAQ /services/garden-maintenance: "Can a small house get a maintenance routine without a full contract?" answering with the routine agreed at handover (no prices)
 - [ ] when owner adds real photos in admin Projects: hide stock gallery, restore a real portfolio section
 - [x] garden design cost in Lahore: what decides the design fee (survey, levels, phasing; no numbers)
 - [x] privacy hedge for boundary walls: which hedge plants handle Lahore heat and dust

@@ -182,13 +182,18 @@
 2026-12-23 NEW /highway-rest-area-shade-trees
 2026-12-23 IMPROVE / homepage title and description for "the living garden" brand query
 2026-12-23 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
-2026-12-23 NEW /toll-plaza-greening (all Pakistan, commercial)
-2026-12-23 NEW /basement-light-well-garden (all Pakistan, home)
-2026-12-23 NEW /riverbank-erosion-planting-home (all Pakistan, home)
-2026-12-23 NEW /terrace-solar-panel-planting (all Pakistan, home)
-2026-12-23 NEW /workshop-yard-screen (all Pakistan, commercial)
-2026-12-23 NEW /poultry-farm-shelterbelt (all Pakistan, farm)
-2026-12-23 IMPROVE /blog/landscaping-cost-pakistan (all Pakistan): removed unsupported grass price comparison, now says compare the same grass per quote (no figures)
+2026-12-24 NEW /toll-plaza-greening
+2026-12-24 NEW /poultry-farm-shelterbelt
+2026-12-24 NEW /riverbank-erosion-planting-home
+2026-12-24 NEW /basement-light-well-garden
+2026-12-24 NEW /sewage-treatment-plant-screen
+2026-12-24 NEW /dhaba-roadside-shade-trees
+2026-12-24 NEW /terrace-solar-panel-planting
+2026-12-24 NEW /workshop-yard-screen
+2026-12-24 NEW /mobile-tower-compound-planting
+2026-12-24 NEW /tennis-court-surround-planting
+2026-12-24 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-24 QUEUE added 6 buyer-question FAQ items (open FAQ count back to 6)
+2026-12-23 IMPROVE /blog/landscaping-cost-pakistan (all Pakistan): removed unsupported grass price comparison, compare the same grass per quote (no figures)
 2026-12-23 IMPROVE /blog/plants-for-heat-and-smog-pakistan (all Pakistan): unclear hedge list item rewritten, Conocarpus cross-referenced to FAQ
-2026-12-23 RUN 2 COUNT: new 6 (commercial 2, home 3, farm 1; Lahore 0, Islamabad 0, other city 0); improve 2; keyword check not run (no keyword targeted)
-2026-12-23 QUEUE ticked 6 NEW PAGE; added 6 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-23 RUN 2 NOTE: 6 drafted new pages dropped at merge because main already published the same slugs (12-24 run); improve count 2, keyword check not run
