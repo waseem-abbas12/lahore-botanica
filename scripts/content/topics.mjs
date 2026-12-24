@@ -33,7 +33,7 @@ export const TOPICS = [
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'Why do two quotes for the same garden differ?', a: 'Quotes differ when they cover different work: soil depth and correction, grass or plant grade, irrigation zones, drainage, hardscape finish and site preparation. Ask each provider to list the same scope line by line, and check how site conditions such as levels, access and existing trees were assessed. A Free Site Visit records the scope for your garden so the comparison is fair.' },
-      { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
+      { q: 'How do I start a project?', a: 'Start with a Free Site Visit. Share your location, the plot or area, photos and what the garden must do (lawn, planting, rooftop, lighting) on WhatsApp or call +92 309 4720705. We then agree the scope line by line, so the quote shows exactly what is included.' }
     ],
     services: ['lawn-grass-installation', 'villa-farmhouse-landscaping', 'landscape-design']
   },
@@ -42,7 +42,7 @@ export const TOPICS = [
     title: 'Lawn Grass Price in Pakistan: American, Dhaka, Korean',
     desc: 'Compare American, Fine Dhaka and Korean lawn grass in Pakistan: what each suits, why installation depends on scope, and a Free Site Visit.',
     badge: '🌱 Grass Guide', h1a: 'Lawn Grass Cost', h1b: 'in Pakistan',
-    answer: 'Lawns can be laid in summer, but it needs daily watering until the roots take hold, so the irrigation must be ready before the turf goes down. Cooler seasons usually give the grass more time to root before peak heat, and the planting season for your site is confirmed during the Free Site Visit.',
+    answer: 'Lawn grass in Pakistan is priced by the installed scope, not by the grass alone: the quote covers lawn area, soil preparation, grass type, leveling, laying and first watering. Supply-only grass rates look lower because they leave that work out, so compare quotes on the same installed scope and confirm the exact cost after a Free Site Visit.',
     lead: 'American, Dhaka ya Korean grass: kaun si grass kis kaam ki hai, supply aur installation me kya farq hai, aur aap ke lawn ke liye konsi theek hai.',
     image: 'images/projects/carpet-grass-turf.jpg',
     table: { head: ['Grass', 'Installed scope (The Living Garden)', 'Best for'], rows: [
