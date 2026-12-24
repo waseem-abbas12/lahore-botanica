@@ -182,18 +182,21 @@
 2026-12-23 NEW /highway-rest-area-shade-trees
 2026-12-23 IMPROVE / homepage title and description for "the living garden" brand query
 2026-12-23 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
-2026-12-23 SKIP /elderly-care-home-garden and /solar-farm-ground-cover from the 2026-12-21 second run: main published the same slugs on 2026-12-23, main kept
-2026-12-21 NEW /data-centre-perimeter-screening [all Pakistan, sector: industrial]
-2026-12-21 NEW /elderly-care-home-garden [all Pakistan, sector: care home]
-2026-12-21 NEW /solar-farm-ground-cover [all Pakistan, sector: industrial]
-2026-12-21 NEW /poultry-farm-shelterbelt [all Pakistan, sector: farm]
-2026-12-21 NEW /sewage-treatment-plant-screen [all Pakistan, sector: public utility]
-2026-12-21 NEW /workshop-yard-screen [all Pakistan, sector: commercial]
+2026-12-24 NEW /toll-plaza-greening
+2026-12-24 NEW /poultry-farm-shelterbelt
+2026-12-24 NEW /riverbank-erosion-planting-home
+2026-12-24 NEW /basement-light-well-garden
+2026-12-24 NEW /sewage-treatment-plant-screen
+2026-12-24 NEW /dhaba-roadside-shade-trees
+2026-12-24 NEW /terrace-solar-panel-planting
+2026-12-24 NEW /workshop-yard-screen
+2026-12-24 NEW /mobile-tower-compound-planting
+2026-12-24 NEW /tennis-court-surround-planting
+2026-12-24 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
+2026-12-24 QUEUE added 6 buyer-question FAQ items (open FAQ count back to 6)
+2026-12-24 NOTE PR seo/daily-2026-12-21: its six new pages already exist on main (published by main runs 12-22 to 12-24). Only the five 2026-12-21 improvements remain in this PR.
 2026-12-21 IMPROVE /services/commercial-society-landscaping [all Pakistan, sector: commercial]: answer-first intro sentence (no figures, no title/desc change)
 2026-12-21 IMPROVE /garden-maintenance-lahore [Lahore]: English short-answer section added before the calendar
 2026-12-21 IMPROVE /shopping-street-planters [all Pakistan, sector: commercial]: FAQ on footpath permission
 2026-12-21 IMPROVE /roundabout-planting-scheme [all Pakistan, sector: public]: FAQ on road authority approval
 2026-12-21 IMPROVE /small-office-frontage-planters [all Pakistan, sector: commercial]: FAQ on serving clients outside Lahore
-2026-12-21 SKIP /apartment-tower-podium-garden (near-duplicate of /apartment-building-common-areas)
-2026-12-21 QUEUE added 7 distinct NEW PAGE topics (open NEW count back to 30)
-2026-12-21 COUNTS (second run today): Lahore 1 (IMPROVE 1), Islamabad 0, other city 0, all Pakistan 10 (NEW 6, IMPROVE 4). Earlier today's run is untagged.

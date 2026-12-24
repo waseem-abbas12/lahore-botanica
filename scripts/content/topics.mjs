@@ -2101,75 +2101,243 @@ export const TOPICS = [
     services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "pergolas-gazebos"]
   },
   {
-    slug: "poultry-farm-shelterbelt", kw: "poultry farm shelterbelt planting Pakistan / windbreak trees for farm sheds / farm dust screen planting",
-    title: "Poultry Farm Shelterbelt Planting | Free Site Visit",
-    desc: "Windbreak shelterbelt planting for a poultry farm in Pakistan, placed to cut wind and dust while keeping shed ventilation open. Book a Free Site Visit.",
-    badge: "🐔 Poultry Farm", h1a: "Poultry Farm", h1b: "Shelterbelt",
-    answer: "A poultry farm shelterbelt is a belt of trees and shrubs planted on the windward side of the sheds to cut wind and dust, while leaving the air inlets, fans and ventilation openings free. The belt is set at a distance from the sheds so air can still move through, and species are chosen for hardiness and low leaf litter. The layout is agreed with the farm team at a Free Site Visit.",
-    lead: "Murgi khane ke aas-paas hawa aur dhool paudon se rok sakti hai, magar hawa ke daakhle aur pankhe khule rehne chahiye. Yahan dekhein ke shelterbelt kaise plan hota hai.",
-    image: "images/projects/villa-landscaping.jpg",
-    sections: [
-      { h: "Read the prevailing wind first", list: ["Direction of the strongest wind on the site", "Position of each shed, its air inlets and its fans", "Access roads for feed and litter trucks", "Drainage, and where runoff from the sheds goes"] },
-      { h: "Keep ventilation open", p: ["Shed ventilation depends on air moving through the inlets and out through the fans and ridge. A shelterbelt that sits too close blocks that air. The belt is placed at a distance that filters the wind without stopping it, and the gap in front of each inlet is kept clear at all times."] },
-      { h: "Choosing trees and shrubs", list: ["Hardy, fast-establishing trees on the outer row", "Dense shrubs in the inner row for a lower screen", "Species with light leaf litter that does not block drains", "No fruiting trees that attract birds and pests near the sheds"] },
-      { h: "Layout of the belt", p: ["A shelterbelt works best as two or three staggered rows, with tall trees at the back and shrubs in front. The belt sits on the side the wind comes from and runs longer than the sheds, so air is filtered at the ends too. Gaps are left for vehicle access and for the farm's own maintenance work."] },
-      { h: "Dust and litter", p: ["Shelterbelts catch dust from the farm roads and some of the dust raised around the sheds. Mulch on bare soil near the belt keeps dust from rising, and a gravel strip keeps the access road clean for trucks. Planting is kept out of the litter store and the waste collection area."] },
-      { h: "Hygiene and maintenance", list: ["Leaves and clippings kept away from the sheds and the waste area", "No planting inside the biosecurity line near the entrance", "Access lanes for tractors and the water tank", "Regular trimming of the inner row so the wind path stays open"] },
-      { h: "Booking a Free Site Visit", p: ["Send the farm layout, the shed positions, the wind direction you have noticed and photos of the site on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the farm team to set the belt position and agree the planting. Cost depends on the belt length, the species and the water supply, and we explain each factor at the visit."] }
-    ],
-    faqs: [
-      { q: "Will a shelterbelt reduce air flow into the sheds?", a: "It can, if it is planted too close. The belt is set back from the inlets and the gap in front of each one is kept clear, so air still reaches the sheds. We check this against the ventilation plan at the Free Site Visit." },
-      { q: "Murgi khane ke paas kaunse paudhe lagayen?", a: "Mazboot aur kam patta girane wale ped, aur dense jhaadiyan behtar rehti hain. Phal dene wale ped jo parindon ko bulayein, unhe sheds se door rakhein." },
-      { q: "Does the belt need much water?", a: "Trees need watering to establish, usually through a drip line on a timer for the first season. After that most hardy species need less water, and the routine is agreed before handover." }
-    ],
-    services: ["villa-farmhouse-landscaping", "landscape-design", "garden-maintenance"]
-  },
-  {
-    slug: "sewage-treatment-plant-screen", kw: "sewage treatment plant screen planting Pakistan / treatment plant boundary trees / utility site screen planting",
-    title: "Sewage Treatment Plant Screen Planting | Free Site Visit",
-    desc: "Screen planting around a sewage treatment plant in Pakistan, with tanker access and tanks kept clear of roots. Book a Free Site Visit with the team.",
-    badge: "🌿 Utility Screen", h1a: "Treatment Plant", h1b: "Screen Planting",
-    answer: "Screen planting for a sewage treatment plant is a dense, mostly evergreen belt around the site boundary. It softens the view and catches some wind-blown dust, while keeping tanker access, inspection hatches, pumps and drainage channels clear. Planting does not replace the plant's own odour control. Species are chosen for hardiness and tolerance of wet soil near drains, and roots are kept away from tanks and pipes, with the layout agreed with the operators at a Free Site Visit.",
-    lead: "Sewage treatment plant ke aas-paas hariyali se nazar kuch rukti hai aur dhool kam hoti hai, lekin tankers, pumps aur nikasi ka raasta khula rehna zaroori hai.",
-    image: "images/projects/ficus-hedge-retaining.jpg",
-    sections: [
-      { h: "Plant layout and operator brief", list: ["Tank, pump and channel positions", "Tanker and maintenance vehicle routes", "Inspection hatches and valve chambers", "Fence line, gate and any buffer distance the operator sets"] },
-      { h: "A screen that does not replace controls", p: ["Planting helps screen the view of the plant and catches some wind-blown dust, but it does not control odour. Odour is managed by the plant's own design and operation. The screen is planned as a visual and dust buffer, and the operator's existing odour measures stay in place."] },
-      { h: "Roots, pipes and tanks", p: ["Tree roots can crack pipes and lift covers, so trees are placed well away from tanks, channels and buried lines. Shrubs with shallow roots can sit closer to the boundary, and the root spread of every species is checked against the service routes before planting."] },
-      { h: "Planting for wet and polluted soil", list: ["Hardy shrubs that tolerate damp soil near drains", "Trees with deep roots set well away from the tanks", "Ground cover on bare areas to hold the soil", "No fruit trees where birds and pests would gather near the process"] },
-      { h: "Access and safety", p: ["Tanker lanes, the access gate and the emergency route are kept open and firm. Planting is set back from the fence so the operator can inspect the boundary. No plant is placed where it could hide a hazard sign or a valve."] },
-      { h: "Upkeep", list: ["Screen trimmed on a set schedule so access stays clear", "Leaves and litter cleared from drains and channels", "Mulch and ground cover checked after heavy rain", "Hose and water points kept for planting and cleaning"] },
-      { h: "Booking a Free Site Visit", p: ["Send the site plan, the tank and pump positions, the tanker route and photos of the boundary on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the plant operators to agree the screen line and the service routes. Cost depends on the screen length, the species and the irrigation, and we explain each factor at the visit."] }
-    ],
-    faqs: [
-      { q: "Will planting stop bad smell from the plant?", a: "No. Planting can screen the view and catch some dust, but odour is controlled by the plant's design and operation. We do not promise an odour result from planting." },
-      { q: "Plant ke boundary par kaunse paudhe lagen?", a: "Gili zameen ko bardasht karne wale mazboot jhaadiyan, aur kuch ped jo nali aur tanks se door lagaye jayen, behtar rehte hain. Pipe aur tanks ke paas jadein nahi honi chahiye." },
-      { q: "Will trees damage pipes or tanks?", a: "They can, if placed too close. Tree positions are set away from tanks, channels and buried lines, and the roots are checked against the service routes at the Free Site Visit." }
-    ],
-    services: ["landscape-design", "commercial-society-landscaping", "garden-maintenance"]
-  },
-  {
-    slug: "workshop-yard-screen", kw: "car workshop yard screen planting Pakistan / garage yard landscaping / workshop boundary greenery",
-    title: "Car Workshop Yard Screen Planting | Free Site Visit",
-    desc: "Screen planting for a car workshop yard in Pakistan, with bay doors, lift access and turning space kept clear. Book a Free Site Visit.",
-    badge: "🔧 Workshop Yard", h1a: "Workshop Yard", h1b: "Screen Planting",
-    answer: "A car workshop yard screen is a planted boundary that hides parked and dismantled vehicles from the road and cuts dust, while keeping bay doors, lift access, turning space and customer parking clear. Planting stays low at the entrance and taller along the back and sides, and plants are chosen for dust tolerance and easy cleaning. The layout is agreed with the workshop owner at a Free Site Visit.",
-    lead: "Workshop ki yard par gaadiyon ka rush aur dhool hoti hai. Hariyali se yard ka manzar behtar ho sakta hai, lekin bay aur lift ka raasta khula rehna zaroori hai.",
+    slug: "toll-plaza-greening", kw: "toll plaza greening low planting shade lanes Pakistan",
+    title: "Toll Plaza Greening: Low Planting and Shade | Free Site Visit",
+    desc: "Low planting and shade for a toll plaza in Pakistan, with lanes, booths, signs and sightlines kept clear. Plan agreed at a Free Site Visit.",
+    badge: "🛣️ Toll Plazas", h1a: "Toll Plaza", h1b: "Greening & Shade",
+    answer: "A toll plaza needs low planting and shade that keep every lane, booth, sign and sightline clear, because drivers must read the lane markings and toll signs well before the booth. Planting stays low on the traffic islands, shade trees are set back from the lanes and kerbs, and paving and drains stay open for maintenance access. The layout is agreed at a Free Site Visit after the lanes, booths and sightlines are marked on site.",
+    lead: "Toll plaza par lanes aur booths ke aas paas hara bhara mahol chahiye, lekin gaari ka raasta aur signboard nazar mein rahen. Yahan dekhein ke low planting aur chhaon kaise plan hoti hai.",
     image: "images/projects/commercial-park.jpg",
     sections: [
-      { h: "Map the yard before planting", list: ["Bay door and lift positions", "Turning circle for the longest vehicle the yard takes", "Customer parking and the entrance gate", "Drains, oil traps and the wash area"] },
-      { h: "Screen height at the entrance", p: ["Near the entrance, planting stays low so drivers and customers can see the bays and the signboard. Taller planting is pushed to the back and sides, where it hides stored vehicles and the rear of the yard without blocking the view of the shop front from the road."] },
-      { h: "Keep the bays and the lift clear", p: ["Bay doors and lift arms need clear space to open and to move. Planters, kerbs and tall shrubs are placed outside that swing. The lift area stays hard and firm, with no loose mulch that can be tracked into the bay."] },
-      { h: "Dust, oil and grime", list: ["Dust-tolerant shrubs that can be hosed down", "Mulch kept off the paved yard so it does not spread", "No planting that drops sap or resin onto vehicles", "Drains and oil traps kept clear of leaves and soil"] },
-      { h: "Plants that suit a workshop", p: ["Dense, tough shrubs and hedges work well as a screen, with ground cover in the beds where the soil is protected from traffic. Plants are chosen so the yard does not need sweeping every hour, and so trimming needs only a simple hand tool."] },
-      { h: "Vehicle safety", p: ["Planting is placed so it does not hide signs, exit points or the edge of the wash bay. Kerbs or bollards protect planters from reversing vehicles, and any tree is set back from the turning path so it is not struck."] },
-      { h: "Booking a Free Site Visit", p: ["Share the yard layout, the bay and lift positions, the turning path and photos of the boundary on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the workshop owner to check the turning space and agree the screen. Cost depends on the screen length, the planter count and the irrigation, and we explain each factor at the visit."] }
+      { h: "Lanes and sightlines come first", p: ["Before any plant is chosen, the lanes, booths, approach roads and signs are marked on site. Planting never sits where it could hide a sign, a lane marking or a driver approaching the booth, and sightlines are checked from the approach road before the layout is fixed."] },
+      { h: "Low planting on the islands", list: ["Low hedges and ground cover on the traffic islands, kept below driver eye level", "Hardy shrubs that tolerate exhaust, dust and heat", "Edges trimmed so plants do not spill onto the lanes", "Planters set on a firm base that can take knocks from vehicles", "Clear access kept for staff and maintenance vehicles"] },
+      { h: "Shade for staff and waiting areas", p: ["Where the plaza has a staff shelter or waiting area, shade trees are placed away from the lanes and the booth roofs. Their canopy is raised high enough for vehicles, and their roots are kept clear of paving and drains."] },
+      { h: "Dust, heat and noise", p: ["Hardy planting along the boundary cuts dust and softens the look of the plaza. It is watered on timers that run in the cool hours, and mulch on the beds keeps moisture in and reduces the dust that settles on the planting."] },
+      { h: "Lighting for safety", p: ["Low lighting marks the approach and walkways for staff after dark. Light is aimed down and away from the road, so drivers are not dazzled and the lane markings stay clear."] },
+      { h: "Upkeep that fits the traffic", p: ["Maintenance is planned for quiet hours, with trimming, litter clearing and watering scheduled away from peak traffic. Access points for crews are agreed with the plaza operator before work starts."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the plaza layout, the lane count, the approach roads and any signage on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the lanes with your operations team. Cost depends on the planted area, planters, irrigation, lighting and upkeep, and we explain each factor at the visit."] }
     ],
     faqs: [
-      { q: "Can planting hide stored cars from the road?", a: "A dense screen at the back and sides can hide stored vehicles without blocking the shop front. The height is set at the Free Site Visit so the signboard and the entrance stay visible." },
-      { q: "Bay ke saamne planter rakhne se gaari nikalne mein dikkat to nahi hogi?", a: "Agar planter bay ke darwaze aur lift ki swing se bahar rakha jaye, to gaari aaram se nikal sakti hai. Hum turning circle naap kar hi jagah tay karte hain." },
-      { q: "Do plants need much water in a dusty yard?", a: "Plants need regular watering to settle in, and a drip line on a timer cuts the work. Dust is managed by the ground cover and mulch in the beds, which need little extra water once established." }
+      { q: "Will the planting block toll signs or lane markings?", a: "No. Planting is kept low and set back from signs and lane markings, and every sightline is checked from the approach road at the Free Site Visit." },
+      { q: "Toll plaza par paudhe lagane ke liye kaunsi jagah behtar hai?", a: "Paudhe sirf un islands aur kinaaron par lagaye jaate hain jahan wo gaari ya signboard ko na rokein. Jagah site par lanes ki nishandahi ke baad tay hoti hai." },
+      { q: "Can the plaza planting be watered automatically?", a: "Yes. Irrigation on timers is set for the cool hours, and zones are laid out so that lanes and access points stay clear of pipes." }
     ],
-    services: ["landscape-design", "garden-maintenance", "irrigation-sprinkler-systems"]
+    services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "poultry-farm-shelterbelt", kw: "poultry farm shelterbelt windbreak planting ventilation Pakistan",
+    title: "Poultry Farm Shelterbelt: Windbreak Planting | Free Site Visit",
+    desc: "Windbreak shelterbelt planting for a poultry farm in Pakistan, with shed ventilation, truck access and drainage kept clear. Free Site Visit.",
+    badge: "🐔 Farms", h1a: "Poultry Farm", h1b: "Shelterbelt & Windbreak",
+    answer: "A poultry farm shelterbelt is a planted windbreak of trees and hedges placed to shelter the sheds from strong wind and dust without blocking the fresh air the sheds need. Tall trees sit on the outer edge and lower shrubs closer in, with planting kept clear of ventilation openings so air still moves through the sheds. Species, spacing and the access road are agreed at a Free Site Visit after the wind direction, shed layout and drainage are checked on site.",
+    lead: "Murghi farm ke aas paas windbreak lagane se dhool aur tez hawa kam hoti hai, lekin sheds ki hawa ka raasta bandh nahi hona chahiye. Yahan dekhein ke shelterbelt kaise plan hota hai.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "Wind and ventilation first", p: ["The belt is planned around the prevailing wind and the position of each shed's ventilation openings. Planting slows wind and catches dust without funnelling air against the openings or trapping it around the sheds."] },
+      { h: "Layered planting", list: ["Tall trees on the outer edge to break the strongest wind", "Medium shrubs in the middle layer to filter dust", "Low planting nearest the sheds, kept clear of fans and inlets", "Gaps left at the access road and the feed and waste routes", "Species chosen for local heat and dust, not for fruit that draws pests"] },
+      { h: "Roots and drains", p: ["Deep-rooted species are kept away from shed foundations, water tanks and drains. Planting is set out with a clear distance from any structure, and farm drainage stays open so water does not pool at the base of the belt."] },
+      { h: "Access for trucks and feed", p: ["A firm route stays clear for feed trucks, delivery vehicles and waste removal. Planting never narrows that route or hides the turning area."] },
+      { h: "Irrigation for the first years", p: ["A young belt needs regular watering until roots are established. Irrigation on timers is set for cool hours, and lines are laid out so they can be reached for repair."] },
+      { h: "Hygiene and pests", p: ["Planting is kept tidy so that leaf litter and dense growth do not shelter pests near the sheds. Trimming and clearing are part of the routine and follow the farm's own hygiene plan."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the farm layout, shed positions, the wind direction you have observed and the access roads on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the boundary with your farm team. Cost depends on belt length, species, irrigation, access and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the belt block shed ventilation?", a: "It should not. The belt is planned so the sheds keep their air flow, and the gap between planting and ventilation openings is checked on site at the Free Site Visit." },
+      { q: "Poultry farm ke aas paas windbreak kaise lagayein?", a: "Windbreak ki pehli line lambe ped hoti hai jo tez hawa ko rokti hai. Sheds ke qareeb sirf chhoti jhaadiyan rakhi jaati hain, taake hawa ka raasta khula rahe." },
+      { q: "Does a shelterbelt replace farm hygiene?", a: "No. A shelterbelt helps with wind and dust, but it does not replace the farm's own hygiene and biosecurity plan. We plan the planting to support that plan." }
+    ],
+    services: ["villa-farmhouse-landscaping", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "riverbank-erosion-planting-home", kw: "riverbank erosion planting home garden slope Pakistan",
+    title: "Riverbank Erosion Planting for Homes | Free Site Visit",
+    desc: "Deep-rooted erosion-control planting for a riverside home in Pakistan, with water kept away from the house. Engineer check first. Free Site Visit.",
+    badge: "🏡 Riverside Homes", h1a: "Riverbank Erosion", h1b: "Planting for Homes",
+    answer: "For a home on a riverside plot, erosion-control planting uses deep-rooted, hardy species on the bank and lower slope to help hold the soil, combined with drainage that keeps surface water moving away from the house. Planting alone does not stabilise a failing bank, so a qualified engineer should assess any bank that is cutting or slipping before planting. The planting plan is set at a Free Site Visit after the slope, soil, water line and drainage are checked on site.",
+    lead: "Darya ke kinaray par ghar ho to mitti ka katna aam masla hai. Yahan dekhein ke gehri jaden wale paudhe mitti ko kaise thaam sakte hain, aur kab pehle engineer ki raye zaroori hai.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Check the bank before planting", p: ["A bank that is cutting, slipping or undercut needs assessment first. Planting helps the surface and root zone, but it cannot hold back a failing bank on its own, so we advise a qualified engineer's opinion where there are signs of movement."] },
+      { h: "Deep roots on the slope", list: ["Deep-rooted native shrubs and grasses to bind the top soil", "Trees set back from the bank edge so roots do not undermine it", "Dense ground cover where the slope is gentle", "Species that tolerate wet and dry spells", "Planting in cooler months, with watering until established"] },
+      { h: "Water away from the house", p: ["Surface water is directed away from the house foundations, boundary wall and garden beds. Low swales and firm edges control the flow so it does not gouge new planting."] },
+      { h: "Terraces and firm edges", p: ["Where the slope is steep, small terraces or stone edges can break the flow and make planting easier to keep. Their design is confirmed on site with the water flow and the access path in mind."] },
+      { h: "Protecting the lower plot", p: ["Planting near the water line is kept low and flexible, so high flows do not tear it out. Debris washed in during floods is cleared afterwards."] },
+      { h: "Upkeep after the monsoon", p: ["After the rains the slope is checked for new cuts, washed-out soil and damaged planting. Replanting and repair are scheduled as part of the upkeep plan."] },
+      { h: "Booking a Free Site Visit", p: ["Send us photos of the bank, the house position, the water line and the drainage on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the slope with you. Cost depends on slope length, planting, any terraces or edges, drainage and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting alone stop my riverbank from eroding?", a: "Not if the bank is already failing. Planting helps the surface and top soil, but a cutting or slipping bank needs an engineer's assessment first. We confirm which part is planting work at the Free Site Visit." },
+      { q: "Darya ke kinare ghar ke liye kaunse paudhe behtar hain?", a: "Gehri jaden wale aur local, sakht paudhe behtar rehte hain. Kin paudhon ko kahan lagana hai, yeh dhalwaan aur paani ke raste ke hisab se site par tay hota hai." },
+      { q: "Can the planting be phased?", a: "Yes. The lower slope and drainage can be done first and the upper planting later. The phasing follows the engineer's advice and the season." }
+    ],
+    services: ["villa-farmhouse-landscaping", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "basement-light-well-garden", kw: "basement light well garden shade plants drainage Pakistan house",
+    title: "Basement Light Well Garden | Free Site Visit",
+    desc: "A small garden in a house basement light well in Pakistan, planned around the daylight, drainage and the basement wall. Free Site Visit.",
+    badge: "🏠 Homes", h1a: "Basement Light Well", h1b: "Garden Planning",
+    answer: "A basement light well garden is a small planted space in the open well that lets daylight reach the basement. It needs shade-tolerant plants, good drainage and a planting edge kept clear of the basement wall. The well is measured first for the daylight it gets, then planted with species that suit that light, with a drainage layer at the base and the cover kept clear for access. Light levels and drainage are checked at a Free Site Visit before any plant is set.",
+    lead: "Basement ki light well mein chhota sa garden banane se roshni aur hawa dono ayein gi, lekin paani ka nikas aur sahi paudhe ka chunao zaroori hai. Yahan dekhein ke yeh kaam kaise hota hai.",
+    image: "images/projects/indoor-greening.jpg",
+    sections: [
+      { h: "Measure the light first", p: ["The well is checked for how many hours of direct and indirect light it receives and which side the sun comes from. Plant choice follows the light, so the planting is set to what the well can really support."] },
+      { h: "Plants that suit low light", list: ["Shade-tolerant ferns and ground covers for the lower levels", "Compact shrubs for the upper edge, kept below the window line", "Trailing plants that do not block the window", "Species that tolerate humid air near the basement", "Pots or planters where soil depth is limited"] },
+      { h: "Drainage at the base", p: ["The base of the well is built with a drainage layer and a clear outlet, so rain does not collect and seep into the basement wall. The planting medium is light, free-draining and kept off the wall face."] },
+      { h: "Protect the basement wall", p: ["A waterproof membrane and a gap between soil and wall protect the basement. Planting is kept clear of the wall so roots do not press into the structure."] },
+      { h: "Access and covers", p: ["The grille or cover of the well stays easy to lift for cleaning and repair. Planting is set so it does not block the cover or the basement ventilation."] },
+      { h: "Lighting for the evening", p: ["Low, weatherproof lighting highlights the planting at night. Fixtures and the cable run are placed so they do not damage roots or drainage."] },
+      { h: "Booking a Free Site Visit", p: ["Send us photos of the light well, window positions, the cover and the basement wall on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to measure the well with you. Cost depends on well size, drainage, any waterproofing checks, planting, lighting and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will plants grow in a basement light well?", a: "Some will, when they are chosen for the light the well gets. We measure the light at the Free Site Visit and recommend species that suit it, and we do not promise results without that check." },
+      { q: "Basement ki light well mein paani kaise nikalen?", a: "Well ke neeche drainage layer aur saaf outlet banaya jata hai, taake baarish ka paani jama na ho aur diwar tak na pahunche. Har point site par dekha jata hai." },
+      { q: "Should the basement wall be checked before planting?", a: "Yes. If the wall shows damp or cracks, it should be assessed before planting. The planting is kept clear of the wall until that check is done." }
+    ],
+    services: ["vertical-gardens", "landscape-lighting", "garden-maintenance"]
+  },
+  {
+    slug: "sewage-treatment-plant-screen", kw: "sewage treatment plant screen planting boundary Pakistan",
+    title: "Sewage Treatment Plant Screen Planting | Free Site Visit",
+    desc: "Screen planting around a sewage treatment plant in Pakistan as a visual and dust buffer, with access and inspection points kept clear. Free Site Visit.",
+    badge: "🏭 Utilities", h1a: "Treatment Plant", h1b: "Screen Planting",
+    answer: "A screen planting around a sewage treatment plant is a boundary of trees and shrubs that softens the view and adds a visual buffer for neighbours, while keeping access roads, inspection points and pumps free. The screen does not replace treatment or odour control, which are engineering matters for the operator, so the planting is set as a visual and dust buffer only. The species and layout are agreed at a Free Site Visit after access, the boundary and the plant's requirements are checked on site.",
+    lead: "Treatment plant ke gird hara screen lagane se nazar aur dhool mein behtri aati hai, lekin yeh treatment ka behtar nizaam nahi hai. Yahan dekhein ke screen planting ka kaam kya hai aur kya nahi.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "What a screen can and cannot do", p: ["A screen gives a visual buffer and can catch some dust and noise. It cannot treat the water or control odour at source, and it is not presented as a solution to those problems. Those are the operator's engineering responsibility."] },
+      { h: "Access and inspection first", p: ["Access roads, manhole covers, pumps, valves and inspection points are marked on the plan before any planting. Nothing is placed where a vehicle, crane or crew needs to reach."] },
+      { h: "Species for a utility boundary", list: ["Hardy evergreen trees for year-round screening", "Dense shrubs on the boundary line, trimmed for access", "Species that tolerate poor soil and waste-water spray", "Non-fruiting species so the screen does not draw birds to the works", "Planting set back from fences and fence lines"] },
+      { h: "Keeping roots away from the works", p: ["Deep roots are kept away from pipes, tanks, channels and foundations. Planting is placed outside the reach of those structures and checked against the drawings."] },
+      { h: "Watering and soil", p: ["Young planting is watered on timers and the soil is improved in the planting pits. Irrigation lines are routed away from access roads and inspection points."] },
+      { h: "Maintenance around the works", p: ["Trimming and clearing are scheduled with the operator, so crews work in planned windows and the boundary stays clear."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the plan of the works, the boundary, the access roads and any existing planting on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with your operations team. Cost depends on boundary length, species, irrigation, access and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the screen stop the smell from the plant?", a: "No. A planted screen is a visual and dust buffer. Odour control is an engineering matter for the operator, and we do not claim the planting will solve it." },
+      { q: "Sewage plant ke aas paas paudhe lagane ka kya faida hai?", a: "Paudhe nazar ko chhupate hain, dhool ko kuch had tak rokte hain aur padosiyon ke liye ek behtar manzar banate hain. Yeh treatment ki jagah nahi lete." },
+      { q: "Will the planting block inspection access?", a: "It should not. Access roads, covers and pumps are marked on the plan first, and planting is set outside them. We confirm the clearances on site at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "dhaba-roadside-shade-trees", kw: "dhaba roadside shade trees parking edge planting Pakistan",
+    title: "Dhaba Roadside Shade Trees | Free Site Visit",
+    desc: "Shade trees and parking-edge planting for a roadside dhaba in Pakistan, with road access, the sign and bays kept clear. Free Site Visit.",
+    badge: "🍛 Roadside Dhabas", h1a: "Dhaba Roadside", h1b: "Shade Trees",
+    answer: "A roadside dhaba needs shade trees and planting at the parking edge that give guests and drivers shade without blocking road access, parking bays or the sign. Trees are set back from the carriageway and the bays, and the parking edge is protected with kerbs or planters so vehicles cannot drive onto the beds. The layout is confirmed at a Free Site Visit after the road edge, parking and seating positions are marked on site.",
+    lead: "Dhaba par gaadi khadi karne aur khaana khane walon ke liye chhaon bohat faida mand hai. Yahan dekhein ke parking ke kinaray par shade trees kaise lagaye jaate hain, bina raasta rokay.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Road access and the sign", p: ["Entry and exit lanes stay open at all times, and the sign stays visible from the road. Trees and tall planting are set back so they frame the frontage without hiding it."] },
+      { h: "Shade for seating and parking", list: ["Trees placed in parking islands or at the edge, with canopy raised for vehicles", "Shaded seating close to the dining area, on a firm base", "Canopies that shade cars without dropping sap or debris on them", "Shrubs kept low near bays so doors open freely", "Clear sightlines for reversing vehicles"] },
+      { h: "Protection from vehicles", p: ["Kerbs, planters or bollards keep trucks and cars off beds and roots. They are set so they do not trap a vehicle or narrow the turning area."] },
+      { h: "Water and drains", p: ["Drains are kept clear so water does not sit on the parking surface or flood the seating. Irrigation for the planting is set on timers for the cool hours."] },
+      { h: "Heat and dust", p: ["Hardy species that tolerate dust, heat and road spray are chosen, and mulch on the beds keeps the soil moist and cuts down dust."] },
+      { h: "Lighting for evening service", p: ["Low lighting marks the entrance, seats and parking after dark, aimed onto the path and bays rather than into the road."] },
+      { h: "Booking a Free Site Visit", p: ["Send us photos of the frontage, road edge, parking and seating on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with you. Cost depends on frontage length, trees, seating, kerbs, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the trees block my dhaba sign or the road?", a: "They should not. Trees are set back from the road and sign line, and sightlines are checked on site at the Free Site Visit." },
+      { q: "Dhaba ke saamne shade ke liye kaunsa ped behtar hai?", a: "Aise ped chune jaate hain jin ki chhat ooncha ho taake gaadi aur raasta khula rahe, aur jo garmi aur dhool sehne mein mazboot hon. Species site par tay hoti hai." },
+      { q: "Can the seating area be shaded without a full structure?", a: "Yes. Trees and planting can shade the seats, and a pergola can be added later if you want a covered area. Both options are discussed at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "pergolas-gazebos", "garden-maintenance"]
+  },
+  {
+    slug: "terrace-solar-panel-planting", kw: "rooftop planting beside solar panels terrace garden Pakistan house",
+    title: "Rooftop Planting Beside Solar Panels | Free Site Visit",
+    desc: "Low rooftop planting beside solar panels in Pakistan, keeping panels unshaded and roof load, waterproofing and cable runs in check. Free Site Visit.",
+    badge: "☀️ Rooftops", h1a: "Rooftop Planting", h1b: "Beside Solar Panels",
+    answer: "Low planting beside and under solar panel rows on a roof keeps the panels unshaded, keeps the roof load and waterproofing within what the building can take, and keeps cable runs and inverter access clear. Planters are set away from panel edges, roof drains and the access hatch, and the plant weight is checked against the roof's rating before any planting goes in. The layout is confirmed at a Free Site Visit after the panel layout, roof structure and waterproofing are checked on site.",
+    lead: "Chhat par solar panels ke saath garden banana mumkin hai, lekin panels par saaya na pade aur chhat ka wazan aur waterproofing mehfooz rahe. Yahan dekhein ke planting kaise tay hoti hai.",
+    image: "images/projects/rooftop-terrace.jpg",
+    sections: [
+      { h: "Check the roof before planting", p: ["The roof's load rating, waterproofing and drains are checked first. Planters and soil add weight, so the plan is confirmed against the building's structure before any soil or plant goes on the roof."] },
+      { h: "Keep the panels unshaded", list: ["Planting set low and away from the panel rows", "Tall plants kept away from the side where panels face the sun", "Planters placed so their shadow does not reach the panels in main hours", "Panel access and cleaning paths kept clear", "Species kept low and trimmed on a routine"] },
+      { h: "Cables, inverter and access", p: ["Cable runs and the inverter are kept free of soil and roots. Access to the hatch and inverter box stays clear, and planters do not block the walkway between rows."] },
+      { h: "Waterproofing and drains", p: ["Planters sit on raised bases or pads that keep them off the membrane, and roof drains stay open. Roots are kept away from the waterproofing layer."] },
+      { h: "Irrigation and runoff", p: ["Irrigation is set on timers that avoid water running into panel frames or electrical boxes. Drip lines are routed along planter edges."] },
+      { h: "Wind and safety", p: ["Light planters and fixings are checked for wind on an open roof, and anything loose is secured so it cannot fall or damage the panels."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the roof plan, panel layout, access hatch and drain positions on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit on the roof with you. Cost depends on roof load, planters, soil, waterproofing checks, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will plants shade my solar panels?", a: "Planting is kept low and set away from the panel rows, and the shadow line is checked on site. We do not promise an output figure, and the panel supplier should confirm the layout." },
+      { q: "Solar panels ke neeche ya saath paudhe kaise lagayein?", a: "Paudhe panels se door aur neeche rakhe jaate hain, taake saaya na pade aur cable ya inverter ka raasta khula rahe. Har jagah chhat ki halat dekh kar tay hoti hai." },
+      { q: "Does the roof need a structural check?", a: "Yes. Soil and planters add weight, so the roof's load capacity should be confirmed before planting. We recommend a structural check where it is not already known." }
+    ],
+    services: ["rooftop-terrace-gardens", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "workshop-yard-screen", kw: "car workshop yard screen planting bay access Pakistan",
+    title: "Workshop Yard Screen Planting | Free Site Visit",
+    desc: "Screen planting for a car workshop yard in Pakistan, with bay doors, lift access, turning space and fire routes kept clear. Free Site Visit.",
+    badge: "🔧 Workshops", h1a: "Workshop Yard", h1b: "Screen Planting",
+    answer: "A screen planting for a car workshop yard is a boundary of hardy trees and shrubs that softens the view and catches some dust, while keeping bay doors, lift access, the turning space and fire routes clear. Planting sits outside vehicle lines, stays low near bays and gates, and is set back from drains and fences. The layout is confirmed at a Free Site Visit after bays, lifts and vehicle routes are marked on site.",
+    lead: "Workshop ke saamne ka hissa aksar khula aur gaadiyon se bhara lagta hai. Yahan dekhein ke screen planting kaise lagayi jaati hai, jab bay ke darwazay aur lift ka raasta bilkul khula rakhna ho.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "Mark the bays and lifts first", p: ["Bay doors, lift positions, the turning area and gates are marked on site before planting. Planting never sits where a vehicle, a lift or a delivery needs to pass."] },
+      { h: "Screen the yard without hiding the work", list: ["Tall hedge or tree screen on the outer boundary only", "Low planting near the gate and reception", "Clear gaps where the yard meets the road", "No planting in the vehicle turning circle", "Fire access kept open at all times"] },
+      { h: "Hardy species for oil and dust", p: ["Species that tolerate dust, road spray and heat are chosen, and they are placed away from spill-prone areas where oils and fuels are handled. Leaves are kept trimmed so they are not covered in yard dirt."] },
+      { h: "Drains and fences", p: ["Planting is set back from drains and fences. Roots are kept away from the yard surface and drain lines, and drains stay open to carry water."] },
+      { h: "Irrigation that stays off the work", p: ["Irrigation lines are routed around bays and the yard surface. Timers run in the cool hours so the yard is not wet during working time."] },
+      { h: "Light and security", p: ["Low lighting marks the gates and yard edge after dark. Planting is kept low where it would hide people from the gate or cameras."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the yard plan, bay positions, gates and boundary on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the yard with your team. Cost depends on boundary length, species, irrigation, drains and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the screen block my bay doors or lifts?", a: "No. Bay doors, lifts and turning areas are marked on the plan first, and no planting is placed in them. We confirm the clearances on site at the Free Site Visit." },
+      { q: "Workshop ke boundary par kaunse paudhe lagayein?", a: "Dhool aur garmi sehne wale, aur kam kachra karne wale paudhe behtar rehte hain. Sahi species site par tay hoti hai, aur bay ka raasta khula rakha jata hai." },
+      { q: "Can the yard be screened in phases?", a: "Yes. The road-facing boundary can be done first and the inner planting later, so the work follows the yard's activity." }
+    ],
+    services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "mobile-tower-compound-planting", kw: "telecom mobile tower compound planting fence access Pakistan",
+    title: "Mobile Tower Compound Planting | Free Site Visit",
+    desc: "Low, hardy planting for a telecom tower compound in Pakistan, with gates, cabinets, cable routes and crew access kept clear. Free Site Visit.",
+    badge: "📡 Telecom Sites", h1a: "Tower Compound", h1b: "Planting & Access",
+    answer: "Planting for a telecom tower compound is low, hardy planting along the fence line that keeps gates, equipment cabinets, cable routes and the tower base clear for maintenance crews. Planting never sits where it could hide an access point or block a service vehicle, and roots are kept away from cables and foundations. The layout is confirmed at a Free Site Visit, because the operator's and site owner's rules apply first.",
+    lead: "Telecom tower ke compound mein paudhe lagane se jagah saaf aur mehfooz dikhti hai, lekin technical team ka raasta aur cabinets ka access hamesha khula rehna chahiye. Yahan dekhein kaise plan hota hai.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Operator rules come first", p: ["Tower compounds are governed by the operator's and site owner's rules. Before any planting, we confirm what is permitted in the compound and along the fence, and follow those rules rather than a general plan."] },
+      { h: "Access and equipment first", list: ["Gate and gate path kept clear for crews and service vehicles", "Equipment cabinets and their doors kept free of planting", "Cable routes and trenches marked and left unplanted", "Tower base and anchors kept clear", "Emergency and maintenance routes always open"] },
+      { h: "Low, hardy planting at the fence", p: ["Low shrubs and ground cover are chosen for the fence line. They are trimmed so they do not climb the fence or tower legs, and their height stays low enough not to hide the compound from view."] },
+      { h: "Roots away from cables", p: ["Roots are kept well away from underground cables, earthing and foundations. Planting pits are dug only after cable routes are known."] },
+      { h: "Water and drainage", p: ["Irrigation is set on a timer that does not wet equipment or cabinets. Drainage stays clear so water does not pool at the compound's low spots."] },
+      { h: "Surfacing and access paths", p: ["A firm path to the gate and cabinets is kept level and well drained, so crews can reach equipment in any weather."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the compound plan, fence line, gate, cabinet positions and any operator rules on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the site owner or operator contact. Cost depends on fence length, planting, paths, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting block the tower crews' access?", a: "It should not. Gates, cabinets, cable routes and the tower base are marked first, and planting is set outside them. The operator's access rules are confirmed on site at the Free Site Visit." },
+      { q: "Tower compound mein paudhe kaise lagayein?", a: "Compound ke andar sirf wo paudhe lagaye jaate hain jo operator ke qawaneen ke mutabiq hon. Gate, cabinet aur cable ka raasta khula rehta hai, aur jagah site par tay hoti hai." },
+      { q: "Do you need permission from the operator first?", a: "Where the operator or site owner sets rules for the compound, we follow them and confirm them before planting. We do not plan work in a compound without that clearance." }
+    ],
+    services: ["commercial-society-landscaping", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "tennis-court-surround-planting", kw: "tennis court surround planting windbreak shade Pakistan",
+    title: "Tennis Court Surround Planting | Free Site Visit",
+    desc: "Surround planting and windbreak for a tennis court in Pakistan, with the court lines, run-off and fence kept clear. Plan agreed at a Free Site Visit.",
+    badge: "🎾 Sports Courts", h1a: "Tennis Court", h1b: "Surround Planting",
+    answer: "Surround planting for a tennis court is a set of low hedges, trees and shade planting that frames the court and gives players and spectators a windbreak and shade, while keeping ball lines, net posts and fence openings clear. Tall planting is set well outside the court and its run-off, and the surrounding lawn or paving stays level and well drained. The layout is agreed at a Free Site Visit after court size, wind direction and ball lines are marked on site.",
+    lead: "Tennis court ke aas paas hara boundary aur chhaon ho to khelne aur dekhne walon ko aaram milta hai, lekin gend ki lines aur net ke posts saaf rehne chahiye. Yahan dekhein ke planting kaise tay hoti hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Keep the court lines and run-off clear", p: ["Court lines, run-off areas and ball lines are marked on the plan first. No tree or tall shrub is placed where a ball would strike it or players would run into it, and the run-off stays free of planting."] },
+      { h: "Windbreak and shade", list: ["Hedge or tree screen on the windward side, set well outside the run-off", "Shade trees for spectator and bench areas, not on the court", "Low planting along the fence line that does not climb the fence", "Species chosen for wind, heat and dust", "Canopies high enough that they do not catch balls"] },
+      { h: "Lawn or surface beside the court", p: ["Where the surround is lawn, the grass is levelled and drained so the surface stays even. Where it is paving, joints are tight and water is kept off the playing area."] },
+      { h: "Drainage around the court", p: ["Water is directed away from the court and surround, and drains stay clear so puddles do not form beside the playing area."] },
+      { h: "Irrigation and upkeep", p: ["Irrigation is set on timers that avoid playing hours, and planting is trimmed so it does not encroach on the court. Lawn is mown to a set height on a routine."] },
+      { h: "Lighting for evening play", p: ["Low lighting for evening play is aimed onto the court and kept away from neighbouring rooms and the road. Cable runs are kept away from planting roots."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the court dimensions, fence, surround and wind direction on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the court with you. Cost depends on surround area, planting, grass or paving, drainage, lighting and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will trees hit the balls on my tennis court?", a: "They should not be placed where they could. Trees are set well outside the court and its run-off, and the ball lines are checked on site at the Free Site Visit." },
+      { q: "Tennis court ke aas paas kaunse paudhe lagayein?", a: "Aise paudhe chune jaate hain jo hawa ko rokein lekin court ke andar na aayein. Dheemi jhaadiyan fence ke saath rakhi jaati hain aur unchay ped door lagaye jaate hain." },
+      { q: "Can the surround be done in stages?", a: "Yes. The windbreak can go in first, with shade trees and lighting later. The phasing is agreed at the Free Site Visit." }
+    ],
+    services: ["lawn-grass-installation", "landscape-design", "garden-maintenance"]
   },
 ];
