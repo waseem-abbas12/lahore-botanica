@@ -33,7 +33,7 @@ export const TOPICS = [
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'Why do two quotes for the same garden differ?', a: 'Quotes differ when they cover different work: soil depth and correction, grass or plant grade, irrigation zones, drainage, hardscape finish and site preparation. Ask each provider to list the same scope line by line, and check how site conditions such as levels, access and existing trees were assessed. A Free Site Visit records the scope for your garden so the comparison is fair.' },
-      { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
+      { q: 'What should I prepare before the Free Site Visit?', a: 'Keep a rough plan or sketch of the plot, photos of the lawn and boundary, the access route for materials and crew, and the water source you will use. Note what you want (lawn, beds, lighting, irrigation) so the scope can be set at the visit. Send these on WhatsApp or call +92 309 4720705 to book.' }
     ],
     services: ['lawn-grass-installation', 'villa-farmhouse-landscaping', 'landscape-design']
   },
@@ -2336,5 +2336,236 @@ export const TOPICS = [
       { q: "Can the surround be done in stages?", a: "Yes. The windbreak can go in first, with shade trees and lighting later. The phasing is agreed at the Free Site Visit." }
     ],
     services: ["lawn-grass-installation", "landscape-design", "garden-maintenance"]
+  },
+  {
+    slug: "ev-charging-station-forecourt", kw: "EV charging station forecourt planting Pakistan",
+    title: "EV Charging Station Forecourt Planting | Free Site Visit",
+    desc: "Forecourt planting for EV charging bays in Pakistan, with cable runs, bay access and vehicle turning kept clear. Plan agreed at a Free Site Visit.",
+    badge: "⚡ EV Charging Sites", h1a: "EV Charging Station", h1b: "Forecourt Planting",
+    answer: "Forecourt planting for an EV charging station is low, hardy planting and shade beside the bays that keeps charging cables, bay markings, kerbs and vehicle turning space clear. Planting stays out of the cable path and the door opening area, and the layout is agreed at a Free Site Visit after the charger positions, cable runs and traffic routes are marked on site.",
+    lead: "EV charger ke aas paas paudhon se jagah behtar dikhti hai, lekin cable, bay aur gaari ka raasta hamesha khula rehna chahiye. Yahan dekhein plan kaise banta hai.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Charger positions and cable runs first", p: ["Charger units, their cable reach and the cable runs are marked on the plan before any planting is set. Roots are kept away from the cable trench, and no planting pit is dug until the route is confirmed. The cable path is treated with the same care as the bay itself."] },
+      { h: "Bay access and vehicle turning", list: ["Bay markings and the space in front of each charger kept free of planting", "Turning room for a car reversing out of the bay", "Kerbs and wheel stops left in place and easy to see", "Door opening arc of a parked vehicle left unplanted", "Walk line from the bays to the building kept firm and level"] },
+      { h: "Low planting that keeps the bays visible", p: ["Low shrubs and ground cover are used along the kerb edge and the boundary. Their height is kept low enough that drivers and passers-by can see the charger screens, signs and bays from the road."] },
+      { h: "Shade without blocking the charger", p: ["Shade trees sit at the edge of the forecourt, not over the charger units. Canopies are kept high and clear of the cable reach, and branches are pruned so they do not drop debris onto screens or cables."] },
+      { h: "Water and electrical safety", p: ["Irrigation pipes and sprinkler heads are kept away from charger cabinets, cable boxes and electrical points. Water is directed off the bays so puddles do not form near the equipment. Any electrical work is done by the licensed electrician the site uses, and the planting is planned around it."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the bay layout, charger positions, cable routes, kerb lines and the forecourt size on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the forecourt with your facility team. Cost depends on forecourt area, planting, paving, irrigation, lighting and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting block the charging cables or the bay doors?", a: "It should not. Cable runs, bay markings and the door opening area are marked on the plan first, and no planting is set in them. We confirm the clearances on site at the Free Site Visit." },
+      { q: "EV charging station ke aas paas kaunse paudhe lagayein?", a: "Aise chhote aur mazboot paudhe behtar hain jo dhool aur garmi sehen aur jinki jhaadi kam unchai tak rahe. Sahi species site par tay hoti hai, aur cable ka raasta aur bay khula rakha jata hai." },
+      { q: "Can the forecourt be planted in stages?", a: "Yes. The kerb and boundary planting can go first, with shade trees and lighting later. The order is agreed at the Free Site Visit so the bays stay in use." }
+    ],
+    services: ["commercial-society-landscaping", "irrigation-sprinkler-systems", "landscape-lighting"]
+  },
+  {
+    slug: "cricket-academy-nets-surround", kw: "cricket academy nets surround planting shade Pakistan",
+    title: "Cricket Academy Nets Surround Planting | Free Site Visit",
+    desc: "Shade and surround planting for cricket academy nets in Pakistan, with ball lines, bowling run-ups and net access kept clear. Free Site Visit.",
+    badge: "🏏 Sports Academies", h1a: "Cricket Academy Nets", h1b: "Surround Planting",
+    answer: "Surround planting for cricket academy nets is a set of low hedges, shade trees and firm paths around the practice lanes that gives coaches and players shade and a windbreak, while keeping pitch lines, bowling run-ups and net access clear. Tall planting is set well outside the ball lines and fielding areas, and the lane surfaces stay level and well drained. The layout is confirmed at a Free Site Visit after the lanes and ball direction are marked on site.",
+    lead: "Cricket nets ke aas paas hara boundary aur chhaon ho to practice aram se hoti hai, lekin pitch ki lines aur gend ka raasta saaf rehna zaroori hai. Yahan dekhein plan kaise tay hota hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Keep the lanes and ball lines clear", p: ["Each net lane, its pitch line, the bowling run-up and the area behind the stumps are marked first. Nothing tall is placed where a ball could strike it, and the fielding space stays open so the coach can set the field without obstruction."] },
+      { h: "Shade for the coaching side", list: ["Shade trees on the side of the nets, set outside the ball lines", "Benches and waiting areas under canopies that do not catch balls", "Low hedges along the fence to stop stray balls rolling onto the road", "Species chosen for heat, dust and the wind direction on site", "Canopies high enough that players and coaches can walk beneath"] },
+      { h: "Practice surfaces and levels", p: ["Practice lanes need a firm, level base and a surface that drains quickly after rain. Where the surround is lawn, the grass is levelled and rolled. Where it is paving or compacted soil, joints and edges are finished so they do not catch a ball."] },
+      { h: "Drainage around the nets", p: ["Water is directed away from the lanes and run-ups so puddles do not form on the practice surface. Drains are kept clear of mud from the playing area, and the low spots are checked after the first heavy rain."] },
+      { h: "Irrigation and upkeep", p: ["Irrigation is set on timers that run outside practice hours, with heads placed so that water does not hit the pitch or the nets. Hedges are trimmed on a routine so they do not grow into the lanes."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the net layout, pitch lines, fence and the direction the balls travel on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the lanes with your coach. Cost depends on surround area, planting, surface, drainage and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will cricket balls hit the trees?", a: "They should not be placed where they could. Trees are set well outside the ball lines and the fielding area, and the ball direction is checked on site at the Free Site Visit." },
+      { q: "Cricket nets ke aas paas kaunse paudhe lagayein?", a: "Dheemi jhaadiyan fence ke saath lagayi jaati hain, aur unchay ped practice lanes se door rakhe jaate hain. Species garmi, dhool aur hawa ke hisab se chuni jati hai." },
+      { q: "Can the nets be finished in stages?", a: "Yes. The fence and hedge line can go first, with shade trees and benches later. The order is agreed at the Free Site Visit so the nets stay in use during the work." }
+    ],
+    services: ["landscape-design", "lawn-grass-installation", "garden-maintenance"]
+  },
+  {
+    slug: "library-reading-garden", kw: "public library reading garden design Pakistan",
+    title: "Public Library Reading Garden Design | Free Site Visit",
+    desc: "A quiet reading garden for a public library in Pakistan: shaded benches, level paths, low planting and easy upkeep. Plan agreed at a Free Site Visit.",
+    badge: "📚 Public Spaces", h1a: "Library Reading", h1b: "Garden Design",
+    answer: "A library reading garden is a quiet, shaded outdoor space with level paths, a few benches under trees and low planting that keeps sightlines open for staff and visitors. Planting is kept soft and low so it does not hide the entrance or the paths, and seating is placed where the afternoon sun is least harsh. The plan is agreed at a Free Site Visit after the sun path, entrances and visitor routes are walked on site.",
+    lead: "Library ke saath ek khamosh, saaya daar baagh visitors ko parhne aur aaram karne ki jagah deta hai. Yahan dekhein ke raasta, bench aur paudhe kaise tay hote hain.",
+    image: "images/projects/cobblestone-walkway.jpg",
+    sections: [
+      { h: "Start with the sun and the entrance", p: ["The sun path over the site decides where the benches go. Morning sun is welcome in winter, and afternoon shade keeps seats comfortable in summer. Entrances, the library door and the emergency exits are marked before any seating or planting is placed."] },
+      { h: "Level, accessible paths", list: ["Firm paths that a wheelchair or a book trolley can cross", "Gentle slopes instead of steps where the ground allows", "Edges set flush so that people do not trip on kerbs", "Paths wide enough for two people to pass", "Surface that drains and does not turn slippery after rain"] },
+      { h: "Shaded benches and quiet corners", p: ["Benches sit under canopies or trees high enough for people to sit comfortably. Quiet corners are set away from the road and the service entrance, with planting on one side for privacy rather than enclosure."] },
+      { h: "Low planting that keeps sightlines open", p: ["Shrubs and perennials are kept low along the paths and beside the benches, so staff can see the garden from the windows and visitors feel at ease. Taller planting is set at the boundary, not in the centre of the reading area."] },
+      { h: "Upkeep and watering", p: ["Planting is chosen for easy care: hardy species that need little trimming and modest water once established. Irrigation runs on timers outside reading hours, and leaves and litter are cleared on a set routine."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the plot plan, entrances, sun direction and any existing trees on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the garden with the library team. Cost depends on area, paving, seating, planting, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the garden make the library entrance hard to find?", a: "It should not. Entrances, signs and the route from the road are kept open, and planting beside the door stays low. We check the sightlines on site at the Free Site Visit." },
+      { q: "Library ke baagh mein kaunse paudhe behtar hain?", a: "Aise paudhe jo kam paani aur kam tarashne mein chalein, aur jinki jhaadi bench aur raaste se door rahe. Sahi species site ki dhoop aur mitti ke hisab se tay hoti hai." },
+      { q: "Can the garden be made accessible for everyone?", a: "We plan level, firm paths and seating at useful heights, and check the gradients on site. Accessibility needs are confirmed with the library before the layout is fixed." }
+    ],
+    services: ["landscape-design", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "bridge-approach-slope-planting", kw: "bridge approach embankment slope planting erosion Pakistan",
+    title: "Bridge Approach Slope Planting | Free Site Visit",
+    desc: "Slope planting at a bridge approach in Pakistan, with deep-rooted ground cover that holds soil, drains water and keeps inspection paths open. Free Site Visit.",
+    badge: "🌉 Slope and Erosion", h1a: "Bridge Approach", h1b: "Slope Planting",
+    answer: "Slope planting at a bridge approach uses deep-rooted, low-growing ground cover and shrubs, set in a structured layout with drainage, to hold the soil on the embankment and reduce erosion after rain. The planting must never block inspection paths, drain outlets or the clearances the bridge owner requires. The design is confirmed at a Free Site Visit after the slope angle, soil type and water flow are assessed on site, alongside the approving authority's rules.",
+    lead: "Pul ke saath wali dhalaan par paudhe lagane se mitti ko sahara milta hai aur barish mein kataav kam hota hai. Lekin nigrani ka raasta aur drain khule rehne chahiye. Yahan dekhein kaise plan hota hai.",
+    image: "images/projects/ficus-hedge-retaining.jpg",
+    sections: [
+      { h: "Assess the slope and the soil first", p: ["The slope angle, soil type and the way water moves across the embankment are measured before any planting is chosen. Loose or sandy soil needs a different approach from firm clay, and the top and the toe of the slope are treated separately."] },
+      { h: "Ground cover and deep roots", list: ["Deep-rooted grasses and shrubs that bind the soil", "Low ground cover that spreads over bare soil", "Species chosen for heat, dust and full sun", "Planting set in staggered rows across the slope, not in lines running straight downhill", "Young plants protected with mulch until they establish"] },
+      { h: "Drains and water flow", p: ["Surface water is led into existing drains or a planned channel, so it does not run down the slope in one stream. Drain outlets are kept clear of planting, and low spots are checked after the first heavy rains."] },
+      { h: "Keep inspection and maintenance paths open", p: ["The maintenance access along the slope, drain covers and any inspection points stay open. No planting is set on or over these routes, and the path edge is kept firm so workers can reach the slope safely."] },
+      { h: "Structure and planting working together", p: ["Where the slope is steep, planting is combined with the structure the engineer specifies, such as retaining walls or geotextile. We do not plant against any structure that must stay visible or be inspected. The structural design comes from the engineer, and our planting works around it."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the approach length, slope photos, levels if you have them, drain positions and the access route on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the site owner or engineer. Cost depends on slope area, soil work, planting, drainage, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will planting stop erosion on its own?", a: "Planting helps bind the soil, but on a steep or heavily used slope it works best with drainage and any structure the engineer specifies. The plan is agreed at the Free Site Visit so the combination fits the site." },
+      { q: "Bridge ke kinare dhalaan par kaunse paudhe lagayein?", a: "Gehri jadein rakhne wale ghaas aur jhaadiyan behtar rehti hain jo mitti pakad sakein. Sahi species dhalaan ke zaaviye, dhoop aur mitti ke hisab se chuni jaati hai." },
+      { q: "Can the slope be planted in sections?", a: "Yes. The slope can be done in sections, starting with the most exposed part once drainage is fixed. The order is agreed at the Free Site Visit." }
+    ],
+    services: ["landscape-design", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "canal-bank-tree-line", kw: "canal bank tree line planting Pakistan",
+    title: "Canal Bank Tree Line Planting | Free Site Visit",
+    desc: "Tree line planting along a canal bank in Pakistan, with root space, bank stability and maintenance access kept clear. Plan agreed at a Free Site Visit.",
+    badge: "🌳 Canal and Riverside", h1a: "Canal Bank", h1b: "Tree Line Planting",
+    answer: "A canal bank tree line is a row of tall, deep-rooted trees planted back from the water's edge, so their roots help hold the bank without undermining it, and spaced to leave a clear maintenance path. Trees are placed outside the bank's edge zone, with root space and canopy clearance planned for their mature size. The species and spacing are confirmed at a Free Site Visit once the bank, water levels and access rules are assessed on site.",
+    lead: "Nehar ke kinare darakht lagane se bank mazboot rehta hai aur shade milta hai, lekin pani ke qareeb aur maintenance ke raaste ka khayal rakhna zaroori hai. Yahan dekhein plan kaise banta hai.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Keep trees back from the edge", p: ["Trees are set back from the top of the bank, outside the zone where the bank can slump or wash away. The setback is measured on site, and no tree is placed on the slope face or at the toe, where water and soil move most."] },
+      { h: "Root space and canopy planned for full size", p: ["Each tree is planned for its mature size. Roots need room away from bank protection, drains and any pipe or cable, and canopies need clearance from power lines and the road. Spacing is set so trees do not crowd each other as they grow."] },
+      { h: "Species for water and wind", list: ["Deep-rooted species that tolerate damp soil for part of the year", "Species that handle heat, dust and strong winds", "Avoid species with brittle branches over the path", "A mix of ages planned, so the line renews over time", "Native and hardy species checked against the conditions on site"] },
+      { h: "Keep the maintenance path open", p: ["A firm, clear path runs along the bank so inspection and maintenance crews can reach the water edge and the structures. No tree or shrub is planted on that path, and lower branches are lifted over time to keep the route clear."] },
+      { h: "Bank stability and planting below", p: ["Ground cover and low shrubs can sit between the trees, but only where they do not shift the bank's structure or block drainage weep holes. Any bank protection is designed by the engineer, and our planting works around it."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the bank length, the water-side edge, the path width, power lines and the access route on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the site owner or the relevant authority contact. Cost depends on tree size, planting pits, irrigation, staking, path work and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "How far back from a canal should trees be planted?", a: "There is no single distance that suits every bank. The setback depends on the bank's soil and structure, the mature size of the tree, and the rules of the authority that manages the canal. We measure this on site at the Free Site Visit." },
+      { q: "Nehar ke kinare kaunse ped lagayein?", a: "Aise ped chune jaate hain jo geeli mitti ko kuch der bardasht karein, mazboot jadein rakhein, aur jinki shaakhein raaste par na jhukein. Sahi species site par tay hoti hai." },
+      { q: "Will the trees damage the bank?", a: "Trees planted too close to the edge can affect bank stability. We keep them back from the slope face and toe, plan root room, and leave bank protection to the engineer." }
+    ],
+    services: ["landscape-design", "garden-maintenance", "hardscape-paving"]
+  },
+  {
+    slug: "gated-community-entry-planting", kw: "gated community entrance planting gatehouse Pakistan",
+    title: "Gated Community Entry Planting | Free Site Visit",
+    desc: "Entry planting for a gated community in Pakistan, with gatehouse sightlines, guard lanes and boom barrier clearances kept clear. Plan at a Free Site Visit.",
+    badge: "🏘️ Societies and Gates", h1a: "Gated Community", h1b: "Entry Planting",
+    answer: "Entry planting for a gated community is a framed, low-maintenance planting around the gate that makes the entrance welcoming while keeping gatehouse sightlines, guard lanes and boom barrier clearances open. Taller planting is kept back from the gate and camera lines, and the lanes for cars, pedestrians and emergency vehicles stay firm and clear. The layout is agreed at a Free Site Visit after the gate sequence, camera positions and turning space are walked on site with the society management.",
+    lead: "Society ke gate par hara aur saaf entrance pehli nazar mein acha taassur deta hai, lekin gatehouse, guard aur gaadiyon ka raasta hamesha khula rehna chahiye. Yahan dekhein plan kaise banta hai.",
+    image: "images/projects/villa-landscaping.jpg",
+    sections: [
+      { h: "Gatehouse and camera sightlines first", p: ["The guard's view of the approach, the camera positions and the number plate reading line are marked first. Planting is kept low in those lines, and taller shrubs or trees are placed where they do not hide a vehicle or a person at the gate."] },
+      { h: "Lanes and turning space", list: ["Vehicle lane and boom barrier clearance kept free of planting", "Room for a car to stop at the gatehouse without reversing into the road", "Pedestrian entrance kept separate and well lit", "Emergency and service route left open at all times", "Kerbs and drop-off bays marked and not blocked by planting"] },
+      { h: "A framed entrance that stays low", p: ["Low hedges, ground cover and a few compact trees frame the gate. Their height is held low enough to keep the name board and the gate in view from the road, and trimming is planned so hedges do not grow into the lanes."] },
+      { h: "Irrigation and drainage at the gate", p: ["Irrigation lines and heads are kept off the lanes and gate path so water does not spray the gatehouse or the road. Drains at the gate are kept clear so water does not stand at the barrier and the lane stays usable."] },
+      { h: "Lighting for the entrance", p: ["Low lighting marks the gate path and the planting after dark. Fittings are aimed down onto the path and not into the gatehouse or the cameras, so the guard's view is not lost to glare."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the gate plan, lanes, gatehouse position, camera locations and the boundary wall on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the society management and security team. Cost depends on entrance length, planting, paving, irrigation, lighting and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the planting block the guard's view or the cameras?", a: "It should not. Sightlines and camera lines are marked first, and planting in those lines stays low. We check the view from the gatehouse on site at the Free Site Visit." },
+      { q: "Society ke gate par kaunse paudhe lagayein?", a: "Aise paudhe behtar hain jo kam tarashne mein rahein, aur jinki height gate ke board aur gatehouse ko na dhakay. Species dhoop, dhool aur paani ke hisab se chuni jati hai." },
+      { q: "Can the entrance be landscaped while the gate stays in use?", a: "Yes. Work is planned in phases that keep the lanes open, with heavy digging done outside peak traffic hours. The phasing is agreed with the society at the Free Site Visit." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-lighting", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "mosque-courtyard-garden", kw: "mosque courtyard garden design drainage ablution area Pakistan",
+    title: "Mosque Courtyard Garden Design | Free Site Visit",
+    desc: "Courtyard garden for a mosque in Pakistan: ablution area drainage, shaded courtyard edges, clean paths and low-litter planting. Plan at a Free Site Visit.",
+    badge: "🕌 Religious Spaces", h1a: "Mosque Courtyard", h1b: "Garden Design",
+    answer: "A mosque courtyard garden is calm, shaded planting around the prayer hall and open courtyard, with firm, well-drained paths and an ablution area whose water drains away cleanly. The planting is kept tidy and low-litter, and the paths to the entrance and the wudu area stay clear for worshippers of all ages. The design is agreed at a Free Site Visit after the courtyard levels, drains and busy prayer-time routes are walked on site with the committee.",
+    lead: "Masjid ke aangan mein saaya, hara manzar aur saaf raaste namaziyon ke liye sukoon ka baais hote hain. Wudu ka paani bhi theek se nikalna chahiye. Yahan dekhein plan kaise banta hai.",
+    image: "images/projects/pergola-gazebo.jpg",
+    sections: [
+      { h: "Drainage at the ablution area", p: ["The wudu area is planned first, because water from taps and washing must drain away from the paths and the prayer hall. Floors fall toward drains, gratings are kept clear, and planting is set away from the water outlet so soil does not wash into the drain."] },
+      { h: "Clean, firm paths", list: ["Non-slip, level paving from the gate to the prayer hall", "Edges set flush so shoes and bare feet do not catch", "Joints tight enough that loose grit does not collect", "Paths drain to the side, not across the walkway", "Benches and waiting areas placed off the main route"] },
+      { h: "Shade for the courtyard", p: ["Shade trees, pergolas or canopies are placed on the sides of the courtyard, so the open central area stays bright. Trees are chosen for clean leaf fall and few fruits that drop on the paths, with canopies kept high enough to walk beneath."] },
+      { h: "Low-litter planting", p: ["Planting is kept low and tidy: hardy shrubs, ground cover and a few flowering plants that need little trimming. Fallen leaves and petals are cleared on a routine, and beds are edged so planting stays within its lines."] },
+      { h: "Water-saving irrigation", p: ["Irrigation runs on drip or timer lines outside prayer times and away from the paths and the wudu area, so the courtyard is not flooded during use. Where a water point sits near planting, the layout keeps hoses and pipes out of the walkway."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the courtyard plan, the wudu area position, drain locations, gates and prayer-hall entrances on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the committee. Cost depends on courtyard area, paving, drainage, planting, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the planting block the path to the prayer hall or the wudu area?", a: "It should not. The routes to the entrance, the wudu area and the prayer hall are kept clear, and planting sits beside them, not on them. We walk these routes with the committee at the Free Site Visit." },
+      { q: "Masjid ke aangan mein kaunse paudhe lagayein?", a: "Chhote aur saaf rehne wale paudhe behtar hain, jin ki pattiyan aur phool raaste par kam girein. Sahi species site ki dhoop, paani aur mitti ke hisab se chuni jaati hai." },
+      { q: "Can the courtyard be done in stages?", a: "Yes. Drainage and paths come first, then shade and planting. The order is agreed with the committee so the courtyard stays usable during the work." }
+    ],
+    services: ["landscape-design", "hardscape-paving", "irrigation-sprinkler-systems"]
+  },
+  {
+    slug: "school-playground-shade", kw: "school playground shade trees safe surfacing Pakistan",
+    title: "School Playground Shade Trees and Surfacing | Free Site Visit",
+    desc: "Shade trees and safe surfacing for a school playground in Pakistan, with fall zones, play lines and drainage planned. Plan agreed at a Free Site Visit.",
+    badge: "🏫 School Grounds", h1a: "School Playground", h1b: "Shade and Surfacing",
+    answer: "A school playground needs shade trees placed outside the play zones, with a safe, well-drained surface under play equipment and clear routes for children and staff. Trees are sited so their canopies shade benches and waiting areas without dropping fruit or sap onto the play area, and the surface is chosen and laid for falls. The layout is agreed at a Free Site Visit after play zones, equipment and water points are marked on site with the school.",
+    lead: "School ke maidan mein chhaon aur mehfooz surface bachon ke liye bohat zaroori hain. Ped aur play area ka plan dono ko saath mein banana chahiye. Yahan dekhein kaise tay hota hai.",
+    image: "images/projects/turf-maintenance.jpg",
+    sections: [
+      { h: "Mark the play zones first", p: ["Play equipment, the fall zone around each piece and the running lines are marked before any tree is placed. Trees are set outside these zones, so a child running or falling does not meet a trunk, a branch or a root rising through the surface."] },
+      { h: "Shade trees placed for the day", list: ["Canopies over benches and waiting areas, away from the play surface", "Trees on the sunny side of the play area, set outside fall zones", "Species without thorns and without heavy fruit or sap that drops on the surface", "Branches lifted high enough for safe walking and sitting beneath", "Trunks protected from ball and bicycle impact"] },
+      { h: "Safe surfacing under play", p: ["Surfacing under play equipment is chosen for the height of the equipment and the fall it must absorb. Options include loose-fill materials, rubber tiles or firm grass, each with its own maintenance routine. Edges are finished so children do not trip, and the surface is checked for wear."] },
+      { h: "Drainage that keeps the surface usable", p: ["Water is directed away from play surfaces so the area does not stay wet after rain. Drains and low spots are checked before the monsoon, and planting beds are kept from washing mud onto the play area."] },
+      { h: "Upkeep through the school year", p: ["Trees are pruned on a routine outside term time where possible, and dead branches are removed promptly. Shade planting is watered on timers that run after school hours, and the surface is raked or topped up on a set schedule."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the playground layout, equipment positions, sun direction and any existing trees on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the school administration. Cost depends on area, tree size, surfacing type, drainage, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can trees go in the middle of a school playground?", a: "We do not place trees inside the play zones or the running lines. Shade trees are set at the edges, and the layout is checked against the equipment and fall zones at the Free Site Visit." },
+      { q: "School ke maidan mein kaunse ped lagayein?", a: "Aise ped behtar hain jin par kaante na hon, jo phal ya ras kam girayein, aur jin ki shaakhein bachon ki pahunch se oonchi rahein. Sahi species site par tay hoti hai." },
+      { q: "What surface is best under swings and slides?", a: "The right surface depends on the equipment height and the fall it needs to absorb, the upkeep budget and the drainage on site. We explain the options at the Free Site Visit so the school can choose with the full picture." }
+    ],
+    services: ["landscape-design", "hardscape-paving", "garden-maintenance"]
+  },
+  {
+    slug: "gym-outdoor-training-lawn", kw: "gym outdoor training lawn design drainage Pakistan",
+    title: "Outdoor Gym Training Lawn Design | Free Site Visit",
+    desc: "Outdoor training lawn for a gym in Pakistan: firm level turf, drainage that dries fast, a shaded rest area and clear training zones. Free Site Visit.",
+    badge: "🏋️ Fitness Spaces", h1a: "Gym Outdoor", h1b: "Training Lawn",
+    answer: "An outdoor training lawn for a gym is a level, firm grass or turf area with fast drainage, marked zones for equipment and movement, and a shaded rest area beside it. The surface must stay usable after rain and under heavy foot traffic, so the sub-base, drainage and grass choice are planned together. The layout is agreed at a Free Site Visit after the training zones, sun path and water points are marked on site.",
+    lead: "Gym ka bahar wala training lawn tab kaam aata hai jab zameen samtal ho, paani jaldi nikle, aur aaram ke liye chhaon ho. Yahan dekhein plan kaise banta hai.",
+    image: "images/projects/resort-patio.jpg",
+    sections: [
+      { h: "Level base before grass", p: ["A training lawn needs a level, compacted sub-base and a free-draining topsoil layer. Old debris and loose fill are removed, levels are set so water runs to the drains, and the surface is firmed before any turf or grass is laid."] },
+      { h: "Zones for training", list: ["Open central zone for running and drills, kept free of trees", "Equipment and bodyweight zones with a firm, flat surface", "Clear walking lines between zones and to the gym door", "Rest and stretch area set in shade, away from the drill lines", "Edges finished flush so feet and wheels do not catch"] },
+      { h: "Grass or turf choice", p: ["For heavy foot traffic, the grass is chosen for density and recovery. Our installed lawns use American Bermuda, Fine Dhaka or Royal Zoysia (Korean), and the choice depends on the sun, the use and the mowing routine the gym can keep up."] },
+      { h: "Drainage that dries fast", p: ["Surface water is directed to drains at the edges, not across the training zone. Low spots are avoided, and drains are kept clear so the lawn can be used again soon after rain."] },
+      { h: "Shade and rest areas", p: ["The rest area is set under trees or a pergola, with benches and a firm path to the gym entrance. Trees are placed away from drill lines so a trainee does not run into a trunk, and branches are lifted high enough for people to pass beneath."] },
+      { h: "Irrigation and mowing", p: ["Irrigation runs on timers outside training hours, with heads placed so water does not spray the equipment. Mowing follows a routine that keeps the turf at a set height suited to training."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the lawn size, training zones, drainage points, the sun direction and the gym entrance on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to walk the area with the gym owner or trainer. Cost depends on area, sub-base, turf, drainage, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will the lawn stay usable after rain?", a: "It can, when the sub-base, levels and drains are right. Standing water is the main reason a training lawn goes out of use, so drainage is planned before the grass is chosen. We check the water flow on site at the Free Site Visit." },
+      { q: "Gym ke bahar lawn ke liye kaunsi ghaas behtar hai?", a: "Ghaas ka intekhab istemal, dhoop aur mowing ki routine ke hisab se hota hai. Bhari istemal ke liye ghanai aur jaldi recovery wali ghaas behtar rehti hai. Final choice site visit par tay hoti hai." },
+      { q: "Can the training lawn be built in phases?", a: "Yes. Drainage and base come first, then the lawn and the shaded rest area. The sequence is agreed at the Free Site Visit so the gym can keep some areas open." }
+    ],
+    services: ["lawn-grass-installation", "irrigation-sprinkler-systems", "garden-maintenance"]
+  },
+  {
+    slug: "mall-car-park-island-trees", kw: "mall car park island trees root space Pakistan",
+    title: "Mall Car Park Island Trees and Root Space | Free Site Visit",
+    desc: "Trees in car park islands for a mall in Pakistan, with root space, shade for parked cars, lane sightlines and drainage planned. Free Site Visit.",
+    badge: "🅿️ Car Park Greening", h1a: "Car Park Island", h1b: "Trees and Root Space",
+    answer: "Car park island trees are shade trees planted in raised or cut-out islands with enough root space, drainage and protected edges to survive heavy vehicle traffic. Each island is sized for the tree's mature canopy and for lane sightlines, so drivers can see pedestrians and turning cars. The planting plan is confirmed at a Free Site Visit after island sizes, the parking layout and underground services are checked on site.",
+    lead: "Car park mein darakht hon to gaadiyon ko chhaon milti hai aur garmi kam lagti hai, lekin jaden, gaadiyan aur lanes ka raasta saaf rehna chahiye. Yahan dekhein plan kaise banta hai.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Size the island for the tree", p: ["An island needs enough soil width and depth for the roots of the tree at its mature size. Islands that are too small stunt the tree and lift the kerb, so the island size is set before the species is chosen."] },
+      { h: "Protect roots and underground services", p: ["Underground drains, water lines, cable ducts and the car park sub-base are located before any pit is dug. Roots are guided away from paving edges, and root barriers are used where an island sits close to the parking bays."] },
+      { h: "Lane and sightline clearance", list: ["Branches trimmed so they stay above vehicle and pedestrian height", "Low planting at the ends of lanes so drivers can see people walking", "Canopies lifted clear of lane and loading heights", "Planting kept out of turning circles at the corners", "Bays and door opening zones kept clear of trunks"] },
+      { h: "Shade for parked cars", p: ["Shade trees on the islands help parked cars and the paving stay cooler. Species are chosen for clean leaf fall and a canopy that does not drip sap onto cars, and planting is set so that roots do not heave the bay surface."] },
+      { h: "Drainage and watering", p: ["Islands are drained so water does not pool at the tree base, and irrigation runs on drip or timer lines. Water is kept off the parking surface, and island edges are checked after heavy rain."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the car park plan, island positions, lane layout, any underground service drawings and the entrance on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit with the mall management. Cost depends on island size, tree size, root protection, irrigation and upkeep, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Will tree roots break the car park paving?", a: "They can if an island is too small or the roots have no route to grow. Islands are sized for the tree, roots are guided away from the paving, and barriers are used where needed. The plan is checked on site at the Free Site Visit." },
+      { q: "Car park ke islands par kaunse ped lagayein?", a: "Aise ped behtar hain jo chhaon dein lekin jin ki shaakhein gaadiyon aur raste ke oopar na jhukein, aur jin ke phal ya ras gaadiyon par na girein. Sahi species island ke size aur site ki dhoop ke hisab se chuni jaati hai." },
+      { q: "Can the islands be planted in phases?", a: "Yes. Islands can be done in batches so parking stays open during the work. The order is agreed with the mall management at the Free Site Visit." }
+    ],
+    services: ["landscape-design", "hardscape-paving", "garden-maintenance"]
   },
 ];

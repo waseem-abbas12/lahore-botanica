@@ -137,20 +137,20 @@
 - [x] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
 - [x] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
 - [x] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
-- [ ] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
-- [ ] NEW PAGE /cricket-academy-nets-surround: practice net surround planting and shade for a cricket academy, with ball lines kept clear
+- [x] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
+- [x] NEW PAGE /cricket-academy-nets-surround: practice net surround planting and shade for a cricket academy, with ball lines kept clear
 - [ ] NEW PAGE /textile-mill-gate-planting: gate and gatehouse planting for a textile mill, with truck turning and loading routes kept clear
 - [ ] NEW PAGE /courthouse-forecourt-planting: forecourt planting for a courthouse, with entrance sightlines and queue space kept clear
-- [ ] NEW PAGE /library-reading-garden: quiet reading garden for a public library, with shaded benches and level paths
+- [x] NEW PAGE /library-reading-garden: quiet reading garden for a public library, with shaded benches and level paths
 - [ ] NEW PAGE /zoo-animal-enclosure-planting: enclosure planting for a zoo, with hardy non-toxic plants and visitor sightlines
-- [ ] NEW PAGE /bridge-approach-slope-planting: slope planting at a bridge approach, with root systems and drainage that hold soil
-- [ ] NEW PAGE /canal-bank-tree-line: tree line planting along a canal bank, with access for maintenance kept open
+- [x] NEW PAGE /bridge-approach-slope-planting: slope planting at a bridge approach, with root systems and drainage that hold soil
+- [x] NEW PAGE /canal-bank-tree-line: tree line planting along a canal bank, with access for maintenance kept open
 - [ ] NEW PAGE /cemetery-boundary-planting: boundary planting for a cemetery, with dignified low planting and access paths kept clear
-- [ ] NEW PAGE /gated-community-entry-planting: entry planting for a gated community, with gatehouse sightlines and guard lanes kept clear
-- [ ] NEW PAGE /mosque-courtyard-garden: ablution area drainage and shaded courtyard planting
-- [ ] NEW PAGE /school-playground-shade: shade trees and safe surfacing for a school playground
-- [ ] NEW PAGE /gym-outdoor-training-lawn: outdoor training lawn with drainage and shaded rest area
-- [ ] NEW PAGE /mall-car-park-island-trees: trees in car park islands with root space and lane sightlines
+- [x] NEW PAGE /gated-community-entry-planting: entry planting for a gated community, with gatehouse sightlines and guard lanes kept clear
+- [x] NEW PAGE /mosque-courtyard-garden: ablution area drainage and shaded courtyard planting
+- [x] NEW PAGE /school-playground-shade: shade trees and safe surfacing for a school playground
+- [x] NEW PAGE /gym-outdoor-training-lawn: outdoor training lawn with drainage and shaded rest area
+- [x] NEW PAGE /mall-car-park-island-trees: trees in car park islands with root space and lane sightlines
 - [ ] NEW PAGE /bus-terminal-forecourt-planting: forecourt planting for a bus terminal, with boarding bays kept clear
 - [ ] NEW PAGE /railway-station-platform-shade: platform-edge shade planting with track and crossing sightlines kept clear
 - [ ] NEW PAGE /cold-storage-yard-screen: screen planting for a cold storage yard, with loading and reefer access kept clear
@@ -167,6 +167,16 @@
 - [ ] NEW PAGE /kitchen-herb-wall-home: small herb wall beside a home kitchen door, with water and light checked first
 - [ ] NEW PAGE /corporate-campus-lunch-garden: shaded lunch-break garden for an office campus, with benches and firm paths
 - [ ] NEW PAGE /university-entrance-planters: entrance planters for a university, with gate sightlines and student crossing routes kept clear
+- [ ] NEW PAGE /factory-canteen-garden: shaded canteen garden for factory staff, with benches, drainage and clear vehicle routes
+- [ ] NEW PAGE /hostel-student-courtyard: shared courtyard for a student hostel, with shade, firm paths and night lighting
+- [ ] NEW PAGE /embassy-compound-garden: formal compound garden with security sightlines and a low-maintenance lawn
+- [ ] NEW PAGE /quarry-site-rehabilitation-planting: restoring a quarry edge with soil, drainage and hardy planting
+- [ ] NEW PAGE /brick-kiln-perimeter-greening: perimeter screen planting for a brick kiln, with dust buffer and access routes kept clear
+- [ ] NEW PAGE /hilltop-villa-retaining-garden: terraced garden on a sloping plot with retaining walls and drainage
+- [ ] NEW PAGE /cantonment-bungalow-lawn: lawn and shade trees for a bungalow with a long driveway and a service lane
+- [ ] NEW PAGE /hospital-ward-courtyard-garden: patient and visitor courtyard, with ambulance and entrance routes kept clear
+- [ ] NEW PAGE /police-lines-parade-ground-turf: parade ground turf with levelling, drainage and recovery after drills
+- [ ] NEW PAGE /bus-stop-shelter-planting: planting around a city bus stop shelter, with boarding space and sightlines kept clear
 - [x] (TOP) /lahore and /islamabad: add a visible contact block with the confirmed WhatsApp/phone +92 309 4720705 and hours 8 AM-9 PM daily (no other facts)
 - [x] (TOP) /islamabad: 2 descriptive links to existing garden design cost and irrigation pages, placed in the body text
 - [x] (TOP) /lahore: 2 descriptive links to existing lawn maintenance schedule and artificial grass pages, placed in the body text

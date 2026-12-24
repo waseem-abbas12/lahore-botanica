@@ -40,6 +40,7 @@ export const GUIDES = [
     faqs: [
       { q: 'Pehla step kya hai?', a: 'The Living Garden se project discussion ke liye WhatsApp ya call karein. Uske baad scope tay kiya jata hai.' },
       { q: 'Is the cost the same across Pakistan?', a: 'Material and labour costs vary by city and site access. Distant sites may include transport. The agreed scope is the final reference.' },
+      { q: 'Can a house get a maintenance routine without a full contract?', a: 'Yes. The routine can cover only what the house needs, such as mowing, feeding and watering checks. The visit schedule and scope are agreed at handover, and the Free Site Visit confirms what is included.' },
       { q: 'Why is a Free Site Visit needed before a quote?', a: 'Soil condition, drainage, access and the planting plan change the scope, and these can only be checked on the plot. A Free Site Visit lets us walk the site and explain each cost factor before anything is agreed.' }
     ],
     services: ['landscape-design', 'villa-farmhouse-landscaping', 'lawn-grass-installation']
@@ -77,7 +78,7 @@ export const GUIDES = [
       { h: 'What makes a plant tough here', p: ['Pakistan ke plains me garmi 45°C se upar ja sakti hai aur sardi me smog patton par dhool ki teh bana deta hai. Plants that do well usually have thick or waxy leaves, deep roots and tolerance for dry spells.'] },
       { h: 'Trees', list: ['Neem: fast shade, very hardy', 'Sukh chain (Pongamia): dense shade, tolerates heat', 'Amaltas (Cassia fistula): yellow summer flowers', 'Date palm and Washingtonia palm: strong heat tolerance', 'Arjun and jaman: good for larger plots'] },
       { h: 'Shrubs, hedges and climbers', list: ['Bougainvillea: thrives in sun and heat, little water', 'Kaner (oleander): very tough, note that it is toxic if eaten', 'Hibiscus (gurhal): flowers through summer', 'Motia and Chambeli (jasmine): fragrance and heat tolerance', 'Ficus and Conocarpus alternatives such as Ficus nitida for hedges'] },
-      { h: 'Indoor plants that handle poor air', list: ['Snake plant (sansevieria)', 'Pothos (money plant)', 'Areca palm', 'Peace lily', 'ZZ plant'] },
+      { h: 'Indoor plants that suit Pakistani homes', list: ['Snake plant (sansevieria)', 'Pothos (money plant)', 'Areca palm', 'Peace lily', 'ZZ plant'] },
       { h: 'Smog season care', list: ['Spray leaves with plain water every few days', 'Avoid fertilising stressed plants', 'Keep indoor plants away from heaters', 'Water in the morning so leaves dry by evening'] }
     ],
     faqs: [
