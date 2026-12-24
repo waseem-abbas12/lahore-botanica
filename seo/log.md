@@ -194,3 +194,6 @@
 2026-12-24 NEW /tennis-court-surround-planting
 2026-12-24 QUEUE added 10 distinct NEW PAGE topics (open NEW count back to 30)
 2026-12-24 QUEUE added 6 buyer-question FAQ items (open FAQ count back to 6)
+2026-12-23 IMPROVE /blog/landscaping-cost-pakistan (all Pakistan): removed unsupported grass price comparison, compare the same grass per quote (no figures)
+2026-12-23 IMPROVE /blog/plants-for-heat-and-smog-pakistan (all Pakistan): unclear hedge list item rewritten, Conocarpus cross-referenced to FAQ
+2026-12-23 RUN 2 NOTE: 6 drafted new pages dropped at merge because main already published the same slugs (12-24 run); improve count 2, keyword check not run
