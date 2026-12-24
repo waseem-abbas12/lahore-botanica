@@ -137,7 +137,7 @@
 - [x] NEW PAGE /workshop-yard-screen: screen planting for a car workshop yard, with bay and lift access kept clear
 - [x] NEW PAGE /mobile-tower-compound-planting: planting for a telecom tower compound, with access and fence lines kept clear
 - [x] NEW PAGE /tennis-court-surround-planting: surround planting and windbreak for a tennis court, with ball lines clear
-- [ ] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
+- [x] NEW PAGE /ev-charging-station-forecourt: EV charging bays forecourt planting, with cable runs and bay access kept clear
 - [ ] NEW PAGE /cricket-academy-nets-surround: practice net surround planting and shade for a cricket academy, with ball lines kept clear
 - [ ] NEW PAGE /textile-mill-gate-planting: gate and gatehouse planting for a textile mill, with truck turning and loading routes kept clear
 - [ ] NEW PAGE /courthouse-forecourt-planting: forecourt planting for a courthouse, with entrance sightlines and queue space kept clear
@@ -147,6 +147,12 @@
 - [ ] NEW PAGE /canal-bank-tree-line: tree line planting along a canal bank, with access for maintenance kept open
 - [ ] NEW PAGE /cemetery-boundary-planting: boundary planting for a cemetery, with dignified low planting and access paths kept clear
 - [ ] NEW PAGE /gated-community-entry-planting: entry planting for a gated community, with gatehouse sightlines and guard lanes kept clear
+- [ ] NEW PAGE /protecting-trees-during-construction: keeping existing trees alive during building works, with root zones fenced and no soil dumped on roots
+- [ ] NEW PAGE /parking-ramp-greenery-apartment: greenery along a basement or parking ramp edge at an apartment block, with vehicle clearance kept
+- [ ] NEW PAGE /home-compost-corner: a tidy compost corner in a house garden, placed away from doors, drains and neighbours
+- [ ] NEW PAGE /bus-stop-shelter-planting: planting beside a bus stop shelter, with pedestrian routes and bus sightlines kept clear
+- [ ] NEW PAGE /commercial-setback-strip-planting: setback strip along a commercial plot frontage, with boundary and access checks
+- [ ] NEW PAGE /home-herb-corner-kitchen-door: small herb planters beside a house kitchen door, with easy picking and no drip onto steps
 - [ ] NEW PAGE /mosque-courtyard-garden: ablution area drainage and shaded courtyard planting
 - [ ] NEW PAGE /school-playground-shade: shade trees and safe surfacing for a school playground
 - [ ] NEW PAGE /gym-outdoor-training-lawn: outdoor training lawn with drainage and shaded rest area

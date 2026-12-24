@@ -33,6 +33,7 @@ export const TOPICS = [
       { q: '1 kanal ghar ka garden banwane me kitna kharcha aata hai?', a: 'Ek kanal ke luxury garden ka kharcha lawn, palms, beds aur pathway ke scope par depend karta hai. Asal cost mitti ki halat, grass type aur hardscape par tay hota hai, aur project ke scope se confirm hota hai.' },
       { q: 'Does grass type change the lawn cost?', a: 'Yes. American Bermuda, Fine Dhaka and Royal Zoysia (Korean) are different grasses with different installed costs. Soil preparation and lawn area also change the total, so the agreed scope shows the cost for the grass you choose.' },
       { q: 'Why do two quotes for the same garden differ?', a: 'Quotes differ when they cover different work: soil depth and correction, grass or plant grade, irrigation zones, drainage, hardscape finish and site preparation. Ask each provider to list the same scope line by line, and check how site conditions such as levels, access and existing trees were assessed. A Free Site Visit records the scope for your garden so the comparison is fair.' },
+      { q: 'Which cost factor should I ask about first?', a: 'Ask about the site condition and soil work first, because they are easy to miss in a short quote and they decide how much else is needed. Then compare grass type, hardscape, irrigation and lighting line by line. The Free Site Visit lists each factor for your plot.' },
       { q: 'How do I start a project?', a: 'Share your location and requirements on WhatsApp or call +92 309 4720705 to discuss your project.' }
     ],
     services: ['lawn-grass-installation', 'villa-farmhouse-landscaping', 'landscape-design']
@@ -369,7 +370,7 @@ export const TOPICS = [
     lead: "Standard home lawn ke liye automatic sprinkler system ka cost lawn ke size, heads ki tadaad, pump aur pipe run par depend karta hai. Final cost project ke scope ke hisab se tay hota hai.",
     image: "images/projects/turf-maintenance.jpg",
     sections: [{"h": "What decides the cost", "list": ["Lawn size and shape", "Number of pop-up heads and zones", "Existing pump pressure and tank", "Pipe length and digging", "Timer or manual control"]}, {"h": "Pop-up sprinklers or drip?", "p": ["Pop-up sprinklers lawn ke liye hain. Drip lines beds, hedges, pots aur rooftop planters ke liye behtar hain kyun ke paani seedha jarr tak jata hai. Aksar ghar me dono ek saath lagte hain."]}, {"h": "Install before the grass", "p": ["Pipes ghaas lagane se pehle bichhaye jayen to lawn dobara khodna nahi parta."]}],
-    faqs: [{"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
+    faqs: [{"q": "Is a Free Site Visit needed before a sprinkler quote?", "a": "Yes. The pump, the water tank, the pipe route and the lawn shape are checked on site before the zones are planned. Cost depends on the items listed above, and we explain each one at the Free Site Visit."}, {"q": "Kya sprinkler system purane lawn me lag sakta hai?", "a": "Ji haan. Narrow trenches bana kar pipes lagayi ja sakti hain aur ghaas dobara bitha di jati hai."}, {"q": "Do I need a new pump?", "a": "Not always. The site visit checks pressure and flow first, then we say whether your current pump is enough."}],
     services: ["irrigation-sprinkler-systems", "lawn-grass-installation", "garden-maintenance"]
   },
   {
@@ -2336,5 +2337,29 @@ export const TOPICS = [
       { q: "Can the surround be done in stages?", a: "Yes. The windbreak can go in first, with shade trees and lighting later. The phasing is agreed at the Free Site Visit." }
     ],
     services: ["lawn-grass-installation", "landscape-design", "garden-maintenance"]
+  },
+  {
+    slug: "ev-charging-station-forecourt", kw: "EV charging station forecourt planting Pakistan bays cable routes",
+    title: "EV Charging Station Forecourt Planting | Free Site Visit",
+    desc: "Forecourt planting for an EV charging station in Pakistan, with bay access, cable runs and sightlines kept clear, plus shade and low upkeep. Free Site Visit.",
+    badge: "⚡ EV Charging", h1a: "EV Charging Station", h1b: "Forecourt Planting",
+    answer: "An EV charging forecourt needs planting that keeps every charging bay, cable run and charger cabinet reachable, gives shade to parked cars and people, and stays low enough not to block signs and lights. Bay lines, cable trenches and the power connection are fixed first, and planters are placed so that they never stop a cable reaching a car, with the layout confirmed at a Free Site Visit once the bays and cable routes are marked on site.",
+    lead: "EV charging station ke aas-paas planting aisi honi chahiye ke gaadi tak cable aasani se pahunche, chargers saaf nazar aayein, aur dhoop mein bhi log aur gaadiyan thandi rahein.",
+    image: "images/projects/commercial-park.jpg",
+    sections: [
+      { h: "Start with the bays and cable routes", p: ["Each charging bay has a cable route from the charger cabinet to the parking space. Before any planter goes in, we map the bay positions, cable trenches, conduit runs and the turning circle for cars. Planting is kept out of these lines, and trench covers stay accessible for future work."] },
+      { h: "Keep chargers visible and reachable", list: ["Charger screens and signs in clear view from the entrance", "Planting kept low around each charger cabinet", "A firm, clear space in front of each charger for opening the door and plugging in", "Emergency access and any shut-off switch kept open at all times"] },
+      { h: "Shade for cars and people", p: ["Canopy shade over the bays keeps parked cars cooler, and a low shaded bench gives drivers somewhere to wait while charging. Shade trees sit at the edges of the bays, so their roots stay away from the trenches and the charger bases."] },
+      { h: "Heat and surface safety", p: ["Dark paving and kerbs heat up in summer. Light-coloured edging, a shaded planting edge and a wide landscape island give the bays a cooler edge. Surfaces are kept non-slip and level, and drains are checked so that water does not sit near the chargers."] },
+      { h: "Plant choices for a forecourt", p: ["Hardy, low-maintenance plants are chosen for heat, dust and fumes: ground cover and low shrubs around chargers, with shade trees at the edges. No plant with thorns or heavy sap is placed where people stand to charge."] },
+      { h: "Irrigation and power safety", p: ["Irrigation pipes and drip lines are laid clear of the power conduit and the cable trenches. Valves and timers are placed away from the charger cabinets, and water is kept away from electrical equipment."] },
+      { h: "Booking a Free Site Visit", p: ["Send us the site plan, the charger positions, the number of bays and the cable routes on WhatsApp or call +92 309 4720705 (8 AM to 9 PM daily). We arrange a Free Site Visit to mark the bays and cable routes on site. Cost depends on the bay count, the shade, the paving edges, the irrigation and the lighting, and we explain each factor at the visit."] }
+    ],
+    faqs: [
+      { q: "Can planting be placed near EV chargers?", a: "Yes, low planting around the cabinets is fine as long as the cable routes and the door and plug access stay clear. The clearances are marked on site at the Free Site Visit." },
+      { q: "EV charging station par kaunsi planting ki ja sakti hai?", a: "Chhote aur kam unchai wale paudhe chargers ke aas-paas, aur kinaron par chhayadar darakht. Cable ke raaste aur gaadi ki aamad o raft khuli rehti hai." },
+      { q: "Will the trees damage the cable trenches?", a: "The trees are placed away from the trenches and the charger bases, and the root zones are checked on site. Trench routes are set out before any tree is planted." }
+    ],
+    services: ["commercial-society-landscaping", "landscape-lighting", "landscape-design"]
   },
 ];
